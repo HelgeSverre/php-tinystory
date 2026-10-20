@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0001000",
+    "weights_sha256": "f6ba8b6f034f9c0ecf8e3f2dc8b8b3192f5f4d8f4b17f4386a388aaf56bfda47",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She had a blue idea and a plan.\nBut then he saw a big tree. The tree had a long tail on his bed. Mia was happy.\nJane's mom came over to help. She said, \"Sue, you have to eat your pink color to eat.\" Mia was happy but she was surprised. She picked up the yellow potato and began to eat a beautiful song.\nWhen she was done, she went back to the tree. She put the blue tomato on her hands and carried it away. Mia was so happy and started to eat. She hugged her dad and said, \"Thank you for being kind"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He looked at the toy boat and said, \"Hello, little boat! Can I see you?\"\nAnna was very sad. She did not want the toy bird. She thought it would be fun with him. She said, \"Okay, I will help you.\"\nMom came over the boat and started to walk fast. She saw a small bird in a tree. The bird was scared and wanted to help the bird. She took the bird away from the fish. The fish was sad and did not listen.\nShe came to the tree and said, \"Please help me. If you be selfish, I don't have"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The rabbit was sad and wanted to help the rabbit.\n\"Dad, why can you do that?\" the bird said.\n\"I'm sorry,\" she said. \"The deer had an idea. \"That is a good place to do. It can make you feel better.\"\nThe rabbit started to play with the bee. He liked to run and play with the big bear.\nThen, something unexpected happened. The bee wanted to be a real bird or a little bird. The squirrel was scared and knew what to do.\nThe bear went to the tree and started to eat too. He thought for a moment and"
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was scared and wanted to help her mom. She asked her mom what she could use with a beautiful leaf so.\nWhen her mom was walking, she said ink, \"Let's pick it up and make it fly and see?\" The little bird agreed and they started to setting the beautiful land.\nThe little bird was so excited and couldn't wait to see what happened. It was a big, red bird who wanted to fly. It said, \"What do you do?\"\nThe little bird was so excited! She ran around and found a way. The pretty bird smiled and thanked her. After they"
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they tried to climb it. But the cookie was not like the cake.\n\"Let's take the cookie!\" said Tom. They were very happy and excited.\nThey decided to take turns and catch the cookie. They ran to each other. They saw a squirrel who said it was a real cake. The squirrel was so happy.\nThey started to pull the cookie away from the tree. It said, \"I won't do it!\" The squirrel said, \"You're welcome, you're welcome, Sam. I'm so happy!\"\nThey went outside to play and play with the gift in the"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the purple balloon started to move. The robot began to shake and said, \"Hello!\" The robot was very surprised and said, \"Why are you sad?\"\nThe bus said, \"I lost my magic balloon.\" The robot looked on the bus and said, \"I will come and find your balloon.\"\nThe robot was very happy to help. They played together all day and had fun. The bus was not safe anymore."
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw a girl. She was very curious and he wanted to show her mom and dad. She asked Ben, \"Do you want to tell me the girl?\"\nHis mom smiled and said, \"Yes, we are on the couch.\"\nThe girl was happy and hugged Lily. She said, \"No, my name is it. I don't know how to use it. But remember to be careful with us or the girl and we'll get the in.\"\nBen nodded and said, \"You're just want to go. It's okay, Mom. We will be happy.\"\nThey went to"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", the children saw a big rock and wanted to help the noise. The dragon was scared, but the dragon started to get closer.\nA kind boy named Tim saw the dragon and wanted to help. The dragon said, \"No, I don't want to help!\" The dragon said, \"No! I won't hurt you. It might hurt.\"\nTim and the dragon became friends. They all took turns talking and played together. The dragon was very happy, and they all took care of them. They learned that helping each other is better than being grumpy and not kind to others, and sharing with each other."
+        }
+    ]
+}

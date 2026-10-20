@@ -99,6 +99,31 @@ unrelated conversation about toys. This checkpoint has learned local language
 patterns but does **not** yet meet the coherent-story goal. Training continues
 on the existing corpus toward the configured 100M-token budget.
 
+### Step 1,000 assessment
+
+At 1,000 updates / 16,384,000 tokens, the original fixed-window validation loss
+is **2.24863**, down from 2.72787 at step 500. An expanded evaluation on 32
+batches / 65,536 held-out tokens gives loss **2.28781** and perplexity **9.85329**;
+its [measurement record](results/stories-6m-step-1000-evaluation.json) identifies
+the checkpoint and evaluation dimensions.
+
+The [standard eight-prompt assessment](results/stories-6m-step-1000.json) uses
+the original temperature 0.8, top-k 40, and seeds. None of the continuations
+consistently maintains the opening premise. Semantic errors remain: a character
+eats a song, the cookie is something to climb, and the one-word robot delivers
+full sentences. More fluent local phrasing has not yet become reliable story
+continuity.
+
+A separate [greedy assessment](results/stories-6m-step-1000-greedy.json) retains
+all eight outputs at temperature 0. These also fail to maintain the premises
+and often repeat phrases or whole sentences. Lowering sampling randomness
+alone therefore does not solve the current quality problem. Both assessments
+use the same weights; neither output set has been filtered or selected.
+
+The assessment script now accepts an optional temperature. Its default output
+was checked against the original step-500 artifact and matched byte-for-byte.
+Training continues with the existing model, data, and learning-rate schedule.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

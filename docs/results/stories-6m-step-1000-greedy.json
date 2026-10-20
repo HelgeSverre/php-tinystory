@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0001000",
+    "weights_sha256": "f6ba8b6f034f9c0ecf8e3f2dc8b8b3192f5f4d8f4b17f4386a388aaf56bfda47",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She was very excited to show her new friend, Tom.\nMia and Tom went to the park to play. They saw a big tree with a stick. Mia said, \"Let's go to the tree and see what is inside!\" Tom said, \"Yes, let's go!\"\nThey started to climb the tree and down the tree. They saw a big tree and a small tree. They were very happy and said, \"Thank you for helping me. I'm glad I was a good friend.\"\nThey went to the tree and saw a big tree. The tree was not a tree. It was a"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He was very happy and wanted to help his mom.\n\"Can I help?\" Lily asked.\n\"Sure, you can help me. But be careful. It is too hard to get hurt. It is too hard to get hurt.\"\nBen was sad. He wanted to help his mom. He asked his mom if they could help him. Her mom said yes, and they went to the store.\nThey walked to the store and found a big, red car. They put the car in the car and put it in the car. They put the car in the car and went back to the store. They found the"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The bird was sad and wanted to help the bird. The bird said, \"I will help you, but I will help you.\"\nThe bird was sad and said, \"I will help you.\" The bird was happy and said, \"Thank you, bird. I will help you.\"\nThe bird was happy and said, \"Thank you, bird. I will help you.\" The bird was happy and said, \"Thank you, bird. I will help you.\"\nThe bird and the bird became good friends. They played together every day. The bird was happy and thanked the bird. The bird was happy too, and"
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was very happy. She wanted to make a big, red plant.\nWhen she got to the plant, she saw a big, shiny plant. She wanted to make the plant a big plant. She asked her friend, the plant, \"Can I help you help me make the plant?\" The plant said, \"Yes, you can help me.\"\nSo, the plant and the plant worked together to make the plant. The plant was very happy and thanked the plant. From that day on, the plant and the plant became good friends."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they decided to share it with them. They put the cookie in the kitchen and put it in the kitchen.\nThey put the cookie in the kitchen and put it in the kitchen. They put the cookie in the kitchen and put it in the kitchen. They put the cookie in the kitchen and put it in the kitchen.\nThey put the cookie in the kitchen and put it in the kitchen. They put the cookie in the kitchen and put it in the kitchen. They put the cookie in the kitchen and put it in the kitchen. They put the cookie in the kitchen and put it in the kitchen.\nThey put the cookie in"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot was walking through the park. He saw a big, red car and a small blue car. The robot was very happy and wanted to play with the red car.\nThe robot was very happy and said, \"Hello, I am Tom. I am a magic car. I can play with you?\" Tom was very happy and said, \"Yes, I will play with you!\"\nSo Tom and the robot played together in the park. They had lots of fun and were very happy. The robot was not scared anymore. It was a big, red car, and the robot. They played together and had lots of fun"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw a big, red ball. He was very curious and wanted to play with it.\nHe ran to the park and saw a big, red ball. He wanted to play with the ball, but he did not know how. He tried to jump over the ball, but he was too fast.\nThe puppy was sad. He wanted to play with the ball, but he did not listen. He tried to jump over the ball, but he could not. The puppy was sad and sad.\nThen, a little girl named Lily came to the park. She saw the ball and wanted to play too. She asked her"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Tom, came over to play. Tom was sad because he had no friends to play with.\nTom's mom said, \"Tom, you should not play with the dragon. It is not fun to play with us.\" Tom was sad and said, \"No, it's mine. I want to play with it.\"\nTom was sad and said, \"No, it's mine. I want to play with it.\" So, he went to the dragon and said, \"No, it's mine. I want to play with it.\"\nTom was sad and said, \"No, it's"
+        }
+    ]
+}
