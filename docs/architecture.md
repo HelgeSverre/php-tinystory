@@ -57,6 +57,14 @@ GEMM, normalization, GELU, softmax, cross-entropy, gather/scatter, head-layout,
 vector, and optimizer primitives. CBLAS supplies GEMM and vector operations;
 the remaining kernels are written here.
 
+On macOS, GELU evaluates its hyperbolic tangent through Accelerate's
+[vForce](https://developer.apple.com/documentation/accelerate/vforce-library)
+vector math. The GELU formula and its derivative remain in our C code. This
+replaces per-element `tanhf` calls with an in-place `vvtanhf` call; Linux uses
+the scalar math path. The build publishes a newly linked library by renaming
+a temporary file, so rebuilding does not overwrite a live process's mapped
+library.
+
 The PHP driver independently implements the same operations with scalar loops.
 It uses doubles because that is PHP's native floating-point type. Numerical
 parity therefore uses tolerances. Checkpoints serialize float32 in either

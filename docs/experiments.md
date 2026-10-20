@@ -5,7 +5,7 @@ kernels, and Accelerate. These are CPU/BLAS measurements, not GPU measurements.
 
 ## Correctness gates
 
-29 Pest tests pass. This includes:
+30 Pest tests pass. This includes:
 
 - Pure-PHP/native forward and every-parameter gradient parity.
 - Finite differences through every parameter family.
@@ -80,9 +80,47 @@ conditions and other workloads can change throughput.
 
 Validation and all fixed-prompt samples are saved throughout the run.
 Coherence is unproven until the trained continuations have been reviewed.
-The running trainer started from the source state recorded in local commit
-`48baa0e`; later configuration-reading refactors do not alter that running
-process. Each startup and checkpoint records its own source fingerprint.
+The trainer initially started from source state `48baa0e` and later resumed
+with the optimization below. Each startup and checkpoint records its own
+source fingerprint.
+
+## Vectorized GELU
+
+A five-second sample of the running process attributed roughly 40% of the
+main thread's sampled work to GELU's scalar hyperbolic-tangent calculations.
+The macOS kernel now evaluates the same tanh approximation with Accelerate
+vForce. No model structure, training data, or optimizer setting changed.
+
+Five complete training updates from identical initial weights and data seeds:
+
+| Measurement | Scalar tanh | Vectorized tanh |
+| --- | ---: | ---: |
+| Total time | 21.889 s | 14.539 s |
+| Mean tokens/second | 3,742 | 5,634 |
+
+This is a **1.51× speedup** in full updates, not only a kernel microbenchmark.
+The main trainer was running concurrently during both benchmark runs, so these
+absolute throughputs include contention. The maximum corresponding loss
+difference over the five updates was 1.76×10⁻⁹. Raw measurements are saved as
+[baseline](results/gelu-baseline.json) and
+[vectorized](results/gelu-vectorized.json).
+
+All gradient, finite-difference, recovery, and parity tests pass, along with an
+additional GELU test covering vector tails and saturated inputs. A comparison
+using trained checkpoint 264 found loss difference 2.06×10⁻⁸ and relative L2
+difference 6.56×10⁻⁷ across all parameter gradients.
+
+Training stopped cleanly at step 264 and resumed from that exact checkpoint
+with source state `260a7cc`, preserving weights, moments, schedule, and RNG.
+Early resumed updates run around 6,600–7,100 tokens/s. At that rate, the remaining
+95.7M tokens require roughly 3.7–4.0 hours of update time, plus evaluation and
+checkpoint overhead. This remains an estimate.
+
+To repeat a five-update benchmark with a separately built native library:
+
+```sh
+php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php PATH_TO_LIBRARY
+```
 
 ## Recovery smoke check
 
