@@ -13,14 +13,25 @@ use TinyStory\Training\TrainingConfig;
 
 require dirname(__DIR__).'/vendor/autoload.php';
 
-if ($argc !== 2 || in_array($argv[1], ['--help', '-h'], true)) {
-    fwrite(STDERR, "Usage: php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php NATIVE_LIBRARY\n");
-    exit($argc === 2 ? 0 : 2);
+$help = in_array($argv[1] ?? '', ['--help', '-h'], true);
+if ($help || $argc < 2 || $argc > 3) {
+    fwrite(STDERR, "Usage: php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php NATIVE_LIBRARY [MICROBATCH]\n");
+    fwrite(STDERR, "An optional microbatch changes accumulation to preserve the effective batch.\n");
+    exit($help ? 0 : 2);
 }
 
 $root = dirname(__DIR__);
 $definition = Json::read("$root/config/stories.json");
 $settings = TrainingConfig::fromArray($definition['training']);
+if (isset($argv[2])) {
+    $batch = filter_var($argv[2], FILTER_VALIDATE_INT);
+    $windows = $settings->batch * $settings->accumulation;
+    if ($batch === false || $batch < 1 || $windows % $batch !== 0) {
+        fwrite(STDERR, "Microbatch must be a positive divisor of $windows.\n");
+        exit(2);
+    }
+    $settings = TrainingConfig::fromArray([...$settings->toArray(), 'batch' => $batch, 'accumulation' => intdiv($windows, $batch)]);
+}
 $model = new Decoder(ModelConfig::fromArray($definition), new NativeBackend($argv[1]));
 $optimizer = new AdamW($model);
 $data = new TokenDataset("$root/data/stories-4096/train.bin");
@@ -46,5 +57,6 @@ echo json_encode([
     'library_sha256' => hash_file('sha256', $argv[1]),
     'model' => $model->config->toArray(),
     'training' => $settings->toArray(),
+    'peak_memory_mb' => memory_get_peak_usage(true) / 1e6,
     'measurements' => $measurements,
 ], JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR), "\n";

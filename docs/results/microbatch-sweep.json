@@ -1,0 +1,395 @@
+{
+    "measurements_in_order": [
+        {
+            "case": "8-before",
+            "result": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 515.899392,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 3.845165375,
+                        "tokens_per_second": 4260.9350709655755
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 3.613436208,
+                        "tokens_per_second": 4534.188250985722
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 8.335042583,
+                        "tokens_per_second": 1965.6768201060552
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 5.553441875,
+                        "tokens_per_second": 2950.2424566206523
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 7.145609375,
+                        "tokens_per_second": 2292.87652601357
+                    }
+                ]
+            }
+        },
+        {
+            "case": "16",
+            "result": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 16,
+                    "accumulation": 4,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 908.066816,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420468,
+                        "gradient_norm": 5.440678788180669,
+                        "seconds": 3.281935042,
+                        "tokens_per_second": 4992.176807379968
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.34294971045859,
+                        "gradient_norm": 5.344581294346548,
+                        "seconds": 3.006314333,
+                        "tokens_per_second": 5449.862584279539
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859710433,
+                        "gradient_norm": 5.104398753076699,
+                        "seconds": 3.173086792,
+                        "tokens_per_second": 5163.42636492245
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.223253572340493,
+                        "gradient_norm": 4.785106139811028,
+                        "seconds": 2.838619958,
+                        "tokens_per_second": 5771.818786035605
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854721663,
+                        "gradient_norm": 4.103469022760888,
+                        "seconds": 2.955439166,
+                        "tokens_per_second": 5543.676956198258
+                    }
+                ]
+            }
+        },
+        {
+            "case": "8-after",
+            "result": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 515.899392,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 3.050473375,
+                        "tokens_per_second": 5370.969677779928
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 3.521438083,
+                        "tokens_per_second": 4652.644633763393
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 4.233214666,
+                        "tokens_per_second": 3870.3447126345186
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 3.364422958,
+                        "tokens_per_second": 4869.780109258189
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 4.005075875,
+                        "tokens_per_second": 4090.8088913546485
+                    }
+                ]
+            }
+        },
+        {
+            "case": "16-repeat",
+            "result": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 16,
+                    "accumulation": 4,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 908.066816,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420468,
+                        "gradient_norm": 5.440678788180669,
+                        "seconds": 2.997946166,
+                        "tokens_per_second": 5465.074785468979
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.34294971045859,
+                        "gradient_norm": 5.344581294346548,
+                        "seconds": 3.314341667,
+                        "tokens_per_second": 4943.364820570866
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859710433,
+                        "gradient_norm": 5.104398753076699,
+                        "seconds": 2.972068,
+                        "tokens_per_second": 5512.659871846808
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.223253572340493,
+                        "gradient_norm": 4.785106139811028,
+                        "seconds": 3.029227334,
+                        "tokens_per_second": 5408.639957822326
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854721663,
+                        "gradient_norm": 4.103469022760888,
+                        "seconds": 4.737326416,
+                        "tokens_per_second": 3458.490836659291
+                    }
+                ]
+            }
+        },
+        {
+            "case": "32",
+            "result": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 32,
+                    "accumulation": 2,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 1692.401664,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.36150895142046,
+                        "gradient_norm": 5.440678772485823,
+                        "seconds": 4.942925709,
+                        "tokens_per_second": 3314.6361010784112
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949708495567,
+                        "gradient_norm": 5.344581331052687,
+                        "seconds": 5.690055834,
+                        "tokens_per_second": 2879.4093551947385
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045855598686,
+                        "gradient_norm": 5.104398720928493,
+                        "seconds": 6.69201025,
+                        "tokens_per_second": 2448.292723401014
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.223253573673524,
+                        "gradient_norm": 4.7851061459033595,
+                        "seconds": 4.335462416,
+                        "tokens_per_second": 3779.0663204771276
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168853804036,
+                        "gradient_norm": 4.103469047897093,
+                        "seconds": 4.276455708,
+                        "tokens_per_second": 3831.210029686574
+                    }
+                ]
+            }
+        },
+        {
+            "case": "16-after",
+            "result": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 16,
+                    "accumulation": 4,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 908.066816,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420468,
+                        "gradient_norm": 5.440678788180669,
+                        "seconds": 3.663408166,
+                        "tokens_per_second": 4472.338122751239
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.34294971045859,
+                        "gradient_norm": 5.344581294346548,
+                        "seconds": 5.275451083,
+                        "tokens_per_second": 3105.7059846118186
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859710433,
+                        "gradient_norm": 5.104398753076699,
+                        "seconds": 6.492109208,
+                        "tokens_per_second": 2523.6790502246276
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.223253572340493,
+                        "gradient_norm": 4.785106139811028,
+                        "seconds": 6.848125,
+                        "tokens_per_second": 2392.479693346719
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854721663,
+                        "gradient_norm": 4.103469022760888,
+                        "seconds": 5.011928334,
+                        "tokens_per_second": 3269.0012522433644
+                    }
+                ]
+            }
+        }
+    ],
+    "maximum_loss_difference": 3.839318196696695e-9
+}

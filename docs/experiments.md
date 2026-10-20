@@ -162,6 +162,35 @@ To repeat a five-update benchmark with a separately built native library:
 php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php PATH_TO_LIBRARY
 ```
 
+## Microbatch sizing
+
+A short sweep kept each optimizer update at 64 windows × 256 tokens and changed
+only the number of windows processed together. Every case started from the same
+random weights and data seed, running five full updates. The main trainer stayed
+active throughout. Measurements are listed in execution order:
+
+| Microbatch × accumulation | Time for five updates | Peak PHP memory |
+| --- | ---: | ---: |
+| 8 × 8 | 28.49 s | 516 MB |
+| 16 × 4 | 15.26 s | 908 MB |
+| 8 × 8, repeated | 18.17 s | 516 MB |
+| 16 × 4, repeated | 17.05 s | 908 MB |
+| 32 × 2 | 25.94 s | 1,692 MB |
+| 16 × 4, repeated again | 27.29 s | 908 MB |
+
+Corresponding losses differed by at most 3.84×10⁻⁹. Memory use increases clearly,
+but timing varies substantially even for identical configurations. The best
+16-window result is encouraging; these measurements do not establish a stable
+speedup under the machine's changing load. The live run retains 8 × 8.
+
+All [raw measurements](results/microbatch-sweep.json) are retained. To repeat a
+case, pass an optional microbatch to the benchmark; accumulation is adjusted
+automatically to keep the effective batch unchanged:
+
+```sh
+php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php native/build/libtinystory.dylib 16
+```
+
 ## Native versus pure PHP
 
 The independent PHP driver can also resume a trained checkpoint, calculate
