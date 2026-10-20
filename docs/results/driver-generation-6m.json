@@ -1,0 +1,17 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0002000",
+    "weights_sha256": "39eb5a229aabe5e81cd8779f613f4dd40e68fdbdb84dac3331b56b00d16641e2",
+    "parameters": 5853184,
+    "prompt": "Once upon a time,",
+    "generation": {
+        "maximum": 12,
+        "temperature": 0.5,
+        "top_k": 40,
+        "seed": 2003
+    },
+    "native_output": "Once upon a time, there was a little boy named Tim. Tim loved to play\n",
+    "php_output": "Once upon a time, there was a little boy named Tim. Tim loved to play\n",
+    "native_output_sha256": "a21386731abe07acd1706609ca1afc6b7e7637e7b2216d7812201642a6cf2c11",
+    "php_output_sha256": "a21386731abe07acd1706609ca1afc6b7e7637e7b2216d7812201642a6cf2c11",
+    "identical": true
+}

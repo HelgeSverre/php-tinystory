@@ -282,6 +282,21 @@ php85 -d memory_limit=2G examples/benchmark-driver.php runs/tiny-pilot php
 
 The benchmark only changes its in-memory copy; it does not save a checkpoint.
 
+The trained **5,853,184-parameter** checkpoint at step 2,000 was also loaded
+through both CLI drivers. With the same prompt, seed, temperature, and a limit
+of 12 new tokens, their outputs were byte-for-byte identical. The
+[comparison record](results/driver-generation-6m.json) preserves both outputs
+and their hashes. This checks practical interchangeability on the larger trained
+model; it does not imply that float32 and PHP double arithmetic will produce
+identical text for every long sampled continuation.
+
+```sh
+php85 -d ffi.enable=1 bin/tinystory sample runs/stories-6m/checkpoints/step-0002000 \
+    'Once upon a time,' --tokens=12 --temperature=0.5 --seed=2003
+php85 -d memory_limit=2G bin/tinystory sample runs/stories-6m/checkpoints/step-0002000 \
+    'Once upon a time,' --tokens=12 --temperature=0.5 --seed=2003 --backend=php
+```
+
 ## Recovery smoke check
 
 A separate CLI run was sent SIGINT during training. It finished its active
