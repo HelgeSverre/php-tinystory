@@ -209,6 +209,17 @@ common. This checkpoint does not establish a clear improvement in coherence over
 step 2,000, despite its better next-token loss. All 24 outputs are retained;
 training continues with the same existing corpus and configured schedule.
 
+The checked-in sampling script can reproduce either free-story set directly:
+
+```sh
+php85 -d ffi.enable=1 examples/sample-suite.php runs/stories-6m/checkpoints/step-0002500 0.8 free
+php85 -d ffi.enable=1 examples/sample-suite.php runs/stories-6m/checkpoints/step-0002500 0.5 free
+```
+
+Both commands were checked against the earlier saved sets: all 16 generated
+outputs and settings match, after resolving the checkpoint path. The original
+continuation command also remains byte-for-byte identical for all eight outputs.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

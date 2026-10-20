@@ -141,6 +141,10 @@ php85 -d ffi.enable=1 examples/sample-suite.php runs/my-stories \
 php85 -d ffi.enable=1 examples/sample-suite.php runs/my-stories 0 \
     > runs/my-stories/assessment-greedy.json
 
+# Eight free stories: two openings, four seeds each, up to 256 tokens.
+php85 -d ffi.enable=1 examples/sample-suite.php runs/my-stories 0.8 free \
+    > runs/my-stories/free-stories.json
+
 # The exact same checkpoint format also works with our PHP implementation.
 # Start with a small checkpoint and short continuation: scalar PHP is slow.
 php85 -d memory_limit=2G bin/tinystory sample runs/tiny-demo \
