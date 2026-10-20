@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0001500",
+    "weights_sha256": "13c8d03f5e92a0535ee70598e645f6893b0c1a4fad6a64712d7d3bda048381da",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She loved to take it and walk around the house.\nMommy said, \"Mia, this is the biggest feather. And please you'll take a closer and soon, it's time to go home.\"\nMia was excited to take the feather back. She jumped closer and closer to the tree: It was just the feather, and it was going to bring it back in.\nShe asked her mom, \"Can I pick it?\"\nHer mom smiled and said, \"Of course, you can, but be careful. It's mine. It will be too sharp like it.\"\nMia felt so happy that she"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He felt scared and did not know what to do. He tried to jump out of the stick, but it was too deep. He ran to the old rock, but he was too quick. He hurt a lot. He tried to run away, but he fell on the big rock. He was very scared.\nThen, Ben saw that he was wrong. He saw that he was very sad. He wanted to help, so he flew over to get a chair. He got a cloth and tried to push it. But when he was about to stop, he felt very naughty. His mom did not listen and pulled him out of"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox said, \"I can't talk. I was shy. Can I be my friend?\" The rabbit said, \"Yes, you can help you with me. We can read books.\"\nThe fox walked to the fox. The fox said, \"Okay, little rabbit. We can help you. We can play some more.\" The rabbit agreed. They both sat in the forest and watched the rabbit. They became good friends and played together every day. The fox was happy to be back at the bird's help."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " saw that the ground was very big and shiny. She couldn't believe it and jumped tongue howver she was to move. Skea was disappointed that Sasta had not taken in her way.\nEga told him that even though she was sad, it had no friends that her. She said that the water was special and they could not be sad.\nSuddenly, the water started to move. It swam very fast and made it hard. They looked so heavy that it was too hard to make the rain too high. They had to make a nest in size and was very worried about how big the"
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they both wanted to eat it.\n\"Let's go get it!\" said Ella. \"Let's go!\"\n\"No, we can't!\" she said.\nThey tried to think of a story about who was different.\n\"Let's go of a show,\" said Bobby. \"We need to go on an adventure!\"\n\"But we need to do it,\" said Andy. \"We have to be nice and share it.\"\n\"Let's leave the show,\" said Ella.\nThey decided to take turns the show and the show was allowed to take it. They did it again"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot asked his mom, \"Can you open the door?\" His mom said, \"No, I am looking for the robot, it's not there.\"\nThe robot did not listen and kept looking. Suddenly, the robot touched the door. It was sharp. The robot tried to push it, but it was too heavy. He tried and tried, but it was too hard. He tried and tried, but it could not open.\nThen, something unexpected happened. The robot turned into a toy mouse. The mouse was very big and small. The robot tried to bite, but it did not move. It was not"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw the puppy. He looked at the puppy in his hand and said, \"I am scared, who are hurt and I was scared, so I don't want to hurt you.\"\nThe puppy wagged its tail, \"I am sorry, I didn't know who was wrong. I just wanted to see how scary the puppy is.\"\nThe puppy felt sad and said, \"It's okay, let me help you.\"\nThe puppy smiled and showed the puppy a new friend. They had fun playing together, feeling happy and happy. The puppy and the puppy became best friends, and they played together every day"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Jane, had no friends to play with. Jane had an idea. She decided to give her some food.\nMark wanted to take the honey. He went to Jane's house and said, \"Can we have some?\" Jane said, \"Yes, let's share the honey with my family.\" They all played together and had lots of fun.\nAfter a while, Jane and Jane went home with their fish, and their family. They were all very tired and went home with their new friend. They learned that being careful and sharing is important. It is important to always be happy and honest."
+        }
+    ]
+}

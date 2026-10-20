@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0001500",
+    "weights_sha256": "13c8d03f5e92a0535ee70598e645f6893b0c1a4fad6a64712d7d3bda048381da",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She liked to play with it, but she was scared of them. She wanted to be scared of her friend.\nMia had an idea. She found a long stick and tied it to her hand. She put the stick in her pocket and gave it to her mom. \"Look, mom! I'm so sorry! I'm sorry, Mia. I'm sorry. I didn't mean to hurt you.\"\nHer mom smiled and said, \"It's okay, Mia. We can play with the stick again. We'll be kind to you and play together.\"\nMia smiled and said, \""
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He had a stick and a stick. He was very happy.\n\"Look, Lily, a stick!\" Ben said, pointing at the stick. \"You need to use the stick, Ben!\"\n\"I'm sorry, Ben,\" Lily said, pointing to a stick. \"I'm sorry, Ben. I'm sorry. I didn't know it was a toy. I just wanted to play with it.\"\nBen looked at Lily's stick. He saw that he was sad. He did not want to play with the stick. He thought that was too big.\n\"Ben, I'm"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox wanted to help the bird, so he said, \"Hey, little bird! What is wrong?\"\nThe bird said, \"I can't catch you! I am lost.\"\nThe bird thought and said, \"Don't worry, I will help you.\" The bird flew up to the bird and said, \"I will help you find your home.\"\nThe bird flew down to find the bird's home. The bird was so happy to have his home. The bird said, \"Thank you, bird, for helping me.\"\nThe bird flew away and went away. The bird was so happy."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " saw something strange. It was a big, shiny thing on the ground. It was an ambulance, who worked in the ambulance.\n\"Welcome, ha,\" said the ambulance. \"Do you want to be my friend?\"\n\"No, it's mine!\" said the ambulance. \"We were not nice. We were just playing in the park. We should not be friends anymore.\"\nThe ambulance was sad and angry. It did not want to be friends anymore. It was not a bad thing. It was a bad ending for the ambulance."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they decided to go to the park and play with the cookie.\n\"Look, Ella! I found a cookie!\" Tim said.\n\"Yes, it's mine!\" Ella said.\nThey went to the park and saw a big cake on the ground. They wanted to share the cake.\n\"Let's share the cake with our friends!\" Sam said.\n\"Okay, let's share the cake!\" Ella said.\nThey took the cake and ate it together. They were happy.\nBut then, something unexpected happened. A big dog came and took the cake away. The dog was sad.\n"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot went to the park to play. She saw a big tree and wanted to climb it.\nThe robot went up and up, but it was too high. It was too high. The robot tried to climb, but it did not move. The robot climbed and climbed on the tree.\nThe robot was sad and did not want to fall. It tried to climb the tree, but it was too high. The robot tried to reach the tree, but it could not reach it. The robot did not reach the tree.\nThe robot tried again, but the tree fell on the ground. The robot was sad and could"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw the puppy. He was so excited!\n\"Can I have the puppy?\" he asked. \n\"Yes, you can!\" Jack said.\nThe puppy was so excited. He ran to the puppy's hand and said, \"I'm sorry, I'm sorry. I'm sorry, I'm sorry I was mean. I didn't mean to break your puppy.\"\nThe puppy felt sorry for Jack. He said, \"Sorry, I'm sorry. I forgive you. I forgive you.\"\nThe puppy was happy. He hugged him and said, \"I'm sorry,"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", a small girl named Lily, saw him and asked, \"Why are you sad?\"\n\"I lost my toy. I lost it in my bed.\" Lily said, \"I can't find my toy. Can you help me find it?\"\nLily thought for a moment and said, \"I will help you find your toy.\" She went to the kitchen and found a big box. She picked up the toy and brought it to her mom. They looked in the kitchen and found the shiny toy. They were so happy!\nBut then, something unexpected happened! The toy started to move! It jumped out of the bed"
+        }
+    ]
+}

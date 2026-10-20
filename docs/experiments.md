@@ -133,6 +133,32 @@ The assessment script now accepts an optional temperature. Its default output
 was checked against the original step-500 artifact and matched byte-for-byte.
 Training continues with the existing model, data, and learning-rate schedule.
 
+### Step 1,500 assessment
+
+At 1,500 updates / 24,576,000 tokens, the same fixed-window validation loss is
+**2.00958** (perplexity 7.46018). Three complete sample sets are retained:
+
+- [Standard continuations](results/stories-6m-step-1500.json): the original
+  eight prompts, temperature 0.8, top-k 40, and 128-token limit.
+- [Temperature 0.5 comparison](results/stories-6m-step-1500-temperature-05.json):
+  the same prompts, seeds, checkpoint, and length limit.
+- [Free generation](results/stories-6m-step-1500-free.json): the same two broad
+  openings and four seeds per opening used at step 1,000, with the length limit
+  increased to 256 tokens so stories have more room to finish.
+
+The standard continuations still change characters, abandon the premise, and
+sometimes produce nonsensical phrases. Temperature 0.5 does not consistently
+fix these problems. The longer free samples show recognizable themes: one
+follows Lily trying to clean a room, making a mess, and getting help. Yet its
+wording and references remain confused, and the other outputs frequently drift
+or contradict themselves. This is partial progress, not a reliable coherent
+story generator. The longer free-generation limit also means that complete
+outputs are not an identical-length comparison with the step-1,000 set.
+
+Training continues toward the configured 100M-token budget using the existing
+corpus. No output selection, new training data, or sampling-default changes were
+used to improve the reported result.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the
