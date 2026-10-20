@@ -338,13 +338,24 @@ forward passes when the context slides, because learned absolute positions
 make the old cache invalid. The assessment script explicitly retains full
 forward passes for continuity with previous results.
 
-On checkpoint 3,000, the same seeded cookie-sharing passage took 0.239 seconds
-with native full forwards, 0.088 seconds with native caching, and 26.645 seconds
-with PHP caching. These timings include prompt prefill and exclude checkpoint
-loading. Training and other assessments ran concurrently, so they are individual
-observations rather than isolated throughput guarantees. All three texts are
-byte-identical to the previously verified full-PHP passage. The earlier PHP
-full-forward run was not precisely timed; no speedup ratio is inferred from it.
+On checkpoint 3,000, the same seeded cookie-sharing passage was measured with
+both inference paths:
+
+| Driver and mode | Generation time |
+| --- | ---: |
+| Native, full forward | 0.239 s |
+| Native, cached | 0.088 s |
+| PHP, cached, first measurement | 26.645 s |
+| PHP, full forward | 1,047.873 s (17 min 28 s) |
+| PHP, cached, immediately after the full run | 24.618 s |
+
+All five outputs are byte-identical. Timings include prompt prefill and exclude
+checkpoint loading. The observed PHP full/cached wall-time ratio is **42.6×**,
+but this is not a controlled estimate of the cache's speedup: training ran
+concurrently, and unrelated host load varied substantially. During the full
+run, the machine's one-minute load average reached 50.94. The practical result
+is that the cached pure-PHP showcase produced this complete passage in about
+25 seconds, while the native driver remains far faster.
 
 The cache also reproduced all 24 saved checkpoint-4,000 native samples exactly.
 That is a regression check on these inputs, not a claim of bitwise agreement for

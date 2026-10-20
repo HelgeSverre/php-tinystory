@@ -1,6 +1,6 @@
 {
     "host": "Apple M2 Max, PHP 8.5.10",
-    "timing_scope": "One seeded complete generation per variant, including prompt prefill, excluding checkpoint loading. Main training and other assessments ran concurrently; these are observations, not isolated throughput guarantees.",
+    "timing_scope": "Five seeded complete generations: native full, native cached, PHP cached, PHP full, PHP cached repeat. Timings include prompt prefill and exclude checkpoint loading. Main training ran concurrently; other machine workloads varied substantially. These are observed wall times, not controlled throughput guarantees.",
     "measurements": [
         {
             "checkpoint": "runs/stories-6m/checkpoints/step-0003000",
@@ -52,6 +52,40 @@
             "prompt": "Sam and Ella found one cookie. They both wanted it, so",
             "completion": " they both wanted the cookie. They both wanted the cookie and decided to share the cookie.\nSam and Ella were very happy. They wanted to share the cookie. They shared the cookie and had a great day. They became best friends and shared many cookies together.",
             "text_sha256": "b238b6301deb37a30dbeb49c89c538c1c1f63ae974ae26e9cc7f1b495cb3a9b0"
+        },
+        {
+            "checkpoint": "runs/stories-6m/checkpoints/step-0003000",
+            "weights_sha256": "31ea199adc90078348087af8d5c534af6b6d222be585c51f652f7f0c2567dad2",
+            "backend": "php",
+            "mode": "full",
+            "parameters": 5853184,
+            "generation": {
+                "maximum": 128,
+                "temperature": 0.8,
+                "top_k": 40,
+                "seed": 1004
+            },
+            "seconds": 1047.873063041,
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "completion": " they both wanted the cookie. They both wanted the cookie and decided to share the cookie.\nSam and Ella were very happy. They wanted to share the cookie. They shared the cookie and had a great day. They became best friends and shared many cookies together.",
+            "text_sha256": "b238b6301deb37a30dbeb49c89c538c1c1f63ae974ae26e9cc7f1b495cb3a9b0"
+        },
+        {
+            "checkpoint": "runs/stories-6m/checkpoints/step-0003000",
+            "weights_sha256": "31ea199adc90078348087af8d5c534af6b6d222be585c51f652f7f0c2567dad2",
+            "backend": "php",
+            "mode": "cached",
+            "parameters": 5853184,
+            "generation": {
+                "maximum": 128,
+                "temperature": 0.8,
+                "top_k": 40,
+                "seed": 1004
+            },
+            "seconds": 24.617523042,
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "completion": " they both wanted the cookie. They both wanted the cookie and decided to share the cookie.\nSam and Ella were very happy. They wanted to share the cookie. They shared the cookie and had a great day. They became best friends and shared many cookies together.",
+            "text_sha256": "b238b6301deb37a30dbeb49c89c538c1c1f63ae974ae26e9cc7f1b495cb3a9b0"
         }
     ],
     "native_saved_sample_parity": {
@@ -59,5 +93,12 @@
         "weights_sha256": "9f3f859bf13076608d394f8f0deadb41253f917e72184d553d472a95eaef8d33",
         "samples_checked": 24,
         "differences": []
+    },
+    "php_full_then_cached_comparison": {
+        "full_seconds": 1047.873063041,
+        "cached_seconds": 24.617523042,
+        "observed_wall_time_ratio": 42.56614531255732,
+        "identical_output": true,
+        "qualification": "The full run was immediately followed by the cached repeat. Host load changed during the full run, including a measured one-minute load average of 50.94 at 23:44 UTC; the wall-time ratio is not an isolated algorithm speedup estimate."
     }
 }

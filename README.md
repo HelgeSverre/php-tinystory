@@ -163,11 +163,12 @@ values while the context grows. Once the window slides, generation recomputes
 it because every learned position changes. The assessment script retains full
 forward passes to keep its original comparison protocol.
 
-The cached PHP driver generated the complete cookie-sharing passage in **26.6
-seconds**, excluding checkpoint loading, on the M2 Max during training. The
-native driver took 0.088 seconds for the same passage. All text matched the
-previous full-forward output. See the [measurements and parity checks](docs/results/inference-cache.json)
-for the scope of this comparison; scalar PHP is still a demonstration driver.
+The cached PHP driver generated the complete cookie-sharing passage in **24.6–26.6
+seconds**, excluding checkpoint loading, on the M2 Max during training. A timed
+full-forward PHP run took 17 minutes 28 seconds. The native cached driver took
+0.088 seconds for the same passage. All text matched. Machine load varied during
+these runs; see the [measurements and parity checks](docs/results/inference-cache.json)
+for their scope. Scalar PHP is still a demonstration driver.
 
 Validation reports mean next-token cross-entropy in nats and its exponential,
 perplexity. These values are comparable only with the same tokenizer and
