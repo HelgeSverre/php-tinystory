@@ -31,5 +31,13 @@ Deduplication compares SHA-256 of trimmed full story text and reserves
 validation examples before admitting training examples. No exact duplicates
 were removed in this particular subset.
 
+A spot-check selected four training stories with seed 20261020: zero-based
+indices 33,263, 60,037, 139,963, and 176,578. Their prepared token sequences were
+located by story boundaries, decoded, and compared with the trimmed source
+text; all four matched exactly. The [check record](results/prepared-story-check.json)
+retains byte offsets, token counts, and both text hashes. These four source
+stories have stable characters and understandable plots. This is a small
+content and preparation check, not a quality audit of the whole corpus.
+
 No additional generated training data or paid generation API calls are used.
 Strings inside unit tests are test fixtures, not additions to the training set.
