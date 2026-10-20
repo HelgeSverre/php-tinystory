@@ -5,7 +5,7 @@ kernels, and Accelerate. These are CPU/BLAS measurements, not GPU measurements.
 
 ## Correctness gates
 
-30 Pest tests pass. This includes:
+38 Pest tests pass, with 14,343 assertions. This includes:
 
 - Pure-PHP/native forward and every-parameter gradient parity.
 - Finite differences through every parameter family.
@@ -15,6 +15,8 @@ kernels, and Accelerate. These are CPU/BLAS measurements, not GPU measurements.
 - Native checkpoints loading in PHP.
 - Native optimizer recovery producing identical next-update bytes.
 - Full trainer recovery reproducing uninterrupted final weights and moments.
+- Cached inference matching full-forward logits, including context rollover.
+- Seeded cached/full sampling and independent sessions on both drivers.
 
 ## Small real-corpus pilot
 
