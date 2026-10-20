@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0003000",
+    "weights_sha256": "31ea199adc90078348087af8d5c534af6b6d222be585c51f652f7f0c2567dad2",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Lucy. She had a big, soft bed and a soft bed. Every day, Lucy would wake up and play with her friends.\nOne sunny day, Lucy went to the park with her mom. She saw a big tree with a small hole in it. Lucy thought it would be fun to hide under the tree. She put her hands in the hole and closed her eyes.\nAs Lucy played, she saw a small, sad dog. The dog looked sad and scared. Lucy wanted to help the dog feel better. She said, \"Don't worry, little dog. I will help you.\" So, Lucy and the dog played together. They had fun and became good friends."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toys. One day, Tim found a big, red ball. Tim was very happy. He wanted to play with the ball.\nTim ran to the ball and tried to play with it. But the ball did not fit. It was very big and strong. Tim was sad. He wanted to play with the ball, but he did not know how to fit it.\nTim had an idea. He would fill the ball with a stick. He would use the stick to make it fit. He would roll the ball very fast. The ball would fit in the ball. Tim was happy. He played with the ball all day long. And Tim was happy with his new ball."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little boy named Tim. Tim was a very lucky boy. He loved to play with his friends in the park. One day, Tim saw a big tree with lots of fruit. He wanted to eat the fruit, but he was too small.\nTim's friend, Sam, saw him looking at the fruit. Sam said, \"I want to eat the fruit, but it is too high. It is too high.\" Tim was sad, but he knew Sam was right. So, they both ate the fruit together.\nAs they ate the fruit, they became good friends. They played and ate the fruit together. Tim learned that it is good to share with others. He learned that sharing can make friends and make everyone happy."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little girl named Lily. She loved to play with her toys. One day, she found a big box. The box had a picture of a cat on it. Lily was very happy.\nLily wanted to open the box. She opened the box and found a picture of a cat. She opened the box and saw a cat. The cat was very happy to see Lily.\nLily said, \"Thank you, cat! You are a good friend.\" The cat smiled and said, \"You are welcome, Lily. I am happy to have a new friend.\" Lily and the cat played together all day. They had lots of fun. And they were the best of friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy found a big, shiny rock. He wanted to show his friend, the big bear named Lily. \"Look, Lily! I found a shiny rock!\" said Remy. Lily was happy and said, \"Wow, Remy! That's a big shiny rock!\"\nRemy and Lily played with the shiny rock all day. They saw a big, pretty flower. They had a lot of fun. When it was time to go home, they said goodbye. Remy and Lily were very happy to have a new friend."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was hopping in the woods. He saw a big tree with lots of pretty leaves. Remy wanted to climb the tree, but his friend, a small bird named Benny the turtle, saw him.\n\"Hi, Remy!\" said Remy. \"Do you want to climb the tree?\"\n\"Yes, Remy!\" said Benny. \"I want to climb the tree, but I am scared of the big tree.\"\nRemy was happy to have a friend. He climbed the tree and climbed up. He climbed up and took a long time. Soon, Remy climbed the tree with a big smile on his face.\nBut then, something unexpected happened. The big tree turned into a big, friendly dog! The dog said, \"Thank you for climbing, Remy, for helping me!\" Remy and Benny were surprised but happy. They played in the tree all day, and they were the best of friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy was hopping in the forest. He saw a big tree with lots of yummy fruits. Remy wanted to eat the fruits, but he was too small to reach them. Remy was sad and wanted to make a big cake.\nA wise old owl saw Remy and asked, \"Why are you sad, Remy?\" Remy told the owl about the big red fruits and the yummy fruits. The owl told Remy that he needed to eat the fruits, but he could not find the fruits.\nThe wise old owl told Remy that he needed to eat them. Remy was sad and did not know what to do. Then, a little bird flew down and saw Remy and asked, \"Why are you sad?\" Remy told the little bird about the big red fruit. The little bird told Remy that the big, red fruit was gone. The little bird was very sad and could not eat the yummy fruits.\nThen, something unexpected happened. The big red fruit fell down. Remy and the little bird were very surprised. They learned that sometimes, things can be good, even when you are sad or small. From that day on, Remy and the little bird became best friends and always helped each other."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was hopping in the forest. He saw a big tree and wanted to climb it. Remy hopped and climbed, but he was too small. He was sad.\nThen, a wise old owl saw Remy and asked, \"Why are you sad?\" Remy said, \"I lost my way home.\" The wise old owl told Remy that it was a good idea.\nThe wise old owl told Remy that he should not climb the tree. Remy listened to the owl and tried to climb the tree. He climbed up the tree and climbed. He was very happy and said, \"Thank you, wise old owl!\"\nFrom that day on, Remy and the owl became good friends. They played together every day. Remy learned that being kind and kind was more important than being big."
+        }
+    ]
+}

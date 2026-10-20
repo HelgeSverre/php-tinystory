@@ -220,6 +220,36 @@ Both commands were checked against the earlier saved sets: all 16 generated
 outputs and settings match, after resolving the checkpoint path. The original
 continuation command also remains byte-for-byte identical for all eight outputs.
 
+### Step 3,000 assessment
+
+At 3,000 updates / 49,152,000 tokens, fixed-window validation loss is **1.75508**.
+The [expanded evaluation](results/stories-6m-step-3000-evaluation.json) gives
+**1.79643** over 65,536 held-out tokens (perplexity 6.02811), compared with 1.93141
+at step 2,000 under the same protocol. Three complete sets are retained:
+
+- [Eight prescribed continuations](results/stories-6m-step-3000.json).
+- [Eight free stories at temperature 0.8](results/stories-6m-step-3000-free.json).
+- [Eight free stories at temperature 0.5](results/stories-6m-step-3000-free-temperature-05.json).
+
+The cookie-sharing continuation is a clear, short success: Sam and Ella both
+want the cookie, decide to share it, and do so. The text repeats itself, but
+keeps its characters and resolves the opening problem. The boat continuation
+also begins with a relevant action, using the stick to move the boat, before
+drifting into an unrelated ball game. Most other prescribed continuations still
+lose the premise or confuse identities.
+
+At temperature 0.5, the free story beginning “Once upon a time,” with seed 2000
+follows Lucy to the park, where she meets a sad dog, offers to help, and plays
+with it. Its repeated reference to a bed and the tree-hole episode are weak
+lead-ins, but the central interaction and ending are understandable. Other
+outputs still expose major gaps: fruit becomes reachable without an explanation,
+a ball fits inside itself, and a bird is also called a turtle. Temperature 0.8
+continues to produce more disconnected events and character changes.
+
+These are concrete examples of limited proof-of-concept coherence within the
+full retained sets. They do not establish reliable story generation or prompt
+following. The same run continues toward its configured 100M-token budget.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

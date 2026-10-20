@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0003000",
+    "weights_sha256": "31ea199adc90078348087af8d5c534af6b6d222be585c51f652f7f0c2567dad2",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She asked her mother if she could have a look. Her mommy said no, but she had to take her to the library with them. \nMia didn't have enough money to buy the book. She was very excited and excited to find it. \nWhen she got there, she saw a big panda. He thought it looked very nice and she wanted it. She jumped over and asked if she could take it. Her mommy said yes, but she was too excited. \nMia was so excited! She ran to the library and found a secret book. When she was at home, she was so excited that she wanted to"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He used the stick to make it move. He was very happy with his new toy boat.\nOne day, Ben was playing with his toy boat on the tree. He was very fast and strong. He saw his friend, Sam, playing with a ball. He wanted to play with it too. So, he got on the ground and took the ball from Sam.\nSam saw the ball and said, \"Wow, that's a nice ball! I want to play with it too!\" Sam was happy too. He and Sam played with the ball together, and they had fun.\nAs they played, they saw a"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox was very brave and he was scared of the bird. It was sad that he was not so nice to have a salad for the bird.\nOne sunny day, the fox brought some carrots for the bird's nest. They were so happy to eat the carrots. The bird sang a beautiful song about the fox's food. The fox was very happy and thanked the bird.\nSoon, the fox was all better and started to eat his salad. They were all very happy. They ate the salad and played together. The fox was not nervous anymore. He had a new friend at the forest."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " saw a tiny bug. The bug was very happy and jumped up, and it had found a place to land far.\nBefore the bunny, the bug sat in the tree, he sat under a big tree. The sun began to rise. The plant looked up and saw the warm sun rise. They started to feel happy and safe.\nThen, a little bird came to the tree too. The bird saw the bug and wanted to help. The bird used its beak to scare the bug away. The bug was happy and thanked the bird. They became good friends and talked together every day."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they both wanted the cookie. They both wanted the cookie and decided to share the cookie.\nSam and Ella were very happy. They wanted to share the cookie. They shared the cookie and had a great day. They became best friends and shared many cookies together."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the yellow robot met a talking cat. The cat said, \"Hello, I am Mr. Clooking.\"\nThe dog said, \"I can talk too!\" The cat said, \"I can help you get the gift to the party.\" The dog gave the cat his toy and they all played together.\nThe next day, the red robot and the cat were friends. They saw a big tree and the green park. They played under the tree and had a fun day. And they all became friends."
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw the wet and the little puppy. He waved at him, and said, \"Thank you, sir, Max! You are very good at running!\"\nThe little puppy was so happy that he quickly stopped, very thankful for the help. He said goodbye to his family and went back home with his new big hug on his face."
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": " said, \"I must help you, dragon. I will give you a special wish.\" The dragon went to look for a new toy.\nThe dragon felt sad. He did not want to give the bear a wish to be a special friend. But the dragon was still shy, so he did not give the bear the bear a wish. He wished he could have a friend to be like the dragon.\nThe fairy was grateful to the dragon. She waved goodbye and went home. She wished they could have a friend to play with. She wished she could be a prince. The dragon said, \"I want to be your friend"
+        }
+    ]
+}
