@@ -14,6 +14,9 @@ abstract class Backend
 
     abstract protected function allocate(int $count): array|CData;
 
+    /** Copy into a fresh, validated destination; offsets and sizes count elements. */
+    abstract protected function copyBuffer(Tensor $source, Tensor $destination, int $offset): void;
+
     /** Internal primitive dispatch. No model or training logic crosses this seam. */
     abstract protected function kernel(string $name, mixed ...$arguments): mixed;
 
@@ -100,6 +103,20 @@ abstract class Backend
 
         // Read-only view in the model. Native buffers share ownership; PHP arrays use CoW.
         return new Tensor($shape, $x->kind, $x->buffer);
+    }
+
+    /** Concatenate matrices without converting the driver's numeric representation. */
+    final public function appendRows(Tensor $a, Tensor $b): Tensor
+    {
+        $this->check($a, $b);
+        if (count($a->shape) !== 2 || count($b->shape) !== 2 || $a->shape[1] !== $b->shape[1]) {
+            throw new InvalidArgumentException('Row concatenation requires matrices with the same width.');
+        }
+        $out = $this->zeros([$a->shape[0] + $b->shape[0], $a->shape[1]]);
+        $this->copyBuffer($a, $out, 0);
+        $this->copyBuffer($b, $out, $a->size);
+
+        return $out;
     }
 
     /** Matrix multiplication, optionally batched; rank-2 operands broadcast over batches. */

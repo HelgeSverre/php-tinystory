@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0004500",
+    "weights_sha256": "adc4afa1ae4b0b7f4038b985f11d79b2895b484a12d5a9a15be50b3019a2a3b3",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She loved her orange feather and showed it to her grandmother.\n\"Look at my feather!\" Mia said with joy.\n\"Yes, it looks great!\"\n\"I like your orange feather!\"\nMia smiled and put the feather in her pocket. It made her smile.\n\"Maybe we can be my friends today,\" she said.\nBut then, one of Mia had an idea. She asked her grabbing for a big leaf.\n\"Look, I have a leaf in my pocket. It's very pretty.\"\nMia took the leaf from the pocket and put it in her pocket.\n"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He said, \"Ouch! That hurts!\"\nLily was scared. She said, \"No, Ben, don't worry. I can go get something else.\"\nBen and Lily ran to the boat. They pushed the string with their hands. They tried to put the string back on the boat. But it was too late. The boat fell off the boat. The boat was broken.\nBen and Lily screamed. They did not know what to do. They cried and ran to their mom. They told her what happened. Their mom hugged them and said, \"I told you they had to be brave and not push"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox said, \"I will take you.\"\nA few years, a kind bird flew by and saw the fox. The bird said, \"I'll help you get to see the bird!\" The fox helped the bird get onto the bird's head.\nThe bird flew away and the fox and the bird became best friends. They played together every day. The fox learned that sharing was important and that it's good to help others when they need it. And they lived happily ever after."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was very thirsty. She wanted to drink some water, so she began to drink it quickly. Norlea knew she should be careful near the dry plant every day.\nNora said goodbye to the plant and thanked the plant. As she walked back home, she was a bit careful not to eat the dry plant. But the plant made her way back to her home.\nHer mom was very proud of her for being brave and helping the plant grow. She put a small plant in the sun and went to bed. Nora was so happy that she was careful not to touch it. \nThe End."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they started to take the cookie. But, when they tried to take it, they saw a big, scary monster. The monster was angry and said, \"Give me the cookie!\"\nSam and Ella started to fight over the cookie. They were scared of the monster and started to chase the monster. The monster was very mean and did not listen.\nAt last, the monster caught the cookie and tried to take it away. But the monster was too strong and it ran away. Sam and Ella were very sad and angry. They both cried and learned their lesson."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot stopped in front of the door. They looked up at the window and saw that the sun was shining bright. The robot was very excited to see the sun.\nThe robot said, \"Hello, little girl. What is a nice sun?\" The little girl said, \"I don't know, Mr. Craster.\" The robot said, \"I can show you my toy car.\" The little girl was happy and said, \"Thank you, robot!\" They played with the toy car all day.\nBut then, something unexpected happened. The toy car started to increase again! It was not a toy"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he was surprised when he saw the puppy. Dad shouted, \"We need to escape!\" But Dad was careful and they couldn't get free. Dad said, \"Don't worry, we will go outside!\" They were in the garden, but the puppy was still a little bit scared.\nDad told the dog to look and look for the puppy. But it was too late. The puppy was gone. The neighbor ran to the grass and looked around. Suddenly there was the puppy! The neighbor was worried and said, \"Who's there?\" The neighbor said, \"We are here to save our neighbor!\" The neighbor"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Tim, had to go inside the house to get a better nightmare. She did not like the noise. She said, \"Oh no! Tim, I need to sleep.\"\nTim's mom saw what happened and came into the room. She said, \"Don't worry, Tim, it will be okay. We can fix your bed together.\" Tim was happy, and they sat in the dream. When they got to bed, they felt good about what they could do next time."
+        }
+    ]
+}

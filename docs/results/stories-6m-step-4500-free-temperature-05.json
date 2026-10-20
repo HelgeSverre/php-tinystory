@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0004500",
+    "weights_sha256": "adc4afa1ae4b0b7f4038b985f11d79b2895b484a12d5a9a15be50b3019a2a3b3",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Mia. Mia loved to play outside in the big park. One day, she saw a big, scary dog. The dog was very loud and did not like the noise. Mia was scared, but she wanted to be brave.\nMia asked the dog, \"Do you want to play with me?\" The dog just looked at Mia and said, \"Okay, I will help you.\" So, Mia and the dog played together. They ran and jumped, and they were very happy.\nBut then, something unexpected happened. The dog started to grow bigger and bigger. It was not a dog, but a big, friendly dog! The dog said, \"Thank you for playing with me. I was stuck in the tree, but I was stuck in the tree!\" Mia, the dog, and the dog were surprised. They all became friends and played in the park together."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Sue. Sue loved to play with her toys. One day, she found a big box in her room. She was very curious about what was inside.\nSue went to her mom and said, \"Mom, I found a big box!\" Her mom smiled and said, \"That's a surprise, Sue. Let's open it and see what's inside.\"\nSue opened the box and found a big, yummy cake. She was very happy and said, \"Thank you, Mom! I love cake!\" Sue and her mom went to the cake and ate the cake together. They were all very happy."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. Lily loved to play outside with her friends. One day, she found a big, shiny rock. Lily was very happy and wanted to show her friends the rock.\nLily ran to her friend, Tom, and said, \"Look at this shiny rock! It is so shiny!\" Tom looked at the rock and said, \"Wow, it is so pretty! Let's play with it!\" They took turns holding the rock, laughing and having fun.\nBut then, something unexpected happened. The shiny rock started to move! It was not a rock at all, but a big turtle! The turtle said, \"I am a magic turtle. I can help you find your way home.\" Lily and Tom were surprised but happy. They went back home and the magic turtle helped them find the way home."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play outside with his toy cars. One day, he saw a big, red ball in his yard. He wanted to play with it, but it was too big.\nTim's friend, Sam, came over and said, \"Can I play with your red ball, please?\" Tim said, \"Yes, but be careful.\" Sam picked up the red ball and threw it. The ball went far away, and Tim was sad.\nTim's mom saw him and said, \"Don't worry, we can fix the red ball.\" They worked together to fix the red ball. Then, they put the red ball back in the yard. Tim was happy and said, \"Thank you, Mom!\" They played with the red ball all day, and they were the best of friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy went for a walk. He saw a big tree and wanted to play with his friends. While walking, he saw a big, red ball. He wanted to play with it, but he was too small.\nRemy tried to climb the tree, but it was too heavy. He felt sad. Then, he had an idea! He would make a big, strong wind. He would help his friends get the ball.\nRemy and his friends worked together to climb the tree. They used the big wind to lift the ball. They were very happy. The wind was strong and made the tree strong. Remy and his friends were proud of their hard work."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the woods. He saw a big, round thing on the ground. Remy was curious and wanted to see what the thing was.\nRemy went to his friend, Cat. \"Cat, look what I found!\" he said. Cat looked at the thing and said, \"Wow, that is a big, round thing! Let's see what's inside!\"\nThey went to a big tree with a big, round thing on it. The thing was a long, round thing. The shiny thing was a red ball. Remy and Cat were very excited. They went to the ball and tried to get the ball. But the ball was not there. It was a magic ball!\nRemy and Cat were very surprised. They looked at the magic ball. They did not know that it was a magic ball. They played with it all day long. The magic ball made them laugh and have fun. The magic ball made them laugh and have fun."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy was playing in the park. He saw a big, red ball. Remy was very excited and wanted to play with the ball. He ran to the ball and tried to kick it. But the ball was too big and too heavy for him.\nRemy's friend, a bird named Benny, saw him and asked, \"Why are you sad, Remy?\" Remy said, \"I want to kick the ball, but I can't.\" Benny felt bad for Remy and wanted to help.\nBenny had an idea. He said, \"I will help you, Remy!\" Remy and Benny went to the ball. They pushed and pushed, and the ball rolled away. Remy was happy and said, \"Thank you, Benny!\" They played with the ball all day long. The sun went down, and the sun went down."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the forest. He saw a big, scary shadow. Remy was scared, but he wanted to see what was inside. He thought, \"Maybe there is a big, scary shadow in the forest.\"\nRemy's friend, a small bird named Tweet, saw him looking at the shadow. Tweet said, \"Hi, Remy! I am here to help you open the shadow.\" Remy was very scared, but he wanted to be brave. So, he said, \"Don't be scared, Tweet. I will help you open the shadow.\"\nRemy and Tweet worked together to open the shadow. They pushed and pushed, and finally, the shadow opened up. Inside the shadow was a big, friendly bear! The bear said, \"Thank you, Remy! You are very brave and brave.\" Remy and Tweet were very happy to have a new friend."
+        }
+    ]
+}

@@ -300,6 +300,64 @@ simple coherent passages are possible,
 while reliability remains limited. Training continues toward the configured
 100M-token budget.
 
+### Step 4,500 assessment
+
+At 4,500 updates / 73,728,000 tokens, fixed-window validation loss is **1.64380**.
+The original full-forward assessment protocol is unchanged. All outputs are
+retained:
+
+- [Eight prescribed continuations](results/stories-6m-step-4500.json).
+- [Eight free stories at temperature 0.8](results/stories-6m-step-4500-free.json).
+- [Eight free stories at temperature 0.5](results/stories-6m-step-4500-free-temperature-05.json).
+
+The prescribed continuations still break their premises: Mia's blue feather
+becomes orange, the boat falls off itself, and the one-word robot speaks full
+sentences. Lower loss has not solved reliable continuation of these openings.
+
+Some free stories are more followable. At temperature 0.5, the “Once upon a
+time,” sample with seed 2001 has Sue find a box, ask her mother about it, open
+it, and share the cake inside. The rabbit sample with seed 2002 keeps Remy and
+Benny's roles clear: the ball is too heavy for Remy, Benny helps push it, and
+they play together. Its final sentence repeats. At temperature 0.8, seed 2003's
+Tim-and-Sue ball scene also sustains a simple activity, despite an invented
+sound and awkward wording.
+
+Other outputs still contain major contradictions, including a dog that is
+“not a dog, but a big, friendly dog,” and characters opening a shadow like a
+box. These samples support the modest proof-of-concept goal of producing
+some coherent passages, while showing that generation is not reliable.
+Training continues toward the configured 100M tokens.
+
+## Cached inference
+
+Both drivers now support a per-generation attention key/value cache. Training
+math and the live training process are unchanged. Generation falls back to full
+forward passes when the context slides, because learned absolute positions
+make the old cache invalid. The assessment script explicitly retains full
+forward passes for continuity with previous results.
+
+On checkpoint 3,000, the same seeded cookie-sharing passage took 0.239 seconds
+with native full forwards, 0.088 seconds with native caching, and 26.645 seconds
+with PHP caching. These timings include prompt prefill and exclude checkpoint
+loading. Training and other assessments ran concurrently, so they are individual
+observations rather than isolated throughput guarantees. All three texts are
+byte-identical to the previously verified full-PHP passage. The earlier PHP
+full-forward run was not precisely timed; no speedup ratio is inferred from it.
+
+The cache also reproduced all 24 saved checkpoint-4,000 native samples exactly.
+That is a regression check on these inputs, not a claim of bitwise agreement for
+every floating-point execution or sampled continuation. [Raw evidence](results/inference-cache.json)
+contains settings, outputs, hashes, timings, and the comparison count. Reproduce
+the timed sample with:
+
+```sh
+php85 -d ffi.enable=1 examples/benchmark-generation.php \
+    runs/stories-6m/checkpoints/step-0003000 php cached
+```
+
+Select `native` or `php`, and `full` or `cached`. The full PHP mode can take many
+minutes. No generated sample is added to the training dataset.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

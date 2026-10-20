@@ -4,6 +4,23 @@ declare(strict_types=1);
 
 use TinyStory\Tensor\BackendKind;
 
+it('appends matrix rows without aliasing or rounding PHP doubles', function (string $driver) {
+    $b = BackendKind::from($driver)->create();
+    $first = $b->fromArray([1.0000000001, 2, 3, 4], [2, 2]);
+    $second = $b->fromArray([5, 6], [1, 2]);
+    $expected = [...$b->values($first), ...$b->values($second)];
+    $joined = $b->appendRows($first, $second);
+    expect($joined->shape)->toBe([3, 2])->and($b->values($joined))->toBe($expected);
+    $joined->buffer[0] = 9.0;
+    expect($first->buffer[0])->toBe($expected[0]);
+    $second->buffer[0] = 8.0;
+    expect($joined->buffer[4])->toBe(5.0);
+    expect(fn () => $b->appendRows($first, $b->zeros([2, 3])))->toThrow(InvalidArgumentException::class);
+    expect(fn () => $b->appendRows($first, $b->zeros([2])))->toThrow(InvalidArgumentException::class);
+    $other = ($driver === 'php' ? BackendKind::Native : BackendKind::Php)->create();
+    expect(fn () => $b->appendRows($first, $other->zeros([1, 2])))->toThrow(InvalidArgumentException::class);
+})->with('backends');
+
 it('multiplies rectangular matrices and accumulates parameter gradients', function (string $driver) {
     $b = BackendKind::from($driver)->create();
     $a = $b->fromArray([1, 2, 3, 4, 5, 6], [2, 3]);

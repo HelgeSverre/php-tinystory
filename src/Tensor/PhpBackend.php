@@ -17,6 +17,13 @@ final class PhpBackend extends Backend
         return array_fill(0, $count, 0.0);
     }
 
+    protected function copyBuffer(Tensor $source, Tensor $destination, int $offset): void
+    {
+        foreach ($source->buffer as $index => $value) {
+            $destination->buffer[$offset + $index] = $value;
+        }
+    }
+
     public function bytes(Tensor $x): string
     {
         $this->check($x);

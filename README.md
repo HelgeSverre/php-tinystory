@@ -27,13 +27,13 @@ Generating additional training data requires Helge's explicit approval.
 **Status:** the complete training pipeline works, including both drivers and
 checkpoint recovery. A six-minute, 366K-parameter run reduced validation loss
 from 8.33 to 3.17, but its stories still lose the plot. The 5.85M-parameter
-experiment is training. At 65.5M tokens its validation loss is 1.67. Some
+experiment is training. At 73.7M tokens its validation loss is 1.64. Some
 outputs follow a simple plot, but the complete sample sets still show frequent
 character changes, repetition, and contradictions. More training does not
 improve every seeded output.
 See the [measured results](docs/experiments.md),
 [small-model samples](docs/results/tiny-366k.json), and
-[all eight main-model continuations at step 4,000](docs/results/stories-6m-step-4000.json).
+[all eight main-model continuations at step 4,500](docs/results/stories-6m-step-4500.json).
 
 ## Setup
 
@@ -158,8 +158,16 @@ php85 -d memory_limit=2G bin/tinystory sample runs/tiny-demo \
 ```
 
 Sampling defaults to temperature 0.8 and top-k 40. Temperature 0 selects the
-highest logit. EOS stops generation. Context beyond the model window is cropped;
-the first implementation recomputes the window and has no KV cache.
+highest logit. EOS stops generation. Both drivers cache attention keys and
+values while the context grows. Once the window slides, generation recomputes
+it because every learned position changes. The assessment script retains full
+forward passes to keep its original comparison protocol.
+
+The cached PHP driver generated the complete cookie-sharing passage in **26.6
+seconds**, excluding checkpoint loading, on the M2 Max during training. The
+native driver took 0.088 seconds for the same passage. All text matched the
+previous full-forward output. See the [measurements and parity checks](docs/results/inference-cache.json)
+for the scope of this comparison; scalar PHP is still a demonstration driver.
 
 Validation reports mean next-token cross-entropy in nats and its exponential,
 perplexity. These values are comparable only with the same tokenizer and

@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0004500",
+    "weights_sha256": "adc4afa1ae4b0b7f4038b985f11d79b2895b484a12d5a9a15be50b3019a2a3b3",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Sue. Sue had a big, red hat. One day, Sue thought it was a toy. She thought it was a normal toy. Sue tried to take it from her mom, but it was too heavy. She was sad.\nSue's friend, a kind dog named Max, saw Sue with the sad hat. He said, \"Sue, don't let your hat take it. It can hurt you.\" Sue felt bad and said, \"I'm sorry, Max. I didn't want to take your hat.\"\nMax thought for a moment. Sue had an idea. They said, \"Let's play a game. We can run and you will be good friends.\" Max wagged his tail and followed Sue. They ran and jumped and found a lot of fun toys. In the end, Sue learned that sharing her name was just a little scary, but it's good to share with others."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Lucy. Lucy loved to play outside in the sun. One day, she found a magic stone. The glow stone was very pretty and sparkly. Lucy thought this would be a great way to find a way to play with the stone.\nLucy started to walk to the stone, but it was too small. She tried to walk, but the stone was too short. Lucy felt sad. Then, she had an idea. She took the stone and threw it in the sun. The stone moved on and into the sky!\nLucy was so happy. She jumped and played in the sun all day. But then, the stone started to glow. Instead, it grew bigger and bigger. Lucy was so surprised! She was so happy that she found a magic stone. From that day on, Lucy always looked for things the sun, and the magic stone made her day even better."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Mia. She had a small box full of toys. One day, she found a book under her bed. The book was a big, pretty bird. Mia loved the birdcage.\nOne day, Mia went to see her friend, Tom. \"Look, Tom! I found a big, pretty bird!\" said Mia. Tom looked at the bird and said, \"Wow! That's a big, pretty bird! Can you take it home?\"\nMia and Tom took the bird home. They gave it food and water. Mia put the bird in her pocket. The bird flew in the air and flew away. Mia and Tom were very happy. They had a fun day with their big, pretty bird friend."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play outside with his ball. One day, he saw a big red ball in his yard. He was very happy and played with it.\nTim's friend, Sue, came over to play. She saw the ball and said, \"Wow, Tim! Your ball is so big!\" Tim said, \"I want to play too!\" He kicked the ball hard, and it went far away.\nTim ran after the ball. He hit the ball with a loud \"rease!\" and threw it back to Sue. She laughed and kicked the ball. They had so much fun playing with the red ball. Tim and Sue were happy they could play again the next day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Tim went for a walk. He saw a big tree with a red root on it. The branches were tall and strong. Tim was very curious about what the root could use.\n\"Hello, Mr. Clutter,\" said Tim. \"Why do you use the root to attach it to the tree?\" Mr. Clutter looked up and said, \"I use the root to make a wish.\"\nTim asked the tree, \"Why do you need to attach the root to the tree?\" The tree said, \"You need to be strong and try.\" Tim tried hard, but they could not do it right away. Tim felt sad, but he knew he had to ask for help.\nTim's mom had an idea. She told Tim to attach the root to a long string. Tim and the tree worked together and tied the root to the hole. Together, they managed to get the root and the tree's wish came true. Tim felt much better and thanked the tree. Tim learned that sometimes, unexpected things we make, can lead to unexpected even better friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the snow. He saw a big, round box. He wanted to open it. Remy ran to his friend, a wise old owl named Lulu. \"Lulu, do you like that?\" asked Remy.\n\"Yes, I do,\" said Lulu. \"I want to open the box.\"\nRemy and Lulu tried to open the box. But it was locked. They tried and tried. They could not open it.\nThen, something unexpected happened. A big bear named Benny came to help them. Benny said, \"I can help you open the box!\" Benny said, \"I can open it!\" Benny opened the box, and inside he found a soft, soft blanket.\nThe bear opened the blanket and took out the blanket. \"Thank you, Remy and Lulu!\" said. \"You're welcome, Benny!\"\nThe bear and Lulu were very happy. They played together in the snow all day. They were the best of friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy went for a walk. He was very excited because he wanted to go on a big walk. He saw many big trees, big trees, and a big green field. Remy was very happy to help his friends.\nAs Remy walked, he met a friendly bird named Billy. Billy said, \"Hi, Remy! Can you help me?\" Remy said, \"Yes, I can help you. Let's find a way to weigh the big red ball in our mouths.\"\nRemy and Billy went on a long walk to the big red ball. They saw many things on the ground. They saw a small bird who was sad. The bird said, \"Don't worry, I will help you find the big red ball!\" The bird flew down and said, \"Thank you, Remy!\" The bird stopped and helped Remy and they became friends.\nFrom that day on, Remy and Billy went on many fun adventures together. They found different things in the big red barn. They knew that the big red ball was a big, pretty red ball! Remy and the bird became the best of friends, and they drove together, looking at all the pretty things they could find in the big red barn."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing with his friend, a big bird named Ben. Remy was a crazy rabbit, but he loved to chase butterflies. Remy saw a big, red ball in the grass and wanted to play with it.\n Remy said, \"Ben, let's play with the ball!\" But Ben said, \"No, I don't want to play with the ball. I want to play with the ball.\" Remy said, \"No, I want to play with the ball, and I want to go to the big tree.\"\nRemy was sad, but he had an idea. He said, \"Let's play with the big, red ball together!\" So, Remy and Ben played with the big, red ball all day long. They had so much fun, and they became best friends.\nThe big, red ball was very good at playing with the ball. Remy and Ben played with the ball together and had lots of fun. In the end, Remy had a great day with the big, red ball."
+        }
+    ]
+}

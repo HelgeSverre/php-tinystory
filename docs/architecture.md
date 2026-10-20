@@ -11,7 +11,9 @@ flowchart TD
     Data --> Trainer
     Trainer --> Model[PHP Decoder: forward and backward]
     CLI --> Sampler[PHP Sampler]
+    Sampler --> Inference[PHP Inference: cached attention]
     Sampler --> Model
+    Inference --> Backend
     Model --> Backend[Validated tensor operations]
     Backend --> PHP[Pure PHP scalar kernels]
     Backend --> Native[FFI and float32 buffers]
@@ -43,6 +45,28 @@ a single-use tape; inference forward passes retain no backward tape.
 Initialization uses a checkpointable PRNG and Box–Muller normal samples.
 Attention output and feed-forward down projections scale their initialization
 by `1 / sqrt(2 × layers)` to control residual growth.
+
+## Generation
+
+Each sampler invocation owns an `Inference` session with fixed model weights.
+It projects one new token through the blocks, retaining each block's earlier
+key/value rows. The new query attends to all retained rows; they are all past
+or current positions, so no future-token mask is needed. Only the newest hidden
+row is projected to the vocabulary. Cache concatenation uses native memory
+copies or PHP double copies without a float32 serialization round trip.
+
+The model has learned absolute positions. When the context window slides,
+every retained token moves to a different position, invalidating its cached
+activations. Inference then uses the original full-window forward pass for
+each further token. This preserves the existing context-cropping behavior;
+it does not pretend a simple cache shift is equivalent.
+
+`Sampler(cached: false)` keeps the original implementation available, and the
+assessment script selects it explicitly. Tests compare incremental logits with
+full forwards on both drivers, including one-token contexts, several heads,
+rollover, invalid tokens, independent sessions, and seeded generation. The
+optimized inference graph is intentionally separate from the backward tape;
+changes to the decoder must continue to pass these parity checks.
 
 ## Tensor contract
 

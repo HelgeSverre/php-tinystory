@@ -40,6 +40,11 @@ final class NativeBackend extends Backend
         return $this->ffi->new("float[$count]");
     }
 
+    protected function copyBuffer(Tensor $source, Tensor $destination, int $offset): void
+    {
+        FFI::memcpy(FFI::addr($destination->buffer[$offset]), $source->buffer, $source->size * 4);
+    }
+
     protected function kernel(string $name, mixed ...$arguments): mixed
     {
         $arguments = array_map(function (mixed $value): mixed {

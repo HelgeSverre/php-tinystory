@@ -32,7 +32,8 @@ if (! in_array($suite, ['continuations', 'free'], true)) {
 
 $path = Console::checkpoint($argv[1]);
 [$model, , $tokenizer] = Checkpoint::load($path, BackendKind::Native->create(), withOptimizer: false);
-$sampler = new Sampler($model, $tokenizer);
+// Preserve the original assessment protocol across inference optimizations.
+$sampler = new Sampler($model, $tokenizer, cached: false);
 $prompts = $suite === 'free'
     ? ['Once upon a time,', 'One day, a little rabbit']
     : Json::read(dirname(__DIR__).'/config/evaluation-prompts.json');
