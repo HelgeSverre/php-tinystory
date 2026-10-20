@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0002000",
+    "weights_sha256": "39eb5a229aabe5e81cd8779f613f4dd40e68fdbdb84dac3331b56b00d16641e2",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She showed it to her mom and dad. \"Look, mama, I found a new feather! I found it,\" Mia said. Her mom said, \"No, it is mine. It is not yours.\"\nMia felt sad and did not know what to do. She wanted to find out but her mom had a secret for her. She walked to a big tree. \"Look, Mia, I found a feather!\" Mia said. Her mom smiled and said, \"That is a great idea! Let's look for it together.\" They looked in the tree and found some soft leaves.\nMia put the leaves back"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He looked for a stick and saw a big rock. He wanted to touch it, but he did not know how. He wanted to climb the rock to see it.\nHe saw his friend, the little boy named Tim. Tim was very sad. He did not know where to get the rock. Ben said, \"I can help you.\" Tim had an idea. He said, \"Let's go and find a way to the top.\"\nThey walked and walked, but they could not find the rock. Then, something unexpected happened. A big wind came and took the rock away from them. Ben was sad. He"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox said, \"I can't give you my salad yet.\"\nA small mouse named Jerry saw the bird and wanted to help. \"I have that salad too!\" said Lulu. Jerry did not want the bird to share, but he wanted to be kind.\nSo, Jerry and Jerry talked together. They both agreed and shared the salad. They became good friends. They played together in the forest every day."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was scared. She wanted to help the flowers grow. She tried her best to drink something and waited. It found a big bottle of water at the garden. \"Can I try it in these?\" The water was very strong. \nThe water poured the water in the water. The water splashed the water everywhere in the water. The water made the water very big and shiny. The water was still in the water.\nNora tried to drink the water, but it did not. She was sad. Then, she saw a big pile of water. She thought it would help. Now, the water in the water spray made"
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they asked their friends to come and eat it. Their friends were very happy. They all said yes, but they did not know that it was not the best cookie.\nSam and Ella played the game, and they ran after it. They jumped high and low, the cookie poss. They had so much fun! When they got to the end of the party, they went home happy and tired."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the two friends had a surprise. They were talking about it and decided to take it away.\nThe little girl was very excited. She ran up to the robot and grabbed it. She ran away with it.\nWhen she reached a little bit of the robot that she had stepped on the ground and the little girl was so excited.\nThe little girl was so happy that she hugged her friend. She was so happy that she had been able to take the robot and they ran away. \nThe little girl felt like she had been so persistent and was so happy to be able to. She knew she had been so fast and brave"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw the crow and the little puppy. Sam was scared. He didn't know what to say. He started to cry. His Dad told him to go to the fox.\nThe fox was angry and gave away the fox. He took the stick and ran away with it.\nThe fox ran away in the house, and Sam was safe. He knew he had to go home with the fox and have found him to play in the garden.\nThe mommy was happy that Sam had found the dangerous fox. She told the fox that he had been very careful and the fox was not hurt.\nThe fox was happy"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Sue, said, \"Let's clean up the cave so we can see it!\"\nSue and Tom cleaned up the cave. They put all in the cave. They looked at the dark cave, and they decided to go to bed. Sue saw the cave and wanted to help. She put the house in the cave and went inside.\nThe next day, Sue and Tom played in the woods. They pretended to set the cave with a big castle. Sue's mom said, \"I love you, but we must stay there for a while.\" Sue waved goodbye to Tom. They hugged and started to play in the"
+        }
+    ]
+}

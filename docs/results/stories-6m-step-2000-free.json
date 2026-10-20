@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0002000",
+    "weights_sha256": "39eb5a229aabe5e81cd8779f613f4dd40e68fdbdb84dac3331b56b00d16641e2",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim was very hungry. He wanted to make a big plate or a salad. Tim was a big boy and he got some food. They looked at each other and smiled.\n\"Look, Tim!\" said Tim. \"I want to eat this food so much!\"\nTim looked at his big, wide plate. He found a big bowl of fruit. He went to the big bowl and ate a delicious snack. But, the fruit was too big for him to eat.\nTim was sad. But he knew his big brother, Sue, said, \"No, cat, I don't have the big piece of fruit.\" Tim felt bad for being kind. He gave the big, yummy fruit to Sue.\nBut then, something unexpected happened. The big piece of fruit fell down on Tim's paw. The big plate was happy again! Tim was very happy too. They all ate the big fruit together."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Mia. Mia loved to play with her toy, pretend she was a superhero. She would pretend playing with her toys and pretend. One day, she asked her mom what she was making. Her mom said, \"You can make something special, Mia.\"\nMia was very excited. She wanted to show her mom. She put her toys in a bowl, some bowl, some plastic food, and some food. She put some food on a plate and carefully cooked it in a big bowl.\nMia ate her food and put a big bowl in the bowl. She waited and waited, but she did not know that the food was yucky! Then, she gave a big bowl of food to eat. Mia was so happy to find the food. She put the food in a big bowl and waited the food to eat.\nBut then, something unexpected happened. The food was not tasty anymore! It was a big bowl of food! Mia was so surprised. She waited and waited, but it was gone. Mia was very surprised, but she was still honest and happy. They both had a yummy meal together."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lucy. Lucy was very persistent. She loved to play with her toy cars and make funny faces. One day, Lucy's mom said, \"Lucy, we need to stay in the house.\"\nLucy was very excited, so she put her toy cars on the table. She put her toys on the table and ran inside the box. Lucy was very careful when she played with her toys and made a lot of noise.\nWhen her mom came home, she saw the broken toy cars. \"Oh no, Mom, what happened here?\" Lucy asked. Mom said, \"I'm sorry, but we can be careful.\"\nLucy was so happy that she started to play with her toy cars. She learned that it was important to stay careful with a little sister. From that day on, Lucy always remembered to help her mom when she was lost."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little dog named Spot. Spot loved to play with his toy bear. He would run, jump, and chase the other animals. One day, Spot saw a big box in the yard. He wanted to play with the box, but it was too heavy for him to reach.\nSpot tried to jump, but he could not reach it. He tried and tried, but he could not reach the top. He tried to climb the box, but he could not reach it. Then, he had an idea. He asked his friend, a big dog named Max to help him. Max said, \"I can help you get the key, Sam!\"\nMax tried to climb the box, but it was too hard. He tried again and again, but he could not reach the key. Then, he found the key in the box. He was very happy and said, \"Thank you, Max!\" From that day on, Spot and Max were best friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Bob went for a walk. He saw a big tree and wanted to explore. As he climbed of the tree, he saw a pretty flower. He took it and went near it. The flower was very pretty and bright.\nBob climbed on the flower and started to look at it. When he got closer, he saw something very funny behind him. He thought it was a big, funny dog, so he wanted to play with the flower.\nBob hopped and jumped and played with the dog all day long. They had so much fun in the forest. At the end of the day, the sun smiled and said, \"Come play with us!\" Bob smiled and went home with a big smile on his face."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Bob was walking in the woods. As he walked, he saw a big hill. He wanted to go up to the top, then he saw a small hole in the hill.\nBehind he heard a loud noise. He went up the hole and saw a little mouse named Sue. Sue was scared, but she knew she had to be brave. She climbed down the hill to look for the mouse.\nAt the top, Bob saw a big tree. He wanted to climb the tree to find the mouse. Sue got up and climbed down the tree. She saw the mouse under the tree. She was scared and went up the tree. The mouse was scared. Sue had a secret.\nNow, the mouse was safe. He was happy to find the mouse. He found the mouse in the tree. Sue and the mouse became best friends and played together in the forest."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Tim found a big, round ball. He was very happy. Tim played with the ball every day. He took it everywhere he went.\nOne day, Tim saw a little bird in the sky. The bird was sad. Tim wanted to help the bird. He had an idea. He thought the bird would make the bird happy.\nTim gave the bird some food to make the bird feel better. The bird was happy and could eat the food. Tim started to eat the food. He was very happy.\nThe bird said, \"Thank you, Tim! You are a good friend.\" Tim smiled and said, \"You're welcome, bird. I'm glad you like our new friend.\" The bird waved goodbye and flew away. Tim and the bird became good friends. The moral of the story is: always help others when you are small."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Tim was walking on a farm. He saw a big tree and thought it would be fun to climb it. Tim asked his friend, Sam, \"Can I climb the tree too?\" Sam said, \"Yes, but be nice.\"\nTim climbed the tree and got the tree. He climbed the tree and climbed down. But, he got too high and fell down. He fell down and hit the tree fall down. Tim tried to help, but he could not.\nTim went back home and told Sam for help. Sam was happy and helped Tim. Tim was proud of his friend, and they played together. They became good friends."
+        }
+    ]
+}

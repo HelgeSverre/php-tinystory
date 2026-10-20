@@ -22,10 +22,11 @@ Generating additional training data requires Helge's explicit approval.
 **Status:** the complete training pipeline works, including both drivers and
 checkpoint recovery. A six-minute, 366K-parameter run reduced validation loss
 from 8.33 to 3.17, but its stories still lose the plot. The 5.85M-parameter
-experiment is training. At 24.6M tokens its validation loss is 2.01, but its
-continuations still lose the plot. See the [measured results](docs/experiments.md),
+experiment is training. At 32.8M tokens its validation loss is 1.89. Some simple
+free stories now have a followable plot, but most outputs remain inconsistent.
+See the [measured results](docs/experiments.md),
 [small-model samples](docs/results/tiny-366k.json), and
-[all eight main-model samples at step 1,500](docs/results/stories-6m-step-1500.json).
+[all eight main-model continuations at step 2,000](docs/results/stories-6m-step-2000.json).
 
 ## Setup
 

@@ -159,6 +159,32 @@ Training continues toward the configured 100M-token budget using the existing
 corpus. No output selection, new training data, or sampling-default changes were
 used to improve the reported result.
 
+### Step 2,000 assessment
+
+At 2,000 updates / 32,768,000 tokens, fixed-window validation loss is **1.89142**.
+The expanded 32-batch evaluation gives **1.93141** over 65,536 held-out tokens
+(perplexity 6.89924). The [evaluation record](results/stories-6m-step-2000-evaluation.json)
+includes the checkpoint hash and evaluation dimensions.
+
+The [standard eight continuations](results/stories-6m-step-2000.json) still fail
+to maintain their prescribed premises. The
+[free stories at temperature 0.8](results/stories-6m-step-2000-free.json) and
+[temperature 0.5 comparison](results/stories-6m-step-2000-free-temperature-05.json)
+use the same two openings, four seeds each, and 256-token limit.
+
+There are now some followable simple plots. At temperature 0.5, the story from
+“Once upon a time,” with seed 2003 follows Tim wanting to play with a ball,
+his mother asking him to clean it, their cleaning it together, and his return
+to playing. It contains awkward phrasing and repetition but keeps its central
+characters, problem, and resolution. At temperature 0.8, the rabbit opening
+with seed 2002 leads to Tim feeding a sad bird and becoming its friend, though
+the opening ball is abandoned and some wording is confused.
+
+Most of the other outputs still contradict themselves, change characters, or
+lose the plot. These are early coherent examples within the complete retained
+sets, not evidence of reliable generation across prompts. The overall quality
+goal remains open, and training continues on the existing corpus.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

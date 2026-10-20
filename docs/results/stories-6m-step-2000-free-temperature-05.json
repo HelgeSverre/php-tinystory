@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0002000",
+    "weights_sha256": "39eb5a229aabe5e81cd8779f613f4dd40e68fdbdb84dac3331b56b00d16641e2",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim had a big, red ball. He loved to play with it every day. One day, Tim saw a new toy in the yard. It was a big, red ball. Tim was very happy and wanted to play with it.\nTim's mom saw him and said, \"Tim, the ball is going to be a fun game. She will not be very good at it.\" Tim was happy and played with the new ball. He played with the ball all day long.\nBut one day, Tim's mom came in. She saw the new ball and said, \"Be careful, Tim. The new ball is not for playing. It is just a ball.\" Tim was sad and did not want to play with the new ball anymore."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Sue. She had a big, red ball. She loved to play with it all day. One day, she found a big, red ball. She was so happy! She wanted to play with it.\nSue's mom said, \"Let's play with the ball!\" Sue was very happy. She put the ball in a big box and opened it. Inside the box, there were many things to play with.\nSue and her mom played with the shiny red ball all day. They had so much fun. But then, the ball started to shake. The ball went up, up, up into the sky. Sue was sad, but she knew her mom was right."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She loved to play with her toys. One day, her mom told her, \"Lily, you need to clean your toys. You have to clean your toys.\"\nLily was sad. She did not want to clean her toys. She wanted to clean her toys. So, she went to her room and cleaned her toys. She put her toys in the box and started to clean her toys.\nBut then, something unexpected happened. The toys started to clean up the toys. They were not clean anymore. They were happy. They played together all day and made new friends."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toy car. One day, he found a big, red ball in his room. He was very happy.\nTim wanted to play with the ball, but his mom said, \"No, Tim, you need to clean the ball.\" Tim was sad, but he did not want to clean the ball. He wanted to play with the ball and the ball.\nTim's mom saw him and said, \"What is wrong, Tim?\" Tim said, \"I don't want to clean the ball, but I'm not happy.\" His mom smiled and said, \"We can clean the ball.\"\nThey cleaned the ball and put it in a box. Tim was happy again. He played with the ball all day. The moral of the story is to always help others when they need it."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Tim found a big, red ball. He was very happy and wanted to play with it. His friend, Sam, came over and said, \"Sam, can you play with me?\"\nSam said, \"I can't play with the ball, but I can't find it.\" Sam was sad and said, \"No, I don't want to play with the ball.\"\nTim was sad and said, \"I can't find the ball.\" Sam looked for the ball and found it. He looked under the big tree and behind the tree. But the ball was too high!\nTim was very surprised. He looked around and found the ball under a tree. The ball was the ball! It was not just a ball at all. The ball was just playing ball at all!\nTim and Sam played with the ball all day. They had lots of fun and were not sad anymore. They learned that it was more fun to play together. And from that day on, they always helped each other when they played together in the big park."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Tim was playing in the garden. He saw a big tree and wanted to climb it. Tim was a little scared, but he got scared.\nTim's mom said, \"You are scared. Let's go inside the tree and see what's inside the tree.\" They went inside the tree and found a big, soft blanket. Tim was very happy and thanked his mom.\nTim and his mom walked inside the big tree. They found a big blanket under the tree. Tim opened the blanket and saw a tiny, shiny blanket on the ground. He was so happy to find the blanket. Tim and his mom sat down and watched the blanket. They had a fun day in the big tree."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Tim went for a walk. He saw a big tree and wanted to climb it. Tim tried to climb the tree, but he could not reach it. He was too small and could not reach the tree.\nTim saw a small bird named Sue. Sue said, \"I can help you!\" Tim tried to climb the tree, but he could not reach the top. He was very sad. Tim wanted to help Sue, so he could reach the top.\nTim had an idea. He said, \"Let's look for the top together!\" They looked for the top and found a long stick. They tried to push the stick, but it was too hard. They pushed and pulled, but the stick was not fit.\nThen, something unexpected happened. The stick started to move. It was not a toy anymore. It was a toy! Tim and Sue were very surprised. They could not believe their eyes. They played with the toy all day and had a fun day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Tim was playing in the forest. He saw a big tree and wanted to climb it. Tim saw a little bird sitting on a branch. The bird was sad and scared.\nTim wanted to help the bird. He climbed down the tree and got a big leaf. The leaf was very big and strong. Tim was happy to help the bird.\nTim climbed the tree and got the leaf. He was so happy! He wanted to show the bird to his friends. The bird and Tim were very happy. They played together and had a fun day."
+        }
+    ]
+}
