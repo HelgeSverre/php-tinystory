@@ -12,6 +12,11 @@ Two interchangeable drivers run the same model:
 | `native` | Contiguous float32 buffers, our C kernels, Accelerate BLAS on macOS | Actual training |
 | `php` | PHP arrays and our scalar loops, double arithmetic | Understanding the implementation and demonstrating parity |
 
+Both drivers have generated the same complete passage from a trained
+5.85M-parameter checkpoint, with byte-for-byte identical output. The
+[comparison record](docs/results/driver-story-6m.json) preserves the text,
+settings, and hashes.
+
 The native library exposes tensor primitives. It contains no transformer,
 training loop, tokenizer, or generation policy. There is no Python subprocess,
 PyTorch, pretrained model, or remote inference service.

@@ -395,6 +395,22 @@ php85 -d memory_limit=2G bin/tinystory sample runs/stories-6m/checkpoints/step-0
     'Once upon a time,' --tokens=12 --temperature=0.5 --seed=2003 --backend=php
 ```
 
+The comparison was extended to the complete cookie-sharing passage from
+checkpoint 3,000. Both CLI drivers exited successfully and produced the same
+311-byte output, including the prompt and final newline. The
+[full-passage record](results/driver-story-6m.json) includes both outputs,
+generation settings, and hashes. This case comes from the already retained
+eight-prompt assessment, whose quality limitations are described above.
+
+```sh
+php85 -d ffi.enable=1 bin/tinystory sample runs/stories-6m/checkpoints/step-0003000 \
+    'Sam and Ella found one cookie. They both wanted it, so' \
+    --backend=native --tokens=128 --temperature=0.8 --seed=1004
+php85 -d memory_limit=2G bin/tinystory sample runs/stories-6m/checkpoints/step-0003000 \
+    'Sam and Ella found one cookie. They both wanted it, so' \
+    --backend=php --tokens=128 --temperature=0.8 --seed=1004
+```
+
 ## Recovery smoke check
 
 A separate CLI run was sent SIGINT during training. It finished its active

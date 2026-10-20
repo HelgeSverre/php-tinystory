@@ -1,0 +1,18 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0003000",
+    "weights_sha256": "31ea199adc90078348087af8d5c534af6b6d222be585c51f652f7f0c2567dad2",
+    "parameters": 5853184,
+    "source_assessment": "docs\/results\/stories-6m-step-3000.json",
+    "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40,
+        "seed": 1004
+    },
+    "native_output": "Sam and Ella found one cookie. They both wanted it, so they both wanted the cookie. They both wanted the cookie and decided to share the cookie.\nSam and Ella were very happy. They wanted to share the cookie. They shared the cookie and had a great day. They became best friends and shared many cookies together.\n",
+    "php_output": "Sam and Ella found one cookie. They both wanted it, so they both wanted the cookie. They both wanted the cookie and decided to share the cookie.\nSam and Ella were very happy. They wanted to share the cookie. They shared the cookie and had a great day. They became best friends and shared many cookies together.\n",
+    "native_output_sha256": "b238b6301deb37a30dbeb49c89c538c1c1f63ae974ae26e9cc7f1b495cb3a9b0",
+    "php_output_sha256": "b238b6301deb37a30dbeb49c89c538c1c1f63ae974ae26e9cc7f1b495cb3a9b0",
+    "identical": true
+}
