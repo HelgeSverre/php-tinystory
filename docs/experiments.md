@@ -137,6 +137,36 @@ To repeat a five-update benchmark with a separately built native library:
 php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php PATH_TO_LIBRARY
 ```
 
+## Native versus pure PHP
+
+The independent PHP driver can also resume a trained checkpoint, calculate
+gradients, and apply AdamW. A small matched benchmark used the completed
+366,336-parameter checkpoint and its saved optimizer moments. Each driver ran
+three updates with batch 1, sequence length 16, and learning rate 0.0001, using
+identical token windows from the existing training split.
+
+| Measurement | Native | Pure PHP |
+| --- | ---: | ---: |
+| Total time for three updates / 48 tokens | 0.00974 s | 3.69297 s |
+
+The native driver was roughly **379× faster in this small measurement**. This
+includes gradient clearing, forward/backward, clipping, and AdamW; checkpoint
+loading is excluded. Corresponding losses differed by at most 2.47×10⁻⁷.
+The main training run was active concurrently. Three short
+updates are a demonstration, not a reliable throughput estimate for the larger
+model or its production batch size. In particular, do not multiply the main
+run's duration by this ratio to predict a full PHP training run.
+
+Raw [native](results/driver-native.json) and [PHP](results/driver-php.json) results
+include matching weights, optimizer, and sampled-window hashes. Repeat with:
+
+```sh
+php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-driver.php runs/tiny-pilot native
+php85 -d memory_limit=2G examples/benchmark-driver.php runs/tiny-pilot php
+```
+
+The benchmark only changes its in-memory copy; it does not save a checkpoint.
+
 ## Recovery smoke check
 
 A separate CLI run was sent SIGINT during training. It finished its active

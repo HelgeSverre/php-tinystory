@@ -1,0 +1,44 @@
+{
+    "backend": "php",
+    "php_version": "8.5.10",
+    "os": "Darwin",
+    "model": {
+        "vocabulary": 4096,
+        "context": 64,
+        "layers": 2,
+        "width": 64,
+        "heads": 4,
+        "hidden": 256
+    },
+    "parameters": 366336,
+    "initial_optimizer_step": 5000,
+    "weights_sha256": "00c896dc393f7f3413b107542b755823fa06b4885065de7163555cf279a078cc",
+    "optimizer_sha256": "db93578870e495260c4628c5fbe9257779a4824a61277937683574cd3997cbb7",
+    "sampled_windows_sha256": "8a6fced342de1aec60aadcf460fdd9b435108ddfa218c73a6d6bb4c6711af3b2",
+    "batch": 1,
+    "sequence_length": 16,
+    "learning_rate": 0.0001,
+    "measurements": [
+        {
+            "update": 1,
+            "loss": 2.2086438107732826,
+            "gradient_norm": 22.28624046341316,
+            "seconds": 1.30616325,
+            "tokens_per_second": 12.249617343008234
+        },
+        {
+            "update": 2,
+            "loss": 1.2046846085466774,
+            "gradient_norm": 13.018378322322956,
+            "seconds": 1.242624125,
+            "tokens_per_second": 12.875977279130968
+        },
+        {
+            "update": 3,
+            "loss": 3.332865118553437,
+            "gradient_norm": 23.886747456580938,
+            "seconds": 1.144183208,
+            "tokens_per_second": 13.983774528528127
+        }
+    ]
+}

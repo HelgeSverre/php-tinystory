@@ -191,6 +191,12 @@ php85 bin/tinystory --help
 php85 bin/tinystory completion bash
 ```
 
+For a small, reproducible driver comparison, run
+`examples/benchmark-driver.php CHECKPOINT_OR_RUN native` and then the same
+command with `php`, using a small trained checkpoint. Both drivers receive the
+same weights, optimizer state, and data windows. See the
+[measured comparison](docs/experiments.md#native-versus-pure-php).
+
 Tests cover causal masking, native/reference gradient parity, finite differences
 for every parameter family, repeated embedding indices, gradient accumulation,
 tiny-sequence learning, tokenizer round trips, corrupt checkpoint rejection, and
