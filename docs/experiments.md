@@ -84,6 +84,21 @@ The trainer initially started from source state `48baa0e` and later resumed
 with the optimization below. Each startup and checkpoint records its own
 source fingerprint.
 
+### Step 500 assessment
+
+After 500 updates / 8,192,000 tokens, loss on the same fixed validation windows
+fell to **2.72787** (perplexity 15.30024). The
+[eight-prompt assessment](results/stories-6m-step-500.json) retains every output,
+with the same prompts, seeds, and sampling settings used for the small model.
+
+None of these eight continuations consistently maintains its premise. Most
+sentences are readable, but characters and objects change without explanation,
+dialogue is often disconnected, and phrases repeat. For example, Ben's stranded
+toy boat becomes a truck, then a frog; the cookie-sharing prompt turns into an
+unrelated conversation about toys. This checkpoint has learned local language
+patterns but does **not** yet meet the coherent-story goal. Training continues
+on the existing corpus toward the configured 100M-token budget.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

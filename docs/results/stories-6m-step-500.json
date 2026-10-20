@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0000500",
+    "weights_sha256": "506a53a1db60fe0a51f0bb52a22ace07d2b78df86924115334e067b954e785d1",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She looked around and saw a big tree. It was a brown dog, a little bird, and a cat.\nTom walked closer to the tree and saw something coming. He was scared and asked, \"Why are you sad?\" The cat said, \"Yes, please! I will help you.\" She thought for a new friend, \"Yes, we can stay together.\" So, they both walked and found a big tree. Then, they found a big, pretty cat! The cat was very happy!\nThe cat and the cat were very careful. They saw the cat's toy cat. The cat had a new friend"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He had a big truck that was very fast. He wanted to play with the big hill. He wanted to go and help.\nThe big truck ran to him. He tried to roll away. His friends, but he did not know what to do. They both did not know what to do. The man was safe. He did not like the dog. He thought he could not find his friend.\nBut the frog was too high. He wanted to get the big stick. He did not know what to do. The boat was angry. He did not know what to do not want him. He did not want to get"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The bird was very fast. The bird wanted to be the little ant. So, the bird went to the forest.\nAs they played, something unexpected happened and it said, \"Tuck, it made my eyes! I will see what you can't do.\" The bird and the bird were both scared. They tried together, but they could not find it.\nAt the end of the park, they found a big, mean bird. The bird was gone. The bird and the bird were happy. The bird learned that being careful with me to be friends. They played together every day."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " saw a big tree. She was very happy. She loved her pretty flowers and he learned her great day to join with. \nOne day, she went to school and found a big hill full of apples. She had so much fun. The green birds looked under the tree and saw all the water. \nAnd that the sun was the trees, like a great time. They all lived happily ever after."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they tried to do it.\n\"Wow, Ben!\" Sam said.\n\"I want to be more careful. Let's play together!\" Sam said.\n\"I can't take the toys,\" Sam said.\n\"But, something unexpected happened. Be careful with many people,\" Ben said.\n\"That is a big toy!\" Ben asked.\n\"Can we find the toy car, please?\" Sam said.\nThe car said.\n\"We should be more cake.\" Sam said.\nThey hugged each other. They had so much fun. They played outside and the big house. They took Sam'"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the doctor went to the park. He saw his mom and said, \"Hi, cat! Can I go for you?\"\nThe little girl smiled and said, \"Yes, you can. You can go on the sun. That land can make it happy.\" Tom thought for his mom, \"I will help you.\"\nTom wanted to help the cat. He said, \"Let's go on the park. Let's go to the park.\" Tom was so happy. He learned that he liked the sun. He was the best friend.\nAs the end, Lily put the sun and the sun. Tom was happy"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw a little bird. The bird was very soft and shiny. The bird did not like the bird again.\nThen, the bird fell on the ground. The bird was sad. The bird wanted to be happy and ran away. He said, \"Thank you, for playing with me.\" The bird nodded and waved goodbye and had a fun day.\nAt the end of the day, they played together every day. When they were about the best of friends, Jack and he was so happy. He gave him a big red orange ball. He learned that it was a lot of fun."
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", came across the living room. She saw a big box. It was a red ball!\nThe little bird was happy. The bird thought, \"Wow, I'm here. I can help you find your cat.\" The little bird looked for a moment and said, \"Yes, but I will never have any friends.\"\nThe bird smiled and said, \"Thank you, but I love your friend.\" So, his friend, a little bird flew down from the door. They played happily in the park all day."
+        }
+    ]
+}
