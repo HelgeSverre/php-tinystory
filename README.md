@@ -19,6 +19,12 @@ PyTorch, pretrained model, or remote inference service.
 The current experiment uses the existing **TinyStoriesV2-GPT4** corpus.
 Generating additional training data requires Helge's explicit approval.
 
+**Status:** the complete training pipeline works, including both drivers and
+checkpoint recovery. A six-minute, 366K-parameter run reduced validation loss
+from 8.33 to 3.17, but its stories still lose the plot. The 5.85M-parameter
+experiment is training. See the [measured results](docs/experiments.md) and
+[all eight small-model assessment samples](docs/results/tiny-366k.json).
+
 ## Setup
 
 Requirements: PHP 8.5, Composer, a C compiler, and `make`. Downloading needs
@@ -156,6 +162,18 @@ and `array_first`/`array_last`, alongside property hooks, asymmetric visibility,
 readonly value objects, enums, and typed constants from earlier PHP releases.
 There are no project compatibility shims. Dependency packages may retain their
 own transitive polyfills.
+
+For example, model configuration flows from a path to JSON data to a validated
+value object:
+
+```php
+return $path
+    |> Json::read(...)
+    |> self::fromArray(...);
+```
+
+Modern syntax is the default when it improves clarity. Numerical loops stay
+explicit, and simple expressions stay simple.
 
 The [architecture notes](docs/architecture.md) explain the math and driver
 contract. [Experiment results](docs/experiments.md) separate measured results

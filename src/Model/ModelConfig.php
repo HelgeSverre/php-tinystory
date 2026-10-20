@@ -6,6 +6,7 @@ namespace TinyStory\Model;
 
 use InvalidArgumentException;
 use NoDiscard;
+use TinyStory\Support\Json;
 
 final class ModelConfig
 {
@@ -55,11 +56,17 @@ final class ModelConfig
         return $config;
     }
 
+    #[NoDiscard]
+    public static function fromArray(array $data): self
+    {
+        return new self(...($data['model'] ?? $data));
+    }
+
+    #[NoDiscard]
     public static function fromFile(string $path): self
     {
         return $path
-            |> file_get_contents(...)
-            |> (static fn (string $json): array => json_decode($json, true, flags: JSON_THROW_ON_ERROR))
-            |> (static fn (array $data): self => new self(...($data['model'] ?? $data)));
+            |> Json::read(...)
+            |> self::fromArray(...);
     }
 }

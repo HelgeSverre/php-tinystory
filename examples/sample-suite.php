@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use TinyStory\Console\Console;
+use TinyStory\Support\Json;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\Checkpoint;
 use TinyStory\Training\Sampler;
@@ -17,7 +18,7 @@ if ($argc !== 2 || in_array($argv[1], ['--help', '-h'], true)) {
 $path = Console::checkpoint($argv[1]);
 [$model, , $tokenizer] = Checkpoint::load($path, BackendKind::Native->create(), withOptimizer: false);
 $sampler = new Sampler($model, $tokenizer);
-$prompts = json_decode(file_get_contents(dirname(__DIR__).'/config/evaluation-prompts.json'), true, flags: JSON_THROW_ON_ERROR);
+$prompts = Json::read(dirname(__DIR__).'/config/evaluation-prompts.json');
 $samples = [];
 foreach ($prompts as $index => $prompt) {
     $seed = 1000 + $index;

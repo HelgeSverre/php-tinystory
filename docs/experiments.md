@@ -34,6 +34,34 @@ The fixed prompts still produce disconnected words and fragments after 50
 updates. This pilot confirms the training pipeline learns; it does not establish
 story coherence. Raw samples are retained in the run directory.
 
+## Completed small-model run
+
+The same run was resumed to its full 5,000-update schedule.
+
+| Measurement | Result |
+| --- | ---: |
+| Training tokens | 10,240,000 |
+| Total time inside optimizer updates | 358.25 seconds |
+| Mean update throughput | 28,583 tokens/s |
+| Final loss on the original fixed validation windows | 3.16510 |
+| Final loss on 32 validation batches / 16,384 tokens | 3.10619 |
+| Perplexity on those 32 batches | 22.33582 |
+
+The larger run was running concurrently for most of this experiment. Timings
+exclude initialization, evaluations, sampling, checkpoint writes, and the pause
+between the first pilot and its resume.
+
+The [eight-prompt assessment](results/tiny-366k.json) preserves every output
+with its seed, settings, and weights hash. A literal search found none of the
+complete prompt strings in either raw source file. This checks exact strings;
+it does not establish semantic novelty.
+
+My assessment: the model has learned frequent vocabulary and many sentence
+patterns, but none of these eight continuations consistently maintains the
+prompt's premise. Characters change, objects appear without explanation, and
+grammatical errors remain. The 366K configuration is a useful pipeline demo;
+this run does **not** satisfy the coherent-story quality goal.
+
 ## Main model pilot
 
 Run: `runs/stories-6m`; configuration: `config/stories.json`.
@@ -41,6 +69,9 @@ The model has 5,853,184 parameters and uses 16,384 tokens per optimizer update.
 The first full accumulated updates ran at roughly 4,650–4,700 tokens/s.
 After 20 updates (327,680 tokens), fixed-window validation loss fell from
 8.36766 to 7.44424. The full run resumed from that checkpoint.
+At step 100, after 1,638,400 tokens, that loss was 4.25793. Its samples still
+drift and repeat. Validation values from this model must not be directly ranked
+against the small run: their sequence lengths and sampled windows differ.
 
 At 4,650 tokens/s, 100,007,936 training tokens take approximately 6 hours of
 optimizer work, plus validation, sampling, checkpointing, and initialization.
@@ -49,6 +80,9 @@ conditions and other workloads can change throughput.
 
 Validation and all fixed-prompt samples are saved throughout the run.
 Coherence is unproven until the trained continuations have been reviewed.
+The running trainer started from the source state recorded in local commit
+`48baa0e`; later configuration-reading refactors do not alter that running
+process. Each startup and checkpoint records its own source fingerprint.
 
 ## Recovery smoke check
 

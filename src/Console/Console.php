@@ -7,6 +7,7 @@ namespace TinyStory\Console;
 use Symfony\Component\Console\Application;
 use Symfony\Component\Console\Output\ConsoleOutputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
+use TinyStory\Support\Json;
 
 final class Console
 {
@@ -29,7 +30,7 @@ final class Console
     public static function checkpoint(string $path): string
     {
         if (is_file("$path/latest.json")) {
-            return json_decode(file_get_contents("$path/latest.json"), true, flags: JSON_THROW_ON_ERROR)['checkpoint'];
+            return Json::read("$path/latest.json")['checkpoint'];
         }
 
         return $path;

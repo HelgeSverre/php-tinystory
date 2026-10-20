@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/tiny-pilot/checkpoints/step-0005000",
+    "weights_sha256": "00c896dc393f7f3413b107542b755823fa06b4885065de7163555cf279a078cc",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She told her that she had an idea.\nShe was sorry and asked her mom, but she would always find her work at all her. She got to their ball and made her special things.\nShe took her mom and her a big house. She took her out, but she was too fast in her room. Lily wanted to take her back in her tail. She made the big bags and put her new toys in a house. She saw a big box with a big box. She saw Lily's mom and wanted to play with Tom.\nHer mom came over. She said, \"No, I have a"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He loved to play and play together. One day, he saw a big box. The sky was very excited.\nBen said, \"Why are you so strong?\"\nLily was curious and asked her friend, \"Yes, mom. They are not good for helping me go home.\"\nThe little dog was happy, and they were all best friends. They had fun, and they were happy. They all had a happy day at the park."
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The bird was so happy to help. The cat started to laugh that they found their toy ball.\nThe cat and the cat felt sad. He said, \"Yes, Tim. And we need to eat a mess.\" The cat jumped and laughed. The bird flew down and started to run. The bug flew away, and his mom were sad.\nThe little bird was surprised and wanted to eat a ball. The bird was very small and said, \"I made you safe and not rest of the tree. Maybe you will be a good friend. They can't wait to make the shiny cake and it could fall. The"
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was too big and a big, blue car. The fish was having a lot. Inside, the ball liked very much fun together.\nSo, the car decided to take some toys in and take things to the room. They told the truck if they all worked together. They were good to do not fly!\"\nThe next day, the car did not help. They both laughed and played a lot of fun. They had a great time, and they all the toys. And from that day on, the sun, the animals, the bear became the best of friends."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " much. They found a big tree and wanted to take turns to help. They ran to the tree and tried to help the tree.\nTom saw the bird and wanted to help the bird. It was gone. The bird did not know. They knew they would be together to share them together. They all laughed and played with the big fish and had fun playing.\nOne day, they saw a big box. The big rock was very much. The bear was very happy. The bear tried to make the big and red tail. They wanted to try again. They were happy and he said, \"Let's give to the"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " she went for a walk. She was very glad that she was so happy.\nLucy wanted to help her friend, \"I found my new things. It's very nice and the bird, but you should be dangerous. They tried to make it, but can we do some yummy things.\"\nThe bird was happy and thanked the squirrel. The bird was happy and said, \"Hello, little bird! I want to make you too.\" The bird was very happy, but he had not care of them with its friends. They played all day, and they could share the dog for the time."
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " they were all around the forest. They were very careful and happy. They had lots of fun together. It was a long time, and more friends, and they had a fun day."
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Max decided to pick up a big box to find a toy with his friends. Tim and his friend,, a girl named Tim. Tom had a happy day."
+        }
+    ]
+}

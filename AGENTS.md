@@ -2,6 +2,11 @@
 
 - Target PHP 8.5 and newer. Use `php85` on Helge's machine; its default `php`
   executable is not the project runtime. Do not add compatibility shims.
+- Prefer modern PHP syntax and features when they make the code clearer. Use
+  pipe operators for natural transformation sequences, property hooks for
+  derived properties, and readonly/asymmetric visibility for ownership. Keep
+  simple expressions simple; do not add closures or abstractions merely to
+  force a pipe.
 - Write the language-model implementation ourselves. Packages are appropriate
   for Pest, CLI argument handling, formatting, and similarly routine tooling.
   Keep the tokenizer, model graph, gradients, optimizer, and sampler in this

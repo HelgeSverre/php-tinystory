@@ -9,6 +9,7 @@ use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Attribute\Option;
 use Symfony\Component\Console\Output\OutputInterface;
 use TinyStory\Data\TokenDataset;
+use TinyStory\Support\Json;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\Checkpoint;
 use TinyStory\Training\Trainer;
@@ -34,7 +35,7 @@ final class EvaluateCommand
         }
         [$model, , $tokenizer, $saved] = Checkpoint::load(Console::checkpoint($checkpoint), $backend->create(), withOptimizer: false);
         $data ??= $saved['data_directory'];
-        $manifest = json_decode(file_get_contents("$data/manifest.json"), true, flags: JSON_THROW_ON_ERROR);
+        $manifest = Json::read("$data/manifest.json");
         if ($manifest['tokenizer_sha256'] !== $tokenizer->hash() || hash_file('sha256', "$data/validation.bin") !== $manifest['splits']['validation']['sha256']) {
             throw new \RuntimeException('Validation data or tokenizer integrity check failed.');
         }

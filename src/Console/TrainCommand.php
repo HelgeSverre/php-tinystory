@@ -12,6 +12,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use TinyStory\Data\Tokenizer;
 use TinyStory\Model\Decoder;
 use TinyStory\Model\ModelConfig;
+use TinyStory\Support\Json;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\AdamW;
 use TinyStory\Training\Checkpoint;
@@ -58,20 +59,22 @@ final class TrainCommand
             if (! is_file($config)) {
                 throw new RuntimeException("Configuration not found: $config");
             }
-            $definition = json_decode(file_get_contents($config), true, flags: JSON_THROW_ON_ERROR);
+            $definition = Json::read($config);
             $training = $definition['training'];
             if ($steps !== null) {
                 $training['steps'] = $steps;
             }
             $settings = TrainingConfig::fromArray($training);
-            $model = new Decoder(new ModelConfig(...$definition['model']), $driver, seed: $settings->seed);
+            $model = new Decoder(ModelConfig::fromArray($definition), $driver, seed: $settings->seed);
             $optimizer = new AdamW($model);
             $random = new Random($settings->seed);
             $data ??= 'data/stories-4096';
             if (! is_file("$data/tokenizer.json")) {
                 throw new RuntimeException('Prepared tokenizer missing: run data:prepare first.');
             }
-            $tokenizer = Tokenizer::fromJson(file_get_contents("$data/tokenizer.json"));
+            $tokenizer = "$data/tokenizer.json"
+                |> file_get_contents(...)
+                |> Tokenizer::fromJson(...);
         }
         $report = static function (array $event) use ($output): void {
             if ($event['event'] !== 'train' || $event['step'] % 10 === 0 || $event['step'] < 3) {

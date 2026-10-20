@@ -8,6 +8,7 @@ use RuntimeException;
 use TinyStory\Data\Tokenizer;
 use TinyStory\Model\Decoder;
 use TinyStory\Model\ModelConfig;
+use TinyStory\Support\Json;
 use TinyStory\Tensor\Backend;
 
 /** Versioned JSON metadata + little-endian float32 tensors; never PHP unserialize. */
@@ -101,7 +102,7 @@ final class Checkpoint
         if (! is_file($metadataPath)) {
             throw new RuntimeException("Checkpoint metadata missing: $metadataPath");
         }
-        $metadata = json_decode(file_get_contents($metadataPath), true, flags: JSON_THROW_ON_ERROR);
+        $metadata = Json::read($metadataPath);
         if (($metadata['format'] ?? '') !== 'php-tinystory-checkpoint-v1') {
             throw new RuntimeException('Unsupported checkpoint format.');
         }
@@ -111,7 +112,9 @@ final class Checkpoint
             }
         }
         $config = new ModelConfig(...$metadata['model']);
-        $tokenizer = Tokenizer::fromJson(file_get_contents("$path/tokenizer.json"));
+        $tokenizer = "$path/tokenizer.json"
+            |> file_get_contents(...)
+            |> Tokenizer::fromJson(...);
         if ($tokenizer->size !== $config->vocabulary) {
             throw new RuntimeException('Checkpoint tokenizer and model vocabulary differ.');
         }

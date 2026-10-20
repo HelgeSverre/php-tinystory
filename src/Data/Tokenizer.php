@@ -7,6 +7,7 @@ namespace TinyStory\Data;
 use InvalidArgumentException;
 use RuntimeException;
 use SplPriorityQueue;
+use TinyStory\Support\Json;
 
 /** Byte-fallback BPE with deterministic merge ranks. No external tokenizer engine. */
 final class Tokenizer
@@ -215,7 +216,7 @@ final class Tokenizer
 
     public static function fromJson(string $json): self
     {
-        $data = json_decode($json, true, flags: JSON_THROW_ON_ERROR);
+        $data = Json::decode($json);
         if (($data['format'] ?? '') !== 'php-tinystory-bpe-v1' || ($data['pretokenizer'] ?? '') !== self::PIECES || ($data['bos'] ?? null) !== self::BOS || ($data['eos'] ?? null) !== self::EOS) {
             throw new RuntimeException('Unsupported tokenizer format.');
         }

@@ -8,6 +8,7 @@ use RuntimeException;
 use TinyStory\Data\TokenDataset;
 use TinyStory\Data\Tokenizer;
 use TinyStory\Model\Decoder;
+use TinyStory\Support\Json;
 
 final class Trainer
 {
@@ -50,7 +51,7 @@ final class Trainer
         if ($expectedManifestHash !== null && $this->manifestHash !== $expectedManifestHash) {
             throw new RuntimeException('Resume dataset differs from the checkpoint dataset.');
         }
-        $manifest = json_decode(file_get_contents($manifestPath), true, flags: JSON_THROW_ON_ERROR);
+        $manifest = Json::read($manifestPath);
         if (($manifest['format'] ?? '') !== 'php-tinystory-data-v1' || $manifest['tokenizer_sha256'] !== $tokenizer->hash()) {
             throw new RuntimeException('Dataset tokenizer fingerprint mismatch.');
         }
@@ -71,7 +72,7 @@ final class Trainer
         }
         if (is_file("$run/metrics.jsonl") && filesize("$run/metrics.jsonl") > 0) {
             $latest = is_file("$run/latest.json")
-                ? json_decode(file_get_contents("$run/latest.json"), true, flags: JSON_THROW_ON_ERROR)['checkpoint']
+                ? Json::read("$run/latest.json")['checkpoint']
                 : null;
             if ($resumeFrom === null || $latest === null || realpath($resumeFrom) !== realpath($latest)) {
                 throw new RuntimeException('Existing run requires its latest checkpoint. Use a new run directory to branch from an older checkpoint.');
