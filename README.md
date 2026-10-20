@@ -123,6 +123,10 @@ php85 -d ffi.enable=1 bin/tinystory sample runs/my-stories \
 
 php85 -d ffi.enable=1 bin/tinystory evaluate runs/my-stories --batches=32
 
+# Save every continuation in the fixed eight-prompt assessment suite.
+php85 -d ffi.enable=1 examples/sample-suite.php runs/my-stories \
+    > runs/my-stories/assessment.json
+
 # The exact same checkpoint format also works with our PHP implementation.
 # Start with a small checkpoint and short continuation: scalar PHP is slow.
 php85 -d memory_limit=2G bin/tinystory sample runs/tiny-demo \
