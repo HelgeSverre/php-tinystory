@@ -185,6 +185,30 @@ lose the plot. These are early coherent examples within the complete retained
 sets, not evidence of reliable generation across prompts. The overall quality
 goal remains open, and training continues on the existing corpus.
 
+### Step 2,500 assessment
+
+At 2,500 updates / 40,960,000 tokens, the same fixed-window validation loss is
+**1.80823** (perplexity 6.09963). The
+[eight prescribed continuations](results/stories-6m-step-2500.json),
+[eight free stories at temperature 0.8](results/stories-6m-step-2500-free.json),
+and [eight free stories at temperature 0.5](results/stories-6m-step-2500-free-temperature-05.json)
+retain the previous prompts, seeds, and length limits.
+
+The lower loss has not yet translated into consistent plots. In the prescribed
+continuations, the cookie-sharing story returns to sharing but invents more
+cookies and another character along the way. Other outputs abandon the premise
+or contradict it: Nora's dry plant immediately becomes wet, and the one-word
+robot still speaks full sentences.
+
+Free stories at temperature 0.5 tend to stay with the same characters and theme
+longer, but they still repeat actions or omit the action needed for a resolution.
+For example, Remy climbs toward a bird that cannot fly; the bird then thanks him
+without the story explaining how he helped it. Another rabbit identifies itself
+as a bug. At temperature 0.8, character changes and disconnected events remain
+common. This checkpoint does not establish a clear improvement in coherence over
+step 2,000, despite its better next-token loss. All 24 outputs are retained;
+training continues with the same existing corpus and configured schedule.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

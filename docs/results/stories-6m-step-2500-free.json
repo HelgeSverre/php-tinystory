@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0002500",
+    "weights_sha256": "05024bd01a0c08e509abbd38ecc582fbe54c9ecc8ccfdc5b7b64a630525d081b",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim had a toy car that he loved very much. One night, Tim went to the park to play with his ball.\nAt the park, Tim saw a big, shiny coin on the ground. He picked it up and started to play with it. But then, he saw a long, big star in the park. Tim was very surprised and wanted to look at the star too.\nHe played with the star and the star all day. But then, something unexpected happened. The star turned on, and the star came out! Tim was surprised. The star jumped off the ground and waved it. Tim smiled and waved at the star. The star knew that it could be fun, and he felt proud."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Amy. Amy loved to play with her toy cars and buildings. One day, Amy saw a big print on the wall. She was very excited and wanted to use it with her room.\nAmy's mom came and said, \"Amy, can you help me with the print?\" Amy was happy and said, \"Yes, mom! I will help you.\"\nAmy took the printer and gave it to her mom. Her mom was proud of her. Then, she went to the doctor and said, \"Amy, I will show you how.\" Amy put the printer on the wall. The toy cars stopped working and the room made the walls more beautiful.\nThe moral of the story is that when you help others, good things can happen."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. Lily was a brave girl who liked to play with her friends. One day, Lily's mom asked her to help her clean the toy. Lily was very happy with her toy and started to play with it.\nLily and her friends played together all day. They took turns holding the toy car and playing. The toy car was very good at it. Lily's friend, Tom, came over and saw her crying. They stopped playing and said, \"I'm sorry, Lily. I didn't mean to clean the toy car.\"\nLily looked at Tom and said, \"It's okay, Tom. We can still play together.\" They played together and had a fun day. From that day on, Lily, Tom, and Tom are the best of friends. They always shared their toys and played together."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little bird named Billy. Billy was a very intelligent bird who loved to sing. One day, Billy saw a big tree and wanted to climb it.\nBilly hopped to the tree and started to climb. He started to climb, up, up, up, up, and down. He was so happy!\nBut then, Billy saw a big bird sitting on the tree branch. He tried to pull and jump, but the bird was too strong. Billy tried again and this time, he could not pull the bird out of the tree. He was so happy to be able to save the bird.\nBilly thanked Billy for helping him.\nBilly knew that his special friend, the bird, and the bird, needed help. They worked together to find the bird's home. Billy was very proud of himself."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Ben went to the park. He saw a big tree with many fruits and squirrels. Ben got a good idea. He ran to the tree and knocked on the tree with his paw. The tree was very tall and had many leaves. Ben was happy.\n\"Hello, bird!\" said Ben. \"Do you want some apples?\" The bird looked at him and said, \"No, I like them. They are too big to get them.\"\nBen was sad. He did not want to give the bird some apples. He jumped back and got some apples. He picked up a piece of apples too. He took a bomach and looked at the bird. He said, \"Can I give some apples for me?\"\nThe bird was happy to help Ben. She gave the apple and apples back to Ben. They took a big bite of the apple and smiled at him. Ben was very happy. He had the best apple to share with the bird."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Benny was walking in the woods. He saw a big tree and thought, \"I want to climb that tree to the top!\" named Benny said, \"No, Benny, I want to try.\" Benny did not listen and started to climb the tree.\nAs Benny climbed, he saw a small bird. The bird was sad and scared. Benny said, \"I can help you get up, little bird. Let me help you get down.\" Benny flew up and reached up the bird. The bird was very happy and said, \"Thank you, Benny!\"\nThey all played together under the big tree. Benny was not troubled anymore. Benny learned that being kind and helping friends can have fun. And he always remembered to listen to Benny and not climb trees like he did not know what."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Benny was walking in the woods. He saw a big tree and thought, \"I want to climb this tree to climb it.\"\nAs Benny climbed, he met a kind bird named Sally. Sally flew down and said, \"Hi, Benny! Are you scared of the big tree?\" Benny smiled and said, \"Yes, I am okay. Let's go to the top of the tree together.\"\nAs they climbed the tree, Benny saw a big green field. He wanted to climb the tree, but Sally was too small. So, Benny said, \"Don't worry, we can do it!\"\nThe green bird and Billy went to the top of the tree. They reached the top of the tree, and the green bush started to climb. They were very careful not to fall down. Then, Sammy had an idea.\nny Chirpy said, \"Let's try the tree together.\" So, Benny, Billy, and Sally became friends. They climbed and played together in the wide field. They had lots of fun, and Benny always got to the bottom."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Benny was walking down the road. He saw a big tree with lots of leaves. Benny wanted to play with the leaves, but he was scared.\n Benny saw a big cat named Bella. Bella said, \"Ouch!\" Benny said, \"I can't play with the leaves. I can't play with them.\" Bella thought for a moment and said, \"I will try too!\"\nMar Benny tried and tried, but he could not. Bella was very smart. She tried again and again. Finally, Benny found a long stick. He pushed Bella out of the road. Bella was so happy! Benny was not sad anymore, and she played with the leaves all day long."
+        }
+    ]
+}

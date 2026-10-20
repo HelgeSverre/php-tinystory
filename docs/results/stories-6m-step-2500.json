@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0002500",
+    "weights_sha256": "05024bd01a0c08e509abbd38ecc582fbe54c9ecc8ccfdc5b7b64a630525d081b",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She wanted to show her grandmother the feather. When she got to the kitchen, she looked around and saw something incredible! It was a cute, friendly elephant with a big eyes. Mia smiled and said, \"I can do this, please!\"\nMia looked up and saw the elephant. \"That's funny!\" Mia said, \"This is Pring too. I don't like it.\"\nThe elephant saw Mia's grandmother. He said, \"It's okay, Mia. I know you. I'll show you your journal.\"\nMia's friend, Tom,"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He said, \"Arrrrrrrrrrrrrrrrrrrrrrrrrrr.\"\nAnna and Ben took their toy boat to the other side of the pond. They put their toy boat in a network of water and walked to the edge. They saw the broken boat go over and out. They did not know what it was.\nBut then, something unexpected happened. A little bird came to the water and picked up the toy boat. It dropped the boat and made a loud noise. It was too heavy to take the boat to the shore."
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox said, \"I want to eat a lunch, please you can eat a sandwich. I want to be your friend.\" The fox thought for a moment.\nAll the birds found a big bowl of a plate of bread in the garden. The bunny ate the bread and was very happy. He sat down and ate and ate until he was very hungry. The other animals in the garden were sad, but they all ate their snack.\nBut then, the fox had an idea. He found a big carrot and some bread. He took the banana and went to the garden. The heel was happy and learned that being"
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " saw that the little plant was very wet. She thought this was coming to help it make the bunny happy, and she thought that she could share it with her dad.\nLea wanted to try the dry plant, but it was too tight. So she decided to ask her mom and dad for a massage. She took the wet plant off the water and took it to the garden. She was so happy and proud of herself.\nBut then, the little girl did something that she was so tired that she started to cry. She wanted to keep the plant and get hurt. Mama saw how sad Amy was and quickly found"
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they picked it up and started to eat it. But there was a big box of cookies and cookies inside.\n\"Look, Ella, the cookies are mine!\" said Tim. Ella looked at the cookie jar and said, \"No, don't. It's not safe to eat.\"\nSam felt sad and did not want to lose the cookie either. But Ella said, \"I told you to share the cookie.\" Sam agreed, and they both ate the cookie together. They played happily and had a great time."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot had a big surprise. The robot gave the robot a big hug and said, \"Thank you for the present.\" The robot was very happy.\nBut then, something unexpected happened. The robot's name was Fluffy. Tom was not a real robot friend. He told Fluffy, \"You are a real robot. I was wrong.\" Fluffy was sad and said, \"I don't want to be my friend. I want to be your friend.\"\nThey talked and played together. The robot tried to be nice, but he did not know how. This time, Spot was not good at all. He was sad"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw the bunny. Dad was very angry. \"What are you doing?\" Dad asked. Dad said a funny voice, \"I'm looking for a puppy. I'm looking for a puppy.\"\nDad: \"What is that?\" he asked. He was about the puppy. Dad said, \"That was a fox! You should not go near a tree. It's a kind of old lady who brushed when she found it. She said that looking for you. You can keep the fox in the garden so I can have a new home.\"\nDad was surprised. He said, \"That's a"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", said to her, \"Oh no! What are you doing? I want to play?\"\nBut the dragon was angry. He said, \"You need to be punished with me.\"\nThe dragon felt sad, but he understood. He decided to be more careful with his sister. They went to their room together and played happily."
+        }
+    ]
+}
