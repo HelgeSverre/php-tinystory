@@ -102,19 +102,33 @@ void ts_norm_backward(const float *dy, const float *x, const float *gain,
     }
 }
 
-void ts_gelu(const float *x, float *out, int n)
+static void gelu_tanh(const float *x, float *out, int n)
 {
     for (int i = 0; i < n; ++i) {
         float v = x[i];
-        out[i] = 0.5f * v * (1.0f + tanhf(0.7978845608028654f * (v + 0.044715f * v * v * v)));
+        out[i] = 0.7978845608028654f * (v + 0.044715f * v * v * v);
     }
+#ifdef __APPLE__
+    /* vForce supports in-place vectors; reuse the caller's output buffer. */
+    vvtanhf(out, out, &n);
+#else
+    for (int i = 0; i < n; ++i) out[i] = tanhf(out[i]);
+#endif
+}
+
+void ts_gelu(const float *x, float *out, int n)
+{
+    gelu_tanh(x, out, n);
+    for (int i = 0; i < n; ++i)
+        out[i] = 0.5f * x[i] * (1.0f + out[i]);
 }
 
 void ts_gelu_backward(const float *dy, const float *x, float *dx, int n)
 {
+    gelu_tanh(x, dx, n);
     for (int i = 0; i < n; ++i) {
         float v = x[i];
-        float t = tanhf(0.7978845608028654f * (v + 0.044715f * v * v * v));
+        float t = dx[i];
         dx[i] = dy[i] * (0.5f * (1.0f + t) + 0.5f * v * (1.0f - t * t)
             * 0.7978845608028654f * (1.0f + 3.0f * 0.044715f * v * v));
     }

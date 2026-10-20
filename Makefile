@@ -14,7 +14,8 @@ native: $(LIB)
 
 $(LIB): native/tensor.c native/tensor.h
 	mkdir -p native/build
-	$(CC) -O3 -std=c11 -fPIC -Wall -Wextra -Werror native/tensor.c $(LINK) -o $(LIB)
+	$(CC) -O3 -std=c11 -fPIC -Wall -Wextra -Werror native/tensor.c $(LINK) -o $(LIB).tmp
+	mv $(LIB).tmp $(LIB)
 
 test: native
 	$(PHP) -d ffi.enable=1 vendor/bin/pest

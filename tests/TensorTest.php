@@ -68,3 +68,20 @@ it('shares little-endian float32 serialization across drivers', function () {
     $loaded = $php->fromBytes($native->bytes($x), [3]);
     expect($php->bytes($loaded))->toBe($native->bytes($x));
 });
+
+it('matches GELU and its gradient across vector tails and saturated inputs', function () {
+    $php = BackendKind::Php->create();
+    $native = BackendKind::Native->create();
+    foreach ([1, 3, 17, 257, 4099] as $count) {
+        $values = array_map(static fn (int $i): float => ($i % 81 - 40) / 5, range(0, $count - 1));
+        $upstream = array_map(static fn (int $i): float => ($i % 17 - 8) / 4, range(0, $count - 1));
+        $px = $php->fromArray($values, [$count]);
+        $nx = $native->fromArray($values, [$count]);
+        assertClose($native->values($native->gelu($nx)), $php->values($php->gelu($px)), 2e-6);
+        assertClose(
+            $native->values($native->geluBackward($native->fromArray($upstream, [$count]), $nx)),
+            $php->values($php->geluBackward($php->fromArray($upstream, [$count]), $px)),
+            2e-6,
+        );
+    }
+});
