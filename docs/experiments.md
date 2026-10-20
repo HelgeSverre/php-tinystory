@@ -120,6 +120,15 @@ and often repeat phrases or whole sentences. Lowering sampling randomness
 alone therefore does not solve the current quality problem. Both assessments
 use the same weights; neither output set has been filtered or selected.
 
+An additional [free-generation check](results/stories-6m-step-1000-free.json)
+uses two broad openings, four fixed seeds each (2000–2003), and the same
+temperature 0.8 / 128-token limit. These also drift between characters and
+unconnected situations. The quality problem therefore appears in simple story
+generation as well as continuations with a prescribed premise. These are
+length-limited samples, not a test that every story reaches its natural ending.
+Each can be reproduced with the normal `sample` command using the recorded
+prompt, seed, and generation settings.
+
 The assessment script now accepts an optional temperature. Its default output
 was checked against the original step-500 artifact and matched byte-for-byte.
 Training continues with the existing model, data, and learning-rate schedule.

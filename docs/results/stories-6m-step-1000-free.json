@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0001000",
+    "weights_sha256": "f6ba8b6f034f9c0ecf8e3f2dc8b8b3192f5f4d8f4b17f4386a388aaf56bfda47",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Sue. She had a big box of things with a small house. Suddenly, she saw a big tree and a tree. Tim was very curious, so he thought the tree was a good friend.\nSue's friend, Tom, came over to the tree to help. Tom said, \"Bang! Bang!\" Lily said, \"Yes, I will help you. I will help you.\" So, they started to find more food to make the tree grow from the tree.\nAs they were picking the fruit, they found a small, shiny ball! They got all over the tree"
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Amy. She loved to play in the big green green garden. One day, she wanted to go to help her mom.\nAmy said, \"Mom,, why are you doing? Can I have some cream?\" Her mom said, \"Yes, let's clean it together.\"\nAmy and her mom went to the kitchen to help her mom. When she saw the cream, the yellow cream was soft and pretty. Amy was very happy and told her mom about it.\nAmy's mom said, \"But be careful, but I have to help.\" Amy looked at her mom and said"
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She was very honest and always took her toys to her friends. One day, Lily was walking around the park when she saw a big park. She wanted to play the park and play with her friends.\nAs she played in the park, she saw a big tree. She asked her friend, the dog, \"What's wrong?\" The dog said, \"I saw that my toys. It has a big tree and long coat. I am hungry.\" Lily thought for a moment and said, \"But I want to take a nap.\"\nAs Lily jumped in the tree, something unexpected"
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. He loved to play in the garden with his toy cars. One day, he went to the garden to look for his mom.\nWhen they got to the garden, Tim saw a big seed. He was very curious about what it was inside. He wanted to pick the seed into the seed. So, he picked it up and put it in a big red leaf. The sun was shining and the sun was shining.\nBut then, something unexpected happened. The seed began to grow bigger and bigger. The seed started to grow! Tim was so happy, he wanted to help his mom and"
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Bob found a big, green leaf. The leaf was very pretty and juicy. He wanted to dig a rock and play with his best friend, a fish named Sam. They were very good friends.\nBut then, something unexpected happened. Tim's friend, Sam, came to visit too. Sam said, \"Wow! A nice scale!\" Tim wanted to play with the big fish. They sat on the leaf and started to feel warm.\nAs they played, a big wind came. Tim and Sam started to talk! They did not know what to do. They became friends and became best friends with the big, friendly"
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Bob went to the park with his dad. They saw a big red ball with a big red ball. The little girl was very independent and wanted to play with the ball. She asked Billy \"Can you please give the ball back?\"\nBob said, \"Yes, I can.\" They played and had fun. But then, something unexpected happened. The big red ball started to move away and stuck in the tree! \nBob and Jill were sad. They didn't know where to go. After a while, they saw that the ball was coming down. They both were sad and lonely. They both had lost their toy toy"
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Bob was walking in the forest. He saw a little rabbit with a big red ball. He was curious and decided to climb it. He ran to the tree and started to climb. He was very far, but he was scared.\nBob was angry and asked his friend, the rabbit. The rabbit said, \"Don't worry, I can help you. I will help you, but you must promise me how to go and give me a kiss.\" They got in the tree and went to find a way to the rabbit.\nOn the way, they found a big, strong bear! The bear was very sad."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Bob went to play in the park. He saw a big hill with many leaves and leaves. Bob was very happy because he wanted to climb the hill.\nBob jumped into the hill and started to climb. He tried to see the top, but he was too fast. Bob was sad and didn't know how to climb the hill.\nAs Bob jumped in the hill, he saw a big rock near a tree. It was a big, friendly bear. The bear said to Bob, \"I saw a big rock. I want to climb the hill!\" Bob and the bear jumped until they saw a big, green turtle"
+        }
+    ]
+}
