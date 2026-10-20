@@ -317,6 +317,39 @@ automatically to keep the effective batch unchanged:
 php85 -d ffi.enable=1 -d memory_limit=2G examples/benchmark-step.php native/build/libtinystory.dylib 16
 ```
 
+## FFI allocation experiment
+
+A five-second profile after step 3,000 placed 859 of 4,211 main-thread samples
+inside buffer zeroing called by `FFI::new` (about 20%). An isolated copy of the
+native driver therefore tested `FFI::new(..., owned: true, persistent: true)`.
+PHP documents this as allocating on the system heap while retaining automatic
+release with the owning CData object; see the [FFI allocation reference](https://www.php.net/manual/en/ffi.new.php).
+The production driver and live trainer kept the default request-heap allocator.
+
+Four five-update benchmarks used identical initial weights, data seeds, model,
+native library, and effective batch. They ran in the following order while the
+main trainer remained active:
+
+| Allocator | Five-update time | Peak resident memory | PHP-reported peak memory |
+| --- | ---: | ---: | ---: |
+| Request heap | 15.15 s | 580 MB | 516 MB |
+| System heap | 13.90 s | 1,173 MB | 4 MB |
+| System heap, repeated | 15.01 s | 1,198 MB | 4 MB |
+| Request heap, repeated | 14.63 s | 575 MB | 516 MB |
+
+Resident memory comes from macOS `/usr/bin/time -l`; the PHP counter does not
+include system-heap tensor storage. Both metrics are retained in the
+[full measurements](results/allocation-comparison.json), along with individual
+update timings, losses, gradient norms, page reclaims, and source hashes.
+
+All corresponding losses and gradient norms were identical. The first timing
+pair favored the system heap, while the reverse-order pair favored the request
+heap. There is no consistent speedup in these short measurements, and peak
+resident memory increased with the candidate. The current allocator remains
+in use. This experiment does not establish that a reusable tensor-buffer pool
+would or would not help; that would be a separate ownership and memory-lifetime
+change.
+
 ## Native versus pure PHP
 
 The independent PHP driver can also resume a trained checkpoint, calculate

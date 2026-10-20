@@ -1,0 +1,301 @@
+{
+    "hardware": "Apple M2 Max, 32 GiB",
+    "php": "8.5.10",
+    "baseline_commit": "3cbcda96fd1fb3bfbc892375b26d0cdebd7c3465",
+    "baseline_backend_sha256": "f6d1932d9ff61d4c0aaa4e11e1cd717d9ebfa6e628fac41c7f30641675d9a708",
+    "candidate_backend_sha256": "556c5cf28f6b71e82badf5d1342a3c5477ff6e91f2b1ab7dcec247a8d3eacff0",
+    "candidate_change": "NativeBackend::allocate uses FFI::new with owned: true, persistent: true instead of the default request heap.",
+    "main_training_ran_concurrently": true,
+    "adopted": false,
+    "decision": "No consistent speedup across the two pairs; system allocation had higher peak resident memory and moved tensor storage outside PHP memory accounting.",
+    "profile": {
+        "local_report": "runs\/allocation-profile.txt",
+        "report_sha256": "f0758e5880e5aca325570ad989b6b2bfd56295aeebf4e32d9e59e72c0fb9c634",
+        "duration_seconds": 5,
+        "interval_milliseconds": 1,
+        "main_thread_samples": 4211,
+        "ffi_new_zero_samples": 859
+    },
+    "cases": [
+        {
+            "case": "request-1",
+            "allocation": "php_request_heap",
+            "optimizer_seconds": 15.146970457999998,
+            "time_max_resident_set_size_bytes": 579698688,
+            "time_peak_memory_footprint_bytes": 502647616,
+            "time_page_reclaims": 2110864,
+            "benchmark": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 515.899392,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 3.2914265,
+                        "tokens_per_second": 4977.780910495799
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 2.947646333,
+                        "tokens_per_second": 5558.333038999629
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 2.91739475,
+                        "tokens_per_second": 5615.969522122435
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 2.969640417,
+                        "tokens_per_second": 5517.166289294883
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 3.020862458,
+                        "tokens_per_second": 5423.616674970112
+                    }
+                ]
+            }
+        },
+        {
+            "case": "system-1",
+            "allocation": "system_heap",
+            "optimizer_seconds": 13.902024501,
+            "time_max_resident_set_size_bytes": 1173422080,
+            "time_peak_memory_footprint_bytes": 419694976,
+            "time_page_reclaims": 136796,
+            "benchmark": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 4.194304,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 2.822834834,
+                        "tokens_per_second": 5804.094452378435
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 2.770774167,
+                        "tokens_per_second": 5913.1488214138535
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 2.717835667,
+                        "tokens_per_second": 6028.326215206741
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 2.79229425,
+                        "tokens_per_second": 5867.576456170405
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 2.798285583,
+                        "tokens_per_second": 5855.013548129336
+                    }
+                ]
+            }
+        },
+        {
+            "case": "system-2",
+            "allocation": "system_heap",
+            "optimizer_seconds": 15.0058045,
+            "time_max_resident_set_size_bytes": 1197686784,
+            "time_peak_memory_footprint_bytes": 421104384,
+            "time_page_reclaims": 125119,
+            "benchmark": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 4.194304,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 3.149752708,
+                        "tokens_per_second": 5201.678201081176
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 2.966959583,
+                        "tokens_per_second": 5522.151394942005
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 2.905170167,
+                        "tokens_per_second": 5639.600800705868
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 3.0359335,
+                        "tokens_per_second": 5396.692648241472
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 2.947988542,
+                        "tokens_per_second": 5557.687815463701
+                    }
+                ]
+            }
+        },
+        {
+            "case": "request-2",
+            "allocation": "php_request_heap",
+            "optimizer_seconds": 14.632286334,
+            "time_max_resident_set_size_bytes": 574668800,
+            "time_peak_memory_footprint_bytes": 502172480,
+            "time_page_reclaims": 2110469,
+            "benchmark": {
+                "library_sha256": "1487b71f55b22cd7a3acb320d780550d81884d4ef7a4d6bfca1ce126d6c5dc6e",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "peak_memory_mb": 515.899392,
+                "measurements": [
+                    {
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 2.861576542,
+                        "tokens_per_second": 5725.515204478497
+                    },
+                    {
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 2.942947125,
+                        "tokens_per_second": 5567.208415271817
+                    },
+                    {
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 2.87422025,
+                        "tokens_per_second": 5700.328636958146
+                    },
+                    {
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 2.930770209,
+                        "tokens_per_second": 5590.3393414082575
+                    },
+                    {
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 3.022772208,
+                        "tokens_per_second": 5420.19010120527
+                    }
+                ]
+            }
+        }
+    ]
+}
