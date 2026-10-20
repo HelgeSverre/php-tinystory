@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0003500",
+    "weights_sha256": "6b770cdeb7251fdadeefa8cf7af86ffb87188cdaf605e27a923a130da8d39d1d",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Sue. Sue had a big, red nose and was very happy. All the animals in the forest liked Sue's red nose.\nOne day, Sue met a new friend named Tim. Tim was a fast car. Sue said, \"Hi, Tim! Look at my red nose!\" Tim felt good about what he said. They played together all day.\nAs the sun went down, Sue and Tim played in the forest. They had so much fun. Tim saw Sue and Tim playing with his red ball. They ran and jumped and had a great time. In the morning, Sue and Tim took Sue's red nose. They were both very happy. And from that day on, Sue and Tim were the best of friends."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Amy. Amy loved to play with her toy car. She would push it around and watch it go by bed. One day, she saw a little boy named Sam. Sam looked sad and sad. Amy asked, \"Why are you sad?\"\nSam said, \"I lost my toy car. I can't find it.\" Amy wanted to help Sam feel bad for him. They looked high and low. They looked for the toy car together. They looked under the bed, in the toy box, and in the living room.\nFinally, they found Sam's toy car under a big rock. Sam was so happy! He said, \"Thank you, Amy! I am sorry I broke your toy car.\" They played together all day and had lots of fun."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She had a special diary in her diary. One day, she met a boy named Tim. Tim was sad because he had no diary.\nLily felt bad for Tim. She said, \"I'm sorry, Tim. I can't find my diary.\" Tim was sad and asked Lily if they could help. Lily said, \"Yes, I will help you.\"\nTim and Lily went to a tree. They found the diary in a tree. They put the diary on the ground and put it on the ground. Then, they went back to the diary. Lily was happy and said, \"Thank you, Tim!\"\nTim felt happy again. He learned to be more careful with the diary and not feel bad again. The moral of the story is to be careful when you play with something that you don't want them."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little dog named Spot. Spot loved to play with his red ball. He would run and jump all day long. Spot was very happy when he played with his friends.\nOne day, Spot saw a big hole. He thought, \"I want to see what's inside!\" So, Spot went inside the hole. He looked inside and saw a little girl named Lily. Lily asked, \"Whose is in this hole!\" Spot barked and wagged his tail.\nTim and Lily played with the ball all day. They had so much fun. At the end of the day, they went home. Spot was tired but happy. He barked and jumped and wagged his tail. Tim and Lily became best friends. They played together every day and had lots of fun."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy went for a walk. He saw a big tree and wanted to reach up high. As tall as Remy hopped, he saw a small bird. Remy was scared and lonely. He did not want to hurt the bird.\nRemy went to the bird and said, \"Why are you sad?\" The bird said, \"I can't fly and I am too small.\" Remy wanted to help the bird. He had an idea. He said, \"I will help you!\"\nRemy and the bird worked together to reach the bird. They pushed and pulled. The bird was finally out of Remy's home.\nThey were so happy and thanked Remy. From that day on, Remy and the bird became good friends. They played together every day. Remy was not lonely anymore. Remy and the bird became best friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the sun. Remy saw a big, red apple on a tree. Remy wanted to eat the apple, but that was too high for him. Remy asked his friend, Bird, to help him get the apple. Bird said, \"I will support you, Remy!\"\nRemy and Bird flew up to the apple tree. Remy was very happy. But then, he saw a big, round box. He said, \"Wow, that's a big box! Let's open it!\" Bird helped Remy open the box. Inside, Remy's friends, and Birds.\nRemy and Bird were very surprised. They all played with the big, red apple. The squirrel said, \"Hello, Remy and Bird! We found the apple in the park!\" Remy and Bird were so happy. They played at the park all day long. Remy forgot about the sour apple and the small friend. From that day on, Remy and Bird were the best of friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy went for a walk. He liked to run fast and make friends. Remy saw a big tree and thought, \"I want to climb that tree!\"\nRemy and his friends started to climb up the tree. They were very happy. Remy looked up and saw a big tree. He said, \"I want to climb the tree!\" But as he started to climb, Remy saw a small bird. The bird was scared of Remy's high trees. \"Roar, don't worry,\" said Remy. \"I will fly up and you will help me.\"\nRemy climbed the tree and saved the bird. Remy was very happy. He said, \"Thank you, Mr. Foar.\" From that day on, Remy and the bird became best friends. They ran and played together in the cool sun."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the woods. He saw a big tree and decided to climb it. Remy ran and jumped, and he was very happy.\nRemy saw a bird and said, \"Hi, bird! Do you need help?\" The bird said, \"Yes, I can help you, Remy!\" Remy was very happy and said, \"Thank you, Mr. Owl! I was a wise friend to allow to help.\"\nRemy and the bird became good friends. They played together in the woods every day. Remy was very happy to help the little bird. They talked and played together. The moral of the story is to care for the things you need."
+        }
+    ]
+}

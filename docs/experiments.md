@@ -250,6 +250,28 @@ These are concrete examples of limited proof-of-concept coherence within the
 full retained sets. They do not establish reliable story generation or prompt
 following. The same run continues toward its configured 100M-token budget.
 
+### Step 3,500 assessment
+
+At 3,500 updates / 57,344,000 tokens, fixed-window validation loss is **1.70716**.
+The [eight prescribed continuations](results/stories-6m-step-3500.json),
+[free stories at temperature 0.8](results/stories-6m-step-3500-free.json), and
+[free stories at temperature 0.5](results/stories-6m-step-3500-free-temperature-05.json)
+use the same prompts, seeds, and generation limits as before.
+
+The cookie-sharing continuation that held its premise at step 3,000 now changes
+Sam into Tim and Lucky and fails to resolve the disagreement within the limit.
+Other prescribed continuations also change identities or abandon their openings.
+A lower next-token loss therefore does not imply that every fixed seeded
+continuation improves.
+
+At temperature 0.5, “Once upon a time,” with seed 2001 produces a simple scene
+of Lily and Tim playing with a ball at the park. It is repetitive and has a weak
+ending, but keeps its central characters and activity. Most other free outputs
+still have significant gaps: the rabbit develops wings, a girl flies to a bird
+without explanation, and characters' roles change during dialogue. The model
+can produce limited coherent passages, but generation remains inconsistent.
+All 24 outputs are retained, and the configured training run continues.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0003500",
+    "weights_sha256": "6b770cdeb7251fdadeefa8cf7af86ffb87188cdaf605e27a923a130da8d39d1d",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Lily. She had a big, red ball that she loved to play with. One day, she went to the park with her mom.\nWhile they were playing, Lily saw a small cat. The cat looked sad. Lily wanted to help the cat. She told her mom, \"I can use your red ball to make a new friend.\"\nLily's mom thought for a moment. She knew she needed to help the cat. She went to the cat and said, \"Please, cat, can I help you?\" The cat looked at her and said, \"I'm sorry, Lily. I have a surprise for you.\"\nLily and the cat looked at each other. They knew that the cat was not a toy. Lily's mom had an idea. She said, \"Let's make a new friend, the cat! We can make a new friend.\" Lily and the cat worked together to make a new friend. The cat was happy, and Lily felt good for helping the cat."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Lily. She had a big, red ball. She loved to play with her ball in the park. The sun was shining, and the birds were singing. Lily liked to kick the ball high in the sky.\nOne day, Lily met a new friend named Tim. Tim was a small boy who liked to play with toys. They played together and had lots of fun. Lily and Tim played all day. They were very happy.\nAfter playing, Lily and Tim played a new game. They threw the ball high up in the sky. Lily and Tim laughed and had lots of fun. They forgot about the day at the park. They were tired but happy. They knew they had a new friend to play with."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She had a toy that she loved very much. One day, she went to the park with her mom.\nAt the park, Lily saw a big tree. The tree had a lot of leaves. Lily wanted to climb the tree, but she was scared. She thought, \"I will climb the tree!\" She tried and tried, but she was too small.\nLily saw a small bird on a branch. The bird could not fly. The bird was sad. Lily wanted to help the bird. She had an idea. She took off her red ball and flew up to the bird. The bird was happy.\nLily and the bird played together. They had fun. Then, Lily's mom came back. She said, \"Lily, you must be careful with your red ball.\" Lily was happy and thanked her mom. They played with the red ball together. The moral of the story is to always be kind and help others when they need it."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toy cars. He would make them go fast and slow. One day, Tim's mom said, \"Tim, you need to clean your room. It will be fun.\"\nTim did not want to clean his room. He wanted to play with his cars. He said, \"No, I want to play with my cars.\" His mom said, \"You can't play with your cars. You have your cars.\"\nTim was sad. He did not want to clean his room. He wanted to play with his cars. So, he went to his room and started to clean. He was very happy.\nBut then, something unexpected happened. The cars started to move! It was not a car. It was a big, friendly bear. The bear said, \"I can help you clean your room. I will help you clean your room.\" Tim was very surprised. He did not know bears could talk.\nThe bear told Tim that he could help. Tim helped the bear clean his room. They became good friends. Tim was happy because he was clean. The bear was not a toy anymore. Tim and his mom played together every day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy went for a walk. He saw a big tree and wanted to climb it. Remy hopped as high as he could. He saw a little bird in the tree.\n\"Hi, bird!\" said Remy. \"Do you want to play with me?\" The bird looked at Remy and said, \"Yes, I want to play!\" They played together, running and laughing.\nThen, Remy and the bird saw a big tree. They wanted to climb the tree. Remy and the bird started to climb the tree. They were very excited. They ran and jumped. They were very happy.\nBut then, something unexpected happened. Remy's big wings got stuck in the tree. Remy and the bird tried to get down, but it was too high. They were sad. Then, a small bird flew down and helped them down. Remy and the bird were very happy and thanked the bird. They all played together in the park."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the park. He saw a big tree and decided to climb it. Remy was very excited to see what was around the other animals. He wanted to climb the tree all around the yard, but he was too small.\nRemy saw a big, round ball. He thought, \"I can use this ball to play with the ball.\" Remy tried to reach the ball, but it was too high. He had an idea. He would ask his friend, the wise owl, for help.\nThe owl told Remy to follow the owl. Remy pushed the ball as hard as he could. The ball went up, up, up into the sky. Remy was very happy. He learned that it is important to listen to others and not be too small. From that day on, Remy and the owl played together in the park every day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy was playing in the woods. He saw a big tree and wanted to climb it. He saw a small bird sitting on a branch. The bird was sad because it could not fly.\nRemy wanted to help the bird. He thought, \"I will help the bird.\" Remy used his strong legs to climb the tree. The bird was very happy. Remy and the bird became best friends. They played and had fun together.\nBut then, something unexpected happened. The bird started to grow bigger and bigger. Remy and the bird were very surprised. The bird said, \"Hello, I am a magic bird. I can help you.\" Remy and the bird became good friends. They played and had fun together.\nThe moral of the story is: when we help others, we make new friends and have fun."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the woods. He saw a big tree and decided to climb it. Remy was very happy and wanted to see the whole world.\nAs Remy climbed higher and higher, he saw a big, dark cave. He was scared and did not know what to do. Remy thought, \"I can help the big bear!\" So, Remy climbed up the cave and found a big, dark cave. Remy was scared, but he wanted to see what was inside.\n Remy jumped and jumped, but the cave was too dark. Remy was scared and ran away. He was very sorry for the big bear. Remy tried to help him, but he was too late. The big bear was gone, and Remy was safe. He was very sad and scared."
+        }
+    ]
+}

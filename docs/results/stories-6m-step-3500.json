@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0003500",
+    "weights_sha256": "6b770cdeb7251fdadeefa8cf7af86ffb87188cdaf605e27a923a130da8d39d1d",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She smiled and said, \"Hi, I'm Mia and this is my friend. You can play with me and the moon in my pocket.\" Mia was surprised to find a new friend, but she still wanted to play with her and the moon.\nMia and Mia went to the park to play on the swings and the slide. Mia saw a girl named Jane. Jane wanted to play with the swings, but Jane was scared of the big dog. Jane said, \"Hi, Jane! I'm Jane. I'm Mia. I won't be scared anymore. Please play with me.\" Jane felt better and played"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He looked around and saw a little girl named Lily. Lily was playing with her toy boat in the water.\n\"Wow, that's a good boat, Lily!\" Ben said, picking up a toy boat. Lily smiled and said, \"Thank you, Ben. I like your boat too!\" They played with the toy boat all day, making loud noises.\nBut then, something unexpected happened. The toy boat started to grow bigger and bigger. Lily and Ben were surprised. They did not know that the boat could talk! They played with the toy boat all day and became best friends."
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox was scared of the bird and started to yell at the bear.\nA big bear came out from behind the fox. He was hungry and wanted a back. The fox tried to find his food, but it was too late. The bear was gone and the fox was very sad.\nA small, friendly bear came up to the bear. The bear saw the fox and said, \"What's wrong?\" The bear told the fox that he needed help and he would be friends again. The bear and the bear were happy and became friends."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was so happy. She wanted to help the plant grow too. The plant was excited that the leaf was flying so much. \nBut then one day, the radish began to rot. The cauliflower started to grow and grow. The rain was too fast for the seed. The plant was so weak, it kept very dry. The plant was sad and asked the rain to stop.\nThe rain tried to help, but it was too late. The rain was too late. The cauliflower and the rain were all gone. The plant was sad and missed its home. The rain did not help the girl."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they both wanted to eat it. But, they didn't know how to share the cookie.\n\"Let's ask Mom,\" said Tim. \"But we have to ask Mom first. Mom can't say the cookie.\"\nLucky and Ella did not listen to Tim. They ran away from the cookie. They did not know what to say.\nMom came to see what they did. She saw the cookie and the jar. She said, \"You need to share, Tim and Ella. You can both have one cookie.\"\nBut Tim and Ella did not stop. They wanted to eat the cookie and eat"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the yellow robot went to a special place. She was so excited that she started to speak!\nThe red robot was so excited, she asked the robot, \"Can I have that?\" The robot said, \"Yes! I am Redneen!\" With the robot set, Red-bellen was so excited to play with the robot.\nRedne started to dance and the robot began to laugh. Redne was so happy when he saw the robot again.\nAs the robot danced, Redne started to smile too. The car stopped and sat down. Redne"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he saw the puppy and said, \"Oh no, the puppy has a sharp claw!\"\nDad ran over and tried to grab the puppy. He ran away and ran after it. But the puppy was gone and Sam and his owner was very sad.\nBut then Dad grabbed the puppy and the owner gave it to a few years old. He said, \"No, no, the puppy doesn't take something to protect you!\"\nDad was very disappointed so he cried and said, \"I just wanted to see that new puppy, but I'm sure you need to stay here and watch him.\"\nDad was"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Amy, had to wake up early. She was sad because her friend, Sam, had a broken toy car. The dragon had a sad face and his eyes were dirty.\nAmy wanted to help Sam feel better, so she thought of a plan. She found a small rock and put it on the sand. Now, Sam could play with the car again. They played and laughed until the sun went down."
+        }
+    ]
+}
