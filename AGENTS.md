@@ -1,0 +1,21 @@
+# Project instructions
+
+- Target PHP 8.5 and newer. Use `php85` on Helge's machine; its default `php`
+  executable is not the project runtime. Do not add compatibility shims.
+- Write the language-model implementation ourselves. Packages are appropriate
+  for Pest, CLI argument handling, formatting, and similarly routine tooling.
+  Keep the tokenizer, model graph, gradients, optimizer, and sampler in this
+  repository.
+- Keep the transformer and training orchestration in PHP. Native code may
+  implement generic tensor primitives and call BLAS. Both drivers must retain
+  the same model behavior and checkpoint format.
+- Use the existing pinned TinyStories corpus. Do not generate new training data,
+  call generation APIs, or spend money on data generation without Helge's
+  explicit approval.
+- Before changing numerical code, run relevant Pest gradient/parity tests.
+  Run `make test` and `make lint` before completing significant implementation
+  changes.
+- Preserve run artifacts and dataset manifests. Do not overwrite checkpoints,
+  silently reset training schedules, or describe an early sample as evidence
+  of general coherence.
+- Never use `umask` or modify the inherited process creation mask.

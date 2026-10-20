@@ -1,0 +1,32 @@
+{
+    "name": "helgesverre/php-tinystory",
+    "description": "A small language model trained from scratch in PHP 8.5.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "ext-json": "*",
+        "symfony/console": "^8.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0",
+        "laravel/pint": "^1.27"
+    },
+    "suggest": {
+        "ext-ffi": "Required for the accelerated native tensor backend",
+        "ext-curl": "Required for downloading the existing TinyStories corpus",
+        "ext-sqlite3": "Required for disk-backed corpus deduplication"
+    },
+    "autoload": {
+        "psr-4": {"TinyStory\\": "src/"}
+    },
+    "config": {
+        "allow-plugins": {"pestphp/pest-plugin": true},
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "@php -d ffi.enable=1 vendor/bin/pest",
+        "format": "@php vendor/bin/pint",
+        "lint": "@php vendor/bin/pint --test"
+    }
+}

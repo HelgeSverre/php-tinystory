@@ -1,0 +1,18 @@
+int ts_abi_version(void);
+void ts_gemm(const float *a, const float *b, float *out, int batches, int m, int n, int k, int ta, int tb, int stride_a, int stride_b, float alpha, float beta);
+void ts_axpy(float *out, const float *x, int n, float alpha);
+void ts_scale(float *out, int n, float factor);
+void ts_bias(float *out, const float *bias, int rows, int cols);
+void ts_sum_rows(const float *x, float *out, int rows, int cols);
+void ts_gather(const float *table, const int *ids, float *out, int count, int width);
+void ts_scatter(const float *x, const int *ids, float *table, int count, int width);
+void ts_norm(const float *x, const float *gain, const float *bias, float *out, float *mean, float *rstd, int rows, int width, float epsilon);
+void ts_norm_backward(const float *dy, const float *x, const float *gain, const float *mean, const float *rstd, float *dx, float *dgain, float *dbias, int rows, int width);
+void ts_gelu(const float *x, float *out, int n);
+void ts_gelu_backward(const float *dy, const float *x, float *dx, int n);
+void ts_softmax(const float *x, float *out, int rows, int cols, int causal_length);
+void ts_softmax_backward(const float *dy, const float *p, float *dx, int rows, int cols);
+double ts_cross_entropy(const float *logits, const int *targets, float *gradient, int rows, int cols);
+void ts_heads(const float *x, float *out, int batch, int length, int heads, int width, int reverse);
+void ts_adam(float *p, const float *g, float *m, float *v, int n, float lr, float beta1, float beta2, float correction1, float correction2, float epsilon, float decay, float gradient_scale);
+double ts_squared_norm(const float *x, int n);

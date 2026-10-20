@@ -1,0 +1,176 @@
+# php-tinystory
+
+A small causal language model, trained from random weights, written in PHP 8.5.
+The tokenizer, transformer, backward pass, optimizer, training loop, checkpoint
+format, and sampler are ours. Pest tests the math. Symfony Console handles
+arguments and help; Pint handles formatting.
+
+Two interchangeable drivers run the same model:
+
+| Driver | Storage and computation | Intended use |
+| --- | --- | --- |
+| `native` | Contiguous float32 buffers, our C kernels, Accelerate BLAS on macOS | Actual training |
+| `php` | PHP arrays and our scalar loops, double arithmetic | Understanding the implementation and demonstrating parity |
+
+The native library exposes tensor primitives. It contains no transformer,
+training loop, tokenizer, or generation policy. There is no Python subprocess,
+PyTorch, pretrained model, or remote inference service.
+
+The current experiment uses the existing **TinyStoriesV2-GPT4** corpus.
+Generating additional training data requires Helge's explicit approval.
+
+## Setup
+
+Requirements: PHP 8.5, Composer, a C compiler, and `make`. Downloading needs
+`ext-curl`, preparation needs `ext-sqlite3`, and the native driver needs
+`ext-ffi`. `ext-pcntl` enables graceful interruption.
+
+```sh
+composer install
+make native
+php -d ffi.enable=1 bin/tinystory doctor
+make test PHP=php
+```
+
+Use a **PHP 8.5 binary** for every command. On Helge's machine that binary is
+`php85`; the default `php` currently points to another version. For example:
+
+```sh
+php85 "/Users/helge/Library/Application Support/Herd/bin/composer" install
+make test
+php85 -d ffi.enable=1 bin/tinystory doctor
+```
+
+The macOS build links the system Accelerate framework and is tested on an
+M2 Max. The Linux Makefile path links OpenBLAS and requires its development
+headers/libraries; that path has not yet been verified. There is no GPU driver.
+
+## Prepare the existing corpus
+
+Run commands from this repository's root. The following commands use `php85`;
+substitute your PHP 8.5 executable when necessary.
+
+```sh
+php85 bin/tinystory data:download
+php85 -d memory_limit=2G bin/tinystory data:prepare \
+    --stories=200000 --tokenizer-stories=20000 --vocabulary=4096
+```
+
+The download is about 2.25 GB. Source URLs use a pinned Hugging Face revision;
+both files must pass SHA-256 checks before preparation.
+
+Preparation fits our byte-fallback BPE on training stories, reserves validation
+stories, removes exact duplicates, and writes little-endian uint16 token streams.
+It refuses to replace an existing prepared directory. Use a new `--destination`
+for a different experiment. `--stories=0` processes the full training file.
+
+The prepared initial subset contains:
+
+| Split | Stories | Tokens |
+| --- | ---: | ---: |
+| Training | 200,000 | 41,113,791 |
+| Validation | 27,630 | 5,642,165 |
+
+This is the first 200,000 unique training stories in source order. Token windows
+are sampled uniformly with replacement; an “epoch” is therefore only an
+approximate accounting concept. The manifest records the tokenizer, corpus,
+limits, and token-file hashes. See [data provenance](docs/data-provenance.md).
+
+## Train, interrupt, and resume
+
+```sh
+# A short plumbing check: 366K parameters, 50 optimizer updates.
+php85 -d ffi.enable=1 -d memory_limit=2G bin/tinystory train runs/tiny-demo \
+    --config=config/tiny.json --stop-after=50
+
+# The main 5.85M-parameter experiment, approximately 100M training tokens.
+php85 -d ffi.enable=1 -d memory_limit=2G bin/tinystory train runs/my-stories \
+    --config=config/stories.json
+
+# Continue the latest checkpoint after an interruption.
+php85 -d ffi.enable=1 -d memory_limit=2G bin/tinystory train runs/my-stories \
+    --resume=runs/my-stories
+```
+
+`--stop-after=N` limits this invocation without changing the saved learning-rate
+schedule. `--steps=N` changes the schedule for a fresh run. Resume preserves the
+saved configuration, optimizer moments, random state, and data fingerprint.
+Specifying `--config` on resume has no effect; the checkpoint owns its settings.
+Use a new run directory to branch from an older checkpoint.
+
+Ctrl-C or SIGTERM requests a stop after the current optimizer update, followed
+by evaluation and a checkpoint. A crash or forced kill loses updates since the
+last checkpoint; resume uses that checkpoint. A lock prevents concurrent writers.
+
+Each run writes:
+
+- `metrics.jsonl`: every training update, validation result, and lifecycle event.
+- `status.json`: the latest event; inspect the process before treating this as a live status.
+- `samples-NNNNNNN.json`: fixed prompts and seeds, retained without selection.
+- `checkpoints/step-NNNNNNN/`: weights, AdamW moments, tokenizer, and metadata.
+- `latest.json`: the most recent published checkpoint.
+
+The default main run validates every 100 updates and checkpoints every 500.
+Training steps contain 8 microbatches × 8 windows × 256 tokens = 16,384 tokens.
+6,104 updates process 100,007,936 tokens, about 2.43 times the prepared subset's
+token count.
+
+## Generate and evaluate
+
+```sh
+php85 -d ffi.enable=1 bin/tinystory sample runs/my-stories \
+    "Mia found a tiny dragon in her garden." --tokens=128 --seed=42
+
+php85 -d ffi.enable=1 bin/tinystory evaluate runs/my-stories --batches=32
+
+# The exact same checkpoint format also works with our PHP implementation.
+# Start with a small checkpoint and short continuation: scalar PHP is slow.
+php85 -d memory_limit=2G bin/tinystory sample runs/tiny-demo \
+    "A cat" --backend=php --tokens=8 --temperature=0
+```
+
+Sampling defaults to temperature 0.8 and top-k 40. Temperature 0 selects the
+highest logit. EOS stops generation. Context beyond the model window is cropped;
+the first implementation recomputes the window and has no KV cache.
+
+Validation reports mean next-token cross-entropy in nats and its exponential,
+perplexity. These values are comparable only with the same tokenizer and
+evaluation protocol. A decreasing loss is necessary evidence of learning, but
+coherence must also be checked in the saved continuations.
+
+## Configuration and PHP showcase
+
+`config/stories.json`: 6 transformer blocks, width 256, 4 attention heads,
+feed-forward width 1024, context 256, vocabulary 4096, tied token embeddings.
+Total: **5,853,184 parameters**.
+
+`config/tiny.json`: 2 blocks, width 64, context 64, **366,336 parameters**.
+This is useful for quick development runs; it has much less modeling capacity.
+
+The code uses PHP 8.5's pipe operator, `clone($object, [...])`, `#[NoDiscard]`,
+and `array_first`/`array_last`, alongside property hooks, asymmetric visibility,
+readonly value objects, enums, and typed constants from earlier PHP releases.
+There are no project compatibility shims. Dependency packages may retain their
+own transitive polyfills.
+
+The [architecture notes](docs/architecture.md) explain the math and driver
+contract. [Experiment results](docs/experiments.md) separate measured results
+from estimates and quality claims.
+
+## Development
+
+```sh
+make test
+make lint
+make format
+php85 bin/tinystory --help
+php85 bin/tinystory completion bash
+```
+
+Tests cover causal masking, native/reference gradient parity, finite differences
+for every parameter family, repeated embedding indices, gradient accumulation,
+tiny-sequence learning, tokenizer round trips, corrupt checkpoint rejection, and
+deterministic training resume.
+
+Project code is MIT licensed. The corpus has its own license and attribution;
+see [data provenance](docs/data-provenance.md).

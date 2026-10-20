@@ -1,0 +1,4 @@
+{
+    "model": {"vocabulary": 4096, "context": 256, "layers": 6, "width": 256, "heads": 4, "hidden": 1024},
+    "training": {"batch": 8, "accumulation": 8, "steps": 6104, "learning_rate": 0.0005, "warmup_steps": 100, "weight_decay": 0.1, "clip": 1.0, "seed": 42, "validate_every": 100, "validation_batches": 8, "checkpoint_every": 500}
+}
