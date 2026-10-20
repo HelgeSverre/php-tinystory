@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0004000",
+    "weights_sha256": "9f3f859bf13076608d394f8f0deadb41253f917e72184d553d472a95eaef8d33",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She put the feather in her pocket and went to the park to play.\nMia saw her friend, Tom, and called her house. \"Look what I have you found, Tom!\" she said. Tom looked at the feather and looked at it. \"I don't know, Mia. Let me see what happens,\" Mia said.\nThey walked over to the car, but they did not see anything. They felt guilty. They wanted to play with the feather, but they were too short to hold on. They did not know what was behind the road.\nSuddenly, they heard a loud noise. It was a"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He could see the sail and the fish. He wanted to see the fish, but he did not know how. He held the stick in his hands and pulled back.\n\"Help!\" Ben cried. \"What can I do?\"\nLily ran to the boat and pulled on the boat. She pulled hard and the water came out. The water came out and the fish was gone. Ben and Lily were very sad.\n\"Where did you get that?\" Lily asked. She was not happy.\n\"I wanted the boat, but it was too late,\" Ben said. \"And you cannot carry it.\"\nLily felt sorry"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox said, \"No, I want your lunch!\" A strong bird was happy and said, \"No, thank you. That is not mine.\" The small fox thought about it for a moment and said, \"You can share the lunch with me.\"\nThe big bird was scared, but he tried to take the rabbit in his nest. But the big bird was too big and too strong. He was sad and alone. The animals saw the big bird and ran away. The big bird stayed in the nest all day, and the small fox was safe."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was so happy. She wanted to help the plant grow a big sunflower.\nAs Mora was stied, a squirrel came by with a big leaf of his paw. The squirrel started to move and growl. Mora was scared but the squirrel ran away.\nMora thought the squirrel could help her. She reached out her hole and saw the twig on the ground.\nThe squirrel picked up the twig and gave it to Mora. She was very happy and thanked the squirrel. From that day on, Mora and the squirrel became best friends and they plant together every day."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they started to chew.\n\"Let's have some!\" said Ella, pointing at the cookie.\n\"No, let's take it!\" Sam said.\nThey were too busy, until the cookie was ready to eat. But instead, they heard a funny noise. A little boy was running towards them.\n\"Hey, stop it!\"o shouted.\nThe little boy and Ella ran after the cookie. They ran after it, but it was too fast. They were sad and angry.\n\"Let go, let's take the cookie!\" said the boy, as he ran away.\nEach day"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the little yellow robot was walking in the park and saw a big tree. The tree had a sign that said \"Choo\" on it. The robot said \"please\" on the tree. The tree said \"Chloo\" and \"hloo\". Suddenly, a little boy came running up to the tree.\n\"Hello, little boy,\" said the little boy, \"hoo.\"\nThe red robot looked at the little boy and said, \"Hi, little boy. Let's play together.\"\nThe little boy and the little yellow robot started to play. They ran and jumped in the tree"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " he was very scared. He looked around and saw some big, rough fur.\nDad asked, \"Please, puppy. I want to come in, but I don't want to go in the garden. What\u2019s inside?\"\nThe puppy was scared. He tried to run away, but the cat was still scared. \nDad said, \"Don't worry, little puppy. It's just a silly, fluffy fur! We can be friends now.\u201d\nSo, Dad and the puppy made a new friend, they both ran into the garden. They played until the sun went down, and then they went back"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Jack, had come to help him. She said, \"Let me take you to the hospital. I have a magic hat.\"\nJack was a little scared, but he nodded his head. He thought the dragon will be okay. He put a toy in the back of the bed and walked to the kitchen. When he got there, he saw that the dragon was not scared anymore.\nJack had a bad morning. Everything was not so bad anymore."
+        }
+    ]
+}

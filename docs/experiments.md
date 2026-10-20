@@ -272,6 +272,34 @@ without explanation, and characters' roles change during dialogue. The model
 can produce limited coherent passages, but generation remains inconsistent.
 All 24 outputs are retained, and the configured training run continues.
 
+### Step 4,000 assessment
+
+At 4,000 updates / 65,536,000 tokens, fixed-window validation loss is **1.66812**.
+The [expanded evaluation](results/stories-6m-step-4000-evaluation.json) gives
+**1.71480** over 65,536 held-out tokens (perplexity 5.55556), down from 1.79643
+at step 3,000 under the same protocol. Complete sample sets are retained:
+
+- [Eight prescribed continuations](results/stories-6m-step-4000.json).
+- [Eight free stories at temperature 0.8](results/stories-6m-step-4000-free.json).
+- [Eight free stories at temperature 0.5](results/stories-6m-step-4000-free-temperature-05.json).
+
+The prescribed continuations still fail to sustain their opening situations.
+The feather remains present briefly before an unrelated road scene; Nora becomes
+Mora and abandons watering the plant; the cookie-sharing scene turns into a
+chase. The free stories at temperature 0.8 also retain frequent identity and
+cause-and-effect errors.
+
+At temperature 0.5, “Once upon a time,” with seed 2000 produces a followable
+central plot: Sue's ball blows away, her parents help search, and they find it
+under a tree. Sue and her parents retain their roles, and the search explains
+the resolution. There is still an awkward transition from forgetting the ball
+to playing with it. Other lower-temperature samples continue to confuse roles
+or actions, including a rabbit and a bear both called Remy whose roles are hard
+to follow, and a ball being given to a shelf. This is further evidence that
+simple coherent passages are possible,
+while reliability remains limited. Training continues toward the configured
+100M-token budget.
+
 ## Vectorized GELU
 
 A five-second sample of the running process attributed roughly 40% of the

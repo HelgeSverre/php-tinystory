@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0004000",
+    "weights_sha256": "9f3f859bf13076608d394f8f0deadb41253f917e72184d553d472a95eaef8d33",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Sue. Sue had a big, red ball that she loved to play with. One day, Sue went to the park with her mom and dad. They played on the swings and the slide. Sue was very happy and forgot about her ball.\nAs Sue played with her ball, a big wind came and blew the ball away. Sue was sad and her mom and dad said, \"Don't worry, Sue. We will find your ball.\" They looked and looked for the ball. Finally, they found the ball under a tree. Sue was so happy and hugged her mom back. They played together on the swings and the slide."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Amy. Amy loved to play with her toys. She had a big box full of toys that she loved. One day, Amy found a new toy in her toy box. She was very happy and wanted to play with it.\nAmy's mom saw her playing with the new toy. She said, \"Amy, you can play with the new toy if you play with it.\" Amy played with the new toy and had lots of fun. She forgot about her toy car and played with it all day long.\nAs Amy played with the new toy, her mom called her to come home. Amy looked at the toy and said, \"I miss playing with you, but I will find you.\" Amy was very happy and played with her new toy all day long. She knew that her mom would always be there for her."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She loved to play with her toy car. One day, she saw a big, red ball in her room. She was very happy and wanted to play with it.\nLily ran to the ball and tried to take the ball from the shelf. But the shelf was too big for her. She felt sad and asked her mom for help. Her mom said, \"Don't worry, Lily. Let's get the ball for you.\"\nLily and her mom went to the store and got the ball for Lily. She gave the ball to the shelf, and she was very happy. Lily played with her new ball all day long. She knew that when she tried to get the ball, she would find it again."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toy cars. One day, Tim saw a big, red car in his room. He wanted to play with it, but it was too big for him to get stuck.\nTim asked his mom, \"Can I help you get the car, please?\" His mom said, \"Yes, but be careful. The car is not safe.\"\nTim tried to grab the car, but it was too high. He saw a big, red ball in the corner. Tim was scared and ran to the ball. He tried to grab the ball, but it was too high.\nTim ran to get the ball, but he could not reach it. He felt sad and went home. His mom saw him and said, \"Tim, you should not touch the ball. It is not safe for you.\" Tim learned to be careful and not to touch things that are not his."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy went to the park. Remy saw a big tree with a long strip. He thought the tree looked fun. Remy wanted to play near the tree.\nRemy jumped on the strip and started to climb. He was having so much fun. But then, a big bird saw Remy and wanted to play too. The bird did not want to share the strip. The bird flew down and took the strip. Remy was sad and scared.\nRemy's friend, a little bird named Tweet, saw what happened. Tweet flew down and said, \"Don't worry, Remy. I will help you get the strip.\" Tweet flew up and took the strip of the tree. Remy was happy and said, \"Thank you, Tweet!\" They played together all day long."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the garden. He saw a big, red ball. Remy was very happy and wanted to play with the ball, but he was too small. He tried to jump on it, but he was too small.\nRemy's friend, a bird named Blue, saw Remy and said, \"Remy, you can't jump on the ball, Remy! It's not safe to jump on it!\" Remy was sad, but he knew he had to be brave and jump on the ball. He jumped and jumped, but he could not jump on the ball.\nRemy's friend, a bird named Tweet, saw him and wanted to help. Tweet told Remy, \"I can help you jump on the ball, Remy. Let's jump on the ball and see who can jump on it.\" Remy and Tweet jumped on the ball, and they jumped on it. They laughed and played together, and Remy was not scared anymore."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy lived in a big forest. Remy loved to hop and play with his friends. One day, Remy saw a big tree with a lot of fruit on it. He wanted to eat the fruit, but it was too high for him to reach. Remy felt sad and wanted to help his friends.\nRemy said to his friend, a big bear named Remy, \"I will help you get the fruit for you.\" Remy was very smart and wanted to help Remy. Remy said, \"I will help you, Remy!\" Remy was very smart and knew he had to help Remy. Remy was strong and could reach the fruit.\nRemy used his big teeth to reach the fruit. Remy was very happy and thanked Remy for his help. They became good friends and played together every day.\nThe moral of the story is that when we help others, we can make our friends happy too."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the forest. He saw a big tree and thought it would be fun to climb it. Remy thought it would be fun to climb the tree.\nAs Remy climbed the tree, he saw a small bird who was sad. The bird said, \"Hello, Remy! Why are you sad?\" Remy said, \"I am sad because I cannot fly like the other birds.\" The bird thought for a moment and said, \"I can help you, Remy. Let's try to climb the tree together.\"\nRemy and the bird started to climb the tree. They ran and jumped, and they were able to climb the tree together. The bird was so happy, and Remy felt good for helping the bird. They became good friends and played together every day."
+        }
+    ]
+}

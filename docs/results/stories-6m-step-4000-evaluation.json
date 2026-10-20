@@ -1,0 +1,10 @@
+{
+    "checkpoint": "runs\/stories-6m\/checkpoints\/step-0004000",
+    "weights_sha256": "9f3f859bf13076608d394f8f0deadb41253f917e72184d553d472a95eaef8d33",
+    "batches": 32,
+    "batch": 8,
+    "sequence_length": 256,
+    "loss": 1.7147984439897266,
+    "perplexity": 5.555555643876667,
+    "tokens": 65536
+}
