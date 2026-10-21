@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0006000",
+    "weights_sha256": "912b961a5159040cd980807eae70db9c67e497efb1cc14e7f34616e69eb33d0e",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim was very hungry. He went to his mom and asked his mom for a snack. His mom said, \"It's time for dinner.\" Tim was very hungry, but he wanted to find more.\nTim looked around his room and found a shiny, red apple. He took a bite and he liked it! But then, he heard a noise. The noise was coming from the store! Tim was scared, but he knew he had to find something.\nHe walked to the store and picked out a big, red apple. It was the one. Tim grabbed the apple and was still eating it. But then, he heard a loud noise. The noise scared Tim! He went back to his mom and told her about the noise. His mom was angry, and she told him to stay away from that day. Tim was sad for not taking a snack and ate the apple. The moral of the story is to always stay away from that we don't listen to us."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Lucy. Lucy loved to play with her toy cars. One day, she wanted to get a new toy! She asked her mom for help.\n\"Mom, can you lend me a new toy?\" Lucy asked. Her mom said, \"Yes, Lucy, but be careful. It is very hot.\"\nLucy went to the kitchen and started to clean up the cars. She saw many cars and planes. She put them on the floor and ran to the toy store. She wanted to choose one.\nIn the store, Lucy met a boy named Tom. Tom was not nice. He had a toy car that was not his. His car had a big wheel on top. Lucy said, \"Tom, you can't get a wheel for me!\" Tom was sad, but he understood. He could play with his new toy car. He was happy with his new toy car and the shop was happy too."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Sue. She had a special hat that she loved very much. Every day, she put it on and felt very special. She wore it every day.\nOne day, she went to the park with her mom. She wore her new hat to play. She saw a big tree and thought it would be fun to climb the tree. She climbed up the tree and started to climb the tree.\nAs Sue went up, she saw that it was not a good idea. She thought it would be fun to climb the tree. Sue tried to climb the tree, but it was too hard. She could not get up and she fell down.\nSue was sad and went home without her hat. Her mom hugged her tight and said, \"Don't worry,Sue. I will give you my hat.\" Sue was still sad, but she learned her lesson. She put on her old hat and went back to the tree. As she was about to reach the tree, she heard a sound. It was a bird singing from the wind!\nSue helped the bird in the tree and got the hat, and she was happy again. She knew that she could get the hat back, even if she was a little ignorant about her hat"
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toys. One day, he found a big box. The box had a sign that said \"please\" and \"I will weigh\". Tim was very happy with his new sign.\nTim took the box to his friend, Sam. \"Look, Sam! I found a big box of matches. Do you know what matches?\" he asked. Sam was very excited and said, \"Yes, I know what is!\"\nTim showed Sam the big box. Sam was excited and said, \"That's a sign! A sign that says 'oar' says 'Please don't bite and I want to see what's inside.\" Tim was excited and said, \"Okay, let's go!\"\nThey went to the secret box. When they opened it, they found a beautiful toy inside. Tim and Sam played with the toy and had lots of fun. They knew they would play with them again soon."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy found a big, soft blanket in the forest. He was very proud of his blanket because he had a big, soft blanket in his head. He wanted to show it to his friends, so he went to find them.\nAt the forest, Remy met his friend, Cat. \"Hi, Cat!\" said Remy, \"Hi!\" Cat looked up and saw Remy's blanket. \"Why are you so sad?\" asked Ben. \"I lost my blanket,\" said Cat. \"I need it for my blanket.\" Remy wanted to help, so he said, \"Let's search together!\" So, they both searched, sniffing around and found the blanket.\nThey looked all around the forest for the blanket. Finally, they found the blanket near a big tree. Remy had so much fun, and Cat was very proud of her brave little rabbit. They played games and danced in the cozy forest, and Remy even found his blanket."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the garden. He saw a big, red radish. He wanted to eat it, but he knew it was unknown to him. So, Remy hopped and hopped, having a hard time.\nSuddenly, Remy heard a loud noise. He looked up and saw a big, green frog. The frog said, \"Hi, Remy! I am here to play with you!\" Remy was very surprised but still wanted to join the frog. They played together and had fun.\nAfter they played, Remy and the frog became good friends. They played in the garden every day and had lots of fun. Remy was a hero, and the frog was happy to have his big, green frog friend."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy went to the park. Remy was very happy to be home. He saw a big pile of mud on the ground. Remy wanted to play in the mud, but there was no mud on the tree. He thought it would be fun to play with.\nRemy started to dig and find a big, soft pile of mud. He dug and dug, but he could not find it. Remy was very sad. He looked around, but he could not find his way back. He felt very bad.\nThen, Remy's big sister, Jane, came to the park. She saw Remy and asked, \"What are you doing?\" Remy said, \"I was hiding in the mud, but now I need something to help my mommy.\" Jane smiled and said, \"Thank you!\" They both went inside the box, and Remy was free. His mommy was so happy and proud of him. From that day on, Remy was never hungry again and he never had to sneeze again."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing with his friends. They were playing in the big grass and the pretty flowers. Remy was very happy to see his friends. He liked to play with them, but he had to be careful not to fall. Remy's friends were sad because they could not play with him.\nRemy's mom saw him and asked, \"Why are you sad, Remy?\" Remy thought for a moment and said, \"I want to play with my friends, but I'm scared of them. We can play together and have fun!\" His friends were sad and went away. They did not play with the big red ball anymore.\nEmough the fun day, Remy and his friends played more games. They had a lot of fun and became good friends. The moral of the story is to be kind and try new things, but you can still be kind and help others."
+        }
+    ]
+}

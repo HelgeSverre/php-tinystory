@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0006000",
+    "weights_sha256": "912b961a5159040cd980807eae70db9c67e497efb1cc14e7f34616e69eb33d0e",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim had a big, red ball that he loved to play with. One day, Tim went to the park with his mom. He wanted to play with his ball, but he did not want to share it with his friends.\nTim's mom told him, \"You can play with the ball. It is good for you.\" Tim was very happy and said, \"Thank you, Mom!\" They played with the ball all day long.\nBut then, something unexpected happened. The ball started to move! Tim was scared, but he wanted to try it. But the ball was not his. It was a big, friendly dog! The dog said, \"I am sorry, Tim. I will share my ball with you.\" Tim was very happy and said, \"Thank you, dog!\"\nFrom that day on, Tim and the dog were best friends. They played together every day, and Tim learned that sharing is good. And he always shared his toys with his new friend."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Sue. Sue loved to play with her toy cars. One day, she saw a big red car in a store. She wanted to go to the store and find her favorite car.\nSue asked her mom, \"Can I go to the store and find her favorite car?\" Her mom said, \"Yes, but be careful.\" Sue was very happy and walked around the store.\nAt the store, Sue saw a big red car. She wanted to go fast, so she asked her mom, \"Can I go to the store, please?\" Her mom said, \"Yes, but be careful and don't go too far.\" Sue was sad but she did not give up.\nAt the store, Sue saw a big red car. She wanted it so much. She asked her mom, \"Can I have the car, please?\" Her mom said, \"No, Sue. The car is too big for you.\" Sue was sad, but she did not give up. She went home and got a new car.\nSue played with her new car all day long. She was very happy and had a great day. She learned that it is important to be careful with things that are not yours."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She had a toy box with many toys. One day, she wanted to sort her toys. She had a big box of toys in her room. Lily was very patient. She put all her toys in the box.\nLily's mom saw her with the box. She said, \"Lily, you need to sort your toys. You need to put them in the right place.\" Lily did not want to sort her toys, but she wanted to keep them neat. She thought and thought. Then she had an idea.\nLily put all her toys in the right place. She found a big box and put all her toys in it. She put all her toys in the box and put them in the box. Then, she put all her toys in the box.\nLily felt happy. She had sorted all her toys. She put all her toys in the box. She played with her toys all day, and she was patient with her mom."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toys. One day, he found a big box of matches in his room. He was very happy.\nTim's mom saw him playing with the matches. She said, \"Tim, don't play with the matches. They are not for playing.\" Tim didn't want to play with the matches, but he didn't listen. He wanted to play with the matches, so he went to the room to find them.\nTim found a big box of matches. He thought the matches were fun, so he took them out of the box. He put them on the floor and started to play with them. He was having so much fun.\nAfter a while, Tim's mom came in and saw him playing with the matches. She said, \"Tim, you should not play with matches. They are not for playing.\" Tim felt sad. He thought about what his mom said and decided to play with the matches."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy was playing in the woods. He was very hungry and wanted to find something to eat.\nRemy saw a big tree and decided to climb it. He climbed and climbed, and soon he was very high up. He was so happy to be free and happy.\nRemy found a big tree and sat down under it. He was very tired and wanted to rest. He sat down under the tree and closed his eyes. But then, he heard a loud noise. It was a little bird who was singing a song. The bird was singing a song.\n\"Hello, little bird,\" Remy said. \"Why are you so hungry?\"\nThe bird looked at Remy and said, \"I am hungry. I want to eat some food too. Can you help me?\"\nRemy thought for a moment and then said, \"I can help you find food too.\" The bird flew down and helped Remy get food. They both ate and became good friends. From that day on, Remy and the bird played together in the woods every day, and Remy was never hungry again."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the park. He saw a big tree with a lot of shade. Remy wanted to climb the tree, but there was a problem. He felt sad and scared. Remy wanted to be strong like the other birds.\nRemy's friend, a small bird named Benny, saw him looking at the tree. Benny said, \"Remy, don't be scared. I will help you climb the tree.\" Remy was happy and said, \"Thank you, Benny!\"\nRemy climbed the tree and got to the top. He was so happy and said, \"Thank you, Benny!\" Benny said, \"You're welcome, Remy. It's nice to help others.\" Remy and Benny became good friends and played together every day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy was playing in the woods. He saw a big tree and wanted to climb it. He was very excited to find a safe place to hide. He started to climb the tree, but he was scared.\nA big bird named Rosie came by and saw Remy. Rosie said, \"Hi, Remy! Do you want to play with me?\" Remy was happy and said, \"Yes, I want to play with you!\" So, they went to the safe place together.\nAs they played, they found a big tree with lots of shade. Remy and Rosie decided to sit under the tree and rest. They had a fun day playing and became good friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the woods. He saw a big tree and wanted to climb it. Remy tried to climb the tree, but he was too small. He felt sad because he could not reach the top.\nA wise old owl saw Remy and asked, \"Why are you sad, Remy?\" Remy told the owl about the top. The owl said, \"I can help you. I know how to climb the tree.\"\nThe owl told Remy to climb the tree. Remy tried to climb the tree, but he was too small. He could not reach the top. The owl was scared and needed help.\nThen, a big wind came. The wind blew Remy up to the top of the tree. Remy was scared, but he did not give up. He climbed up the tree and got the top. The owl was so happy and said, \"Thank you, Remy!\"\nFrom that day on, Remy and the owl became good friends. They played together and were always safe. Remy was not scared anymore. He was happy to help his new friend."
+        }
+    ]
+}

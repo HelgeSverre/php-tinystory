@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0006000",
+    "weights_sha256": "912b961a5159040cd980807eae70db9c67e497efb1cc14e7f34616e69eb33d0e",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She liked to pretend she was a princess and her mom. At the park, Mia saw a big hill. She wanted to play near the hill. Mia asked, \"Can I go to the top of the hill?\"\nHer mom said, \"Yes, but be careful, Mia. It is very wet and cold outside.\" Mia tried to be careful, but she was too brave to go up the hill. She wanted to see how far she could go.\nMia had an idea. She ran up the hill and saw a big tree. She wondered what was there. She tried to climb the tree, but she was too short"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He could not get it. He tried to pull it, but it was too hard. He pushed and pulled, but nothing happened. He did not help. He was scared.\nMia's friend, a dog named Max, saw him. Max asked, \"Why are you sad, Mia?\" Mia said, \"I want to make the boat stuck. I can't get it down.\" Max had an idea. He went to the river and found a long stick. He used the stick to get the boat down from the tree. Mia was happy. She said, \"Wow, Max is a good thing to do.\""
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox was sad because he could not find the bird. A sad bird saw the fox and wanted to help.\nThe bird asked the fox to help make more food. The fox showed the bird how to sit near the tree. They worked together and made the food for the bird. The bird was happy and thanked the fox.\nThe moral of the story is that when you work together, good things can happen."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was happy. She wanted to show her mom the pretty, pretty things.\nOne of the paint was messy with her tiny leaf. She remembered her mom's words and did not like that. So, she took the big green leaf outside and put it on the dry leaf. It felt better and grew red again.\nNora was so happy and thanked her mom. She knew the pretty leaf was special and that it was always important to keep it clean. And the colorful flower always remembered to be clean and happy."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they both wanted the same. They both wanted the cookie. But there was no one to share. They both wanted the cookie.\nThen, a big bird came and took the cookie away. It flew down and took the cookie away. Sam and Ella were sad. They looked at the bird and felt bad. They knew they had to share the cookie. Now, they both had no more cookie."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the little boy woke up and saw the robot! He was so excited and he ran outside.\nThe little boy asked his mom if he could take the robot home. His mom said yes, so the little boy ran back inside and watched the robot talk.\nNext, it was dark, so the little boy was scared. But, the robot was still scared. He didn't know what to do. Then, the little boy had an idea. He asked the robot to make some noise. \nSo the robot went outside and asked the other kids if they knew what the wrong robot was. The kids were amazed and said"
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " Dad noticed the dog and asked him what he was doing. Dad smiled and said he was playing in the pond. Dad showed him how to touch the dog and how it looked. Dad smiled and said, \"Don't be ignorant, little puppys don't know if he can. We'll try to teach him what we can do.\" Dad said yes, and they went to the beach.\nThe next day, Dad and son went to the beach with dad. The puppy was so excited to know how to get out with the wet dog. Dad said, \"Yes, let's help it!\" Dad and Dad"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", a monkey, needed help. She wanted to make the dragon feel better. She asked the dragon to help her.\nThe dragon said, \"Don't worry, I will help you.\" The lion found a bandage and gave it to the dragon. The dragon felt better and said, \"Thank you!\"\nThey became good friends. The dragon's mom was happy to see her baby. They played and played together at bed. The dragon was not scared anymore. And they all lived happily ever after."
+        }
+    ]
+}

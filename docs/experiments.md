@@ -400,6 +400,31 @@ php85 -d ffi.enable=1 -d memory_limit=2G bin/tinystory sample \
     --backend=php --tokens=256 --temperature=0.5 --top-k=40 --seed=2000
 ```
 
+### Step 6,000 assessment
+
+At 6,000 updates / 98,304,000 tokens, fixed-window validation loss is **1.59668**.
+The [expanded evaluation](results/stories-6m-step-6000-evaluation.json) gives
+**1.63585** over 65,536 held-out tokens (perplexity 5.13383), compared with
+1.66115 at step 5,000. All samples are retained:
+
+- [Eight prescribed continuations](results/stories-6m-step-6000.json).
+- [Eight free stories at temperature 0.8](results/stories-6m-step-6000-free.json).
+- [Eight free stories at temperature 0.5](results/stories-6m-step-6000-free-temperature-05.json).
+
+The cookie continuation keeps Sam and Ella and a simple consequence: a bird
+takes the cookie while they both want it, leaving neither with it. It remains
+repetitive and has awkward wording. The short, faithful feather response from
+step 5,500 is gone; this version abandons the feather for a hill and tree scene.
+Other prescribed outputs still confuse identities, locations, or actions.
+
+The temperature-0.8 free stories frequently drift. Lower-temperature outputs
+are mixed: the rabbit sample with seed 2002 keeps Remy and Rosie in a simple
+playing-and-resting scene, while other outputs repeat whole actions or switch
+who needs help. Lily's toy-sorting story repeats putting the toys in a box;
+the tree-climbing story has an owl ask for help without a clear cause. The
+better held-out loss does not imply uniformly better stories. The final 104
+configured updates continue on the same existing corpus.
+
 ## Cached inference
 
 Both drivers now support a per-generation attention key/value cache. Training
