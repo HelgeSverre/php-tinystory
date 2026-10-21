@@ -1,0 +1,21 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005500",
+    "weights_sha256": "ffaa6a419a6046842903fc75a1d270cf66c32c0b95304398b8d84a3e249ed4f9",
+    "parameters": 5853184,
+    "source_assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+    "source_sample_index": 4,
+    "prompt": "One day, a little rabbit",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40,
+        "seed": 2000,
+        "cached": true
+    },
+    "native_output": "One day, a little rabbit named Remy went to the park. He saw a big tree with a long string hanging from it. He wanted to play with the string. Remy ran to his friend, a squirrel named Benny.\n\"Hi, Benny!\" said Remy. \"Can I play with you?\" Benny looked at Remy and said, \"Yes, Remy. Let's play together.\"\nThey played with the string and had fun. Remy and Benny became good friends. They played with the string every day. Remy was very happy to have a new friend.\n",
+    "php_output": "One day, a little rabbit named Remy went to the park. He saw a big tree with a long string hanging from it. He wanted to play with the string. Remy ran to his friend, a squirrel named Benny.\n\"Hi, Benny!\" said Remy. \"Can I play with you?\" Benny looked at Remy and said, \"Yes, Remy. Let's play together.\"\nThey played with the string and had fun. Remy and Benny became good friends. They played with the string every day. Remy was very happy to have a new friend.\n",
+    "native_output_sha256": "2452e0c1020a7f4c618011f39244162904edc2ab34111603687523cacc1d8256",
+    "php_output_sha256": "2452e0c1020a7f4c618011f39244162904edc2ab34111603687523cacc1d8256",
+    "identical": true,
+    "matches_full_forward_assessment": true
+}

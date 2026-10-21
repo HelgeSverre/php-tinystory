@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005500",
+    "weights_sha256": "ffaa6a419a6046842903fc75a1d270cf66c32c0b95304398b8d84a3e249ed4f9",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Lily. She loved to play with her toy animals. One day, it was very cold outside. Lily and her toy animals decided to have a fun race.\nLily and her toy animals started to run. They ran as fast as they could. They ran as fast as they could. Lily was slow, but the animals were brave. They all ran as fast as they could.\nAt the end of the race, Lily and her toy animals were tired. They sat under a big tree. Lily's toy elephant was still cold, but she was happy to play with her little animals. They all played and had a great time."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Mia. She had a big, red ball. One day, Mia went to the park with her mom to play.\nAt the park, Mia saw a funny cat. The cat was wearing a big, red hat. Mia wanted to play with the cat, so she asked her mom if she could play with the cat. Her mom said yes, and Mia started to play with the cat.\nMia played with the cat and the ball. She kicked the ball and the ball went far away. The cat was sad. Mia's mom said, \"Don't worry, we will find a way to get the cat back.\" They looked at each other and found a nice, red ball. Mia was happy again. She played with the cat and the ball all day."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. She loved to play with her toy cars. One day, she saw a new toy car in her room. It was a small car. Lily was very happy and excited.\nLily wanted to play with the car, but she was scared. She did not know what to do. She asked her mom, \"Can I play with the car, please?\" Her mom said, \"Yes, but be careful. It is very hard to play.\"\nLily played with the car all day. She made it go fast and slow. She made it go fast and slow. She was very happy. At the end of the day, Lily went home with her mom and dad. They were happy and had a fun day."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toys. One day, he found a big box in his room. He was very happy and wanted to open it.\nTim tried to open the box, but it was too hard. He asked his mom for help. \"Mom, can you help me open this box?\" he asked. His mom said, \"Yes, but we need to help me open the box.\"\nThey tried to open the box, but it was too hard. Tim's mom saw them and said, \"We need to be careful with this box. It is too hard to open.\" They tried again and again, but the box did not open.\nThen, something unexpected happened. A big wind came and blew the box away. Tim and his mom were very surprised. They did not know what to do. The box opened, and inside, there was a big, bouncy ball. Tim and his mom played with the ball and had lots of fun."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy went to the park. He saw a big tree with a long string hanging from it. He wanted to play with the string. Remy ran to his friend, a squirrel named Benny.\n\"Hi, Benny!\" said Remy. \"Can I play with you?\" Benny looked at Remy and said, \"Yes, Remy. Let's play together.\"\nThey played with the string and had fun. Remy and Benny became good friends. They played with the string every day. Remy was very happy to have a new friend."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the forest. He saw a big, red ball. Remy wanted to play with the ball, so he rang it. The ball was red and blue. Remy liked the ball, but he was scared.\nRemy's friend, a small bird named Red, saw Remy. Red said, \"Remy, don't play with that ball! It's not nice!\" Remy felt sad. He wanted to play with the ball. Red said, \"I will try to catch the ball, but it's too high.\"\nRemy tried to catch the ball, but it was too high. He felt sad. Red was sad too. Remy said, \"I can help you, Red.\" Red flew up to the ball and tried to get the ball. But the ball was too high. Red was not easy.\nRed had an idea. He said, \"I will help you get the ball.\" Red flew up, up, up into the sky. Red was very happy. He said, \"Thank you, Red! You are a good friend.\" Red was happy too. They played with the ball together and had lots of fun."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy was playing in the woods. He saw a big tree and wanted to climb it. As he climbed, he met a friendly bird named Benny. Benny said, \"Hi, Remy! Do you want to play with me?\"\nRemy said, \"Yes, I want to play with you, Benny!\" They played and had fun. But then, something unexpected happened. A big wind came and blew the tree away. Remy and Benny were sad.\nThe next day, Remy and Benny found a big, shiny box. They opened the box and found many toys inside. Remy and Benny were so happy! They played with the toys and had lots of fun. Remy learned that sharing is good and makes everyone happy."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the woods. He saw a big, shiny rock. Remy was very curious. He wanted to know what was inside the rock. He thought, \"Maybe there is something fun to play with.\"\nRemy went to his friend, the wise old owl. The owl said, \"Remy, you must not open the rock. It is not safe.\" Remy listened to the owl and kept the rock.\nAs Remy was looking at the rock, he saw something shiny. It was a pretty, shiny key. Remy was very happy. He wanted to open the key to see what was inside. He used the key to open the door. Inside, he found a big, shiny key. Remy was so happy! He took the key and went back to his home."
+        }
+    ]
+}

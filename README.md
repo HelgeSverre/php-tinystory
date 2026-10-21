@@ -14,7 +14,7 @@ Two interchangeable drivers run the same model:
 
 Both drivers have generated the same complete passage from a trained
 5.85M-parameter checkpoint, with byte-for-byte identical output. The
-[comparison record](docs/results/driver-story-6m.json) preserves the text,
+[comparison record](docs/results/driver-story-5500.json) preserves the text,
 settings, and hashes.
 
 The native library exposes tensor primitives. It contains no transformer,
@@ -27,13 +27,13 @@ Generating additional training data requires Helge's explicit approval.
 **Status:** the complete training pipeline works, including both drivers and
 checkpoint recovery. A six-minute, 366K-parameter run reduced validation loss
 from 8.33 to 3.17, but its stories still lose the plot. The 5.85M-parameter
-experiment is training. At 81.9M tokens its validation loss is 1.62. Some
+experiment is training. At 90.1M tokens its validation loss is 1.60. Some
 outputs follow a simple plot, but the complete sample sets still show frequent
 character changes, repetition, and contradictions. More training does not
 improve every seeded output.
 See the [measured results](docs/experiments.md),
 [small-model samples](docs/results/tiny-366k.json), and
-[all eight main-model continuations at step 5,000](docs/results/stories-6m-step-5000.json).
+[all eight main-model continuations at step 5,500](docs/results/stories-6m-step-5500.json).
 
 ## Setup
 

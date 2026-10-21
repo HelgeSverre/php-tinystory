@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005500",
+    "weights_sha256": "ffaa6a419a6046842903fc75a1d270cf66c32c0b95304398b8d84a3e249ed4f9",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim had a toy that he loved a lot. It was fun to play with his toy all the time. One day, Tim went outside to play with his toy car.\nAs Tim played with his car, he saw a big tree. The tree looked like a big tree. Tim did not recognize it, but he wanted to try it. So, he tried to climb the tree to get his toy car. But the tree was too high and Tim was too small.\nTim sat on the tree and felt sad. He wanted his toy car back and not make it high anymore. Then, Tim had an idea. He took his toy car and ran away. Tim looked for his toy car, but it was gone. He was sad and tired. Tim went back to the big tree and said, \"I will find his toy car.\""
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Sue. She had a toy named Mr. Bear. Sue loved to play with Mr. Bear every day with her. They would run, jump, and laugh with it. But Mr. Bear did not like to play with the toy. It was too much for Sue to play with.\nOne day, Sue and Mr. Bear were playing with the toy when someone was not there. It was a mean animal. The mean animal took the toy and knocked over the toy. Sue was very sad and worried. She did not want Mr. Bear to play with him anymore.\nSue felt bad for not taking Mr. Bear to her house. She remembered the mean animal's bad beginning. She decided to be friends with Mr. Bear. Sue learned that sometimes, it is important to be kind and say sorry. From that day on, the mean animal never played with Mr. Bear again and always stayed with Sue."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Lily. Lily had a pink dress that she loved very much. Every day, she took her pink dress and put it on. One day, she went to the park with her mom.\nAt the park, Lily saw her friend Tom. Tom had a big, pretty dress. Lily asked, \"Can I have your pink dress?\" Tom said, \"No, it is my special dress.\" Lily felt sad but she still wanted to see if Tom was nice.\nLily decided to give Tom a pink dress. She gave him a big, soft, red dress. Tom was very happy. They played with the dress together and had lots of fun. And from that day on, Lily and Tom always shared their toys when they played together."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toys and run around the house. One day, while playing, he saw a big red ball. He was very happy and wanted to play with it.\n\"Can I play with the ball, please?\" Tim asked his mom. His mom said, \"Yes, but be careful.\" Tim played with the ball and felt happy. He wanted to learn how to be nice and share his toys with his friends.\nThe next day, Tim came to play with his friends. They saw the big red ball again and said, \"Wow, you are very nice. Let's play again!\" They played with the ball all day long. Tim was happy to have a new friend and a fun day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Tim found a big, soft pillow. He wanted to wear it to work. He put on it and walked around the forest. But the pillow was empty. Tim felt guilty.\nThen, Tim saw a big bear. The bear looked hungry. Tim wanted to help the bear. He held the pillow tight and said, \"Hi, can I have my pillow?\" The bear smiled and said, \"Of course, you can have your pillow.\"\nTim and the bear became friends. They played with the pillow together. They laughed and sang a happy song. The bear and the bear were not embarrassed anymore. They were happy to learn their new language."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Tim was playing in the park. He saw a big tree with lots of apples. Tim wanted to get the apples, but he liked to jump on the tree. He had a friend, a bird named Sue.\n\"Can I help you get the apples?\" asked Tim. Sue said, \"Yes, but be careful. The tree is very high.\" Tim nodded and picked up a tree with his beak. He dropped the apples into the tree.\nTim and Sue were so happy. They all became good friends. They played together every day, and Tim learned to listen to his friend Sue. And they lived happily ever after."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Tim went to the park. He saw a big hill and wanted to climb it. Tim walked up the hill very high. He saw a big tree and thought it would be fun to climb.\nIn the tree, Tim met a squirrel named Sam. Sam was very fast and liked to tease Tim. Tim said, \"Hi, I'm Tim. Do you want to play with me?\" Tim looked at the tree and said, \"Yes, I will let you play with me.\"\nTim and Sam played near the tree. They ran and jumped in the tree. They were having fun. Then, something unexpected happened. A big bird came and took Tim's ball away. Tim was sad and cried. His friends were sad too. They all tried to find the bird, and now they had the ball ever."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Tim was playing near a big pond. He saw a big fish with a long neck. Tim was very curious and wanted to see the fish. He ran to the fish and said, \"Hello, big fish! Do you know where I am?\"\nThe big fish said, \"I am not a big fish, but I am a little fish. I can help you.\" Tim wanted to go back to the water. He put the big fish in the water and went to the river. He saw a fish, a fish, and a fish. Tim was happy and started to play with the fish.\nBut then, the big fish swam away too. The big fish and the little fish were sad. They swam away, and Tim could not find the big fish. The little fish stayed in the water and watched the big fish swim. The big fish said, \"I am sorry, little rabbit. I did not know what to do.\"\nThe big fish felt bad. He helped Tim find the big fish and the little fish. They all played together, and the big fish was happy. The big fish thanked Tim and flew away, and they all became friends."
+        }
+    ]
+}

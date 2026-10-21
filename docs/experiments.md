@@ -361,6 +361,45 @@ model continues to produce some understandable passages, alongside substantial
 failures. The remaining configured training continues without changing data,
 model dimensions, or the evaluation protocol.
 
+### Step 5,500 assessment
+
+At 5,500 updates / 90,112,000 tokens, fixed-window validation loss is **1.60331**.
+All three complete sample sets are retained:
+
+- [Eight prescribed continuations](results/stories-6m-step-5500.json).
+- [Eight free stories at temperature 0.8](results/stories-6m-step-5500-free.json).
+- [Eight free stories at temperature 0.5](results/stories-6m-step-5500-free-temperature-05.json).
+
+The feather continuation is now short and faithful: Mia shows the feather to
+her grandmother, who smiles and responds. It is a modest continuation rather
+than a developed plot. Most other prescribed outputs still fail: Ben's mother
+calls him Lily, Nora's plant becomes unrelated objects, and the robot changes
+color and leaves its opening situation behind.
+
+The temperature-0.8 “Once upon a time,” sample with seed 2003 keeps Tim's simple
+ball-playing scene understandable, including asking his mother and later
+playing with friends. At temperature 0.5, the rabbit opening with seed 2000
+produces a coherent short scene: Remy finds a hanging string, invites Benny
+to play, and they play together. It repeats the friendship idea, but retains
+the characters and activity throughout.
+
+The rest of the set still contains substantial failures. A rabbit develops a
+beak and picks up a tree, the bird Red thanks itself, and a rock scene becomes
+an unexplained sequence of keys and doors. Lower loss continues to coexist
+with unreliable individual samples. The full configured run is still active.
+
+Both cached CLI drivers reproduced the complete Remy-and-Benny passage
+byte-for-byte, and both matched the original full-forward assessment. The
+[comparison record](results/driver-story-5500.json) retains all 461 output bytes,
+the checkpoint hash, and the sampling settings. Reproduce it with either
+`--backend=php` or `--backend=native`:
+
+```sh
+php85 -d ffi.enable=1 -d memory_limit=2G bin/tinystory sample \
+    runs/stories-6m/checkpoints/step-0005500 "One day, a little rabbit" \
+    --backend=php --tokens=256 --temperature=0.5 --top-k=40 --seed=2000
+```
+
 ## Cached inference
 
 Both drivers now support a per-generation attention key/value cache. Training

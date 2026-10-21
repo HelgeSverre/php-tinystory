@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005500",
+    "weights_sha256": "ffaa6a419a6046842903fc75a1d270cf66c32c0b95304398b8d84a3e249ed4f9",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She showed her grandmother the feather. Her grandmother smiled and said, \"Good girl, Mia!\""
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He had an idea. He ran to his mom and said, \"Mom, can you get my boat? I need help!\"\nHis mom came into the pond and said, \"Lily, I am stuck. Can you help me get my boat back?\"\nBen nodded. He took his hand and took his sticker and ran to the edge of the pond. He pulled the stick and the string and the boat fell off the edge. He tried to catch it, but he could not.\nHis mom came and said, \"Lily, that is not your boat. That is rude. This is not your boat. This is"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox was scared, but he did not give up. So the fox hopped into the house and started to play.\nA nice girl named Sally saw the small fox. She asked him why he was scared. Sally told him that it was just a bird that could talk. She told him that he should share his lunch with her. The fox listened and started to share his lunch.\nSally decided to share her lunch with the other fox. They all sat down in the soft, green grass, and ate lunch together. They were very happy and had lots of fun."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was happy and excited. She ran to her mom and told her to close her hand so the leaf would yucky.\nAfter her mom touched the dry leaf, she went to the waterstant smell. Nora started to feel tired but she wanted to see the leaf. \nSuddenly, the wind blowing and the leaf began to melt! Nora looked around and saw a man standing in front of her. He was also holding a small flower and it was pouring from a tree. \nNora was surprised and started to laugh. She had never seen the dry butterfly again and she looked around, even though"
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they took it to their mom. \"Mom, can we have this cookie, please?\" they asked.\nMom smiled and said, \"Of course, boys. Let's put it in our bag and put it on our picnic.\" They opened the bag and found more cookie to drink. They shared the cookie and had a great time.\nAfter they had a snack, they decided to share the cookie with their friends. They all sat on the table, eating the cookie and eating the cookies together. It was a very tasty snack and they were happy to share the cookie."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the little boy went to the park with his friends. They played on the swings and had fun. The little boy saw a big red ball and wanted to play with it.\nThe little boy and his friends played with the ball for the rest of the day. The red robot laughed and clapped its hands. They had a lot of fun, and the little boy was happy to see the green robot again."
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " Dad had a little bit of white fur. Dad's face was so big, he asked him to borrow a stick and he said, \u201cWe should take it home and not get too close.\u201d\nDad looked sad but agreed. He said, \u201cLet\u2019s take a step and see if it is almost there to be more.\" Dad smiled and agreed. Dad agreed and they took the leash to the garden. \nSuddenly they saw a lot of wild animals. Its pets were so wild and the whole house was so soft, and it was the same. Dad said, \u201cIt\u2019s ok, we can take a"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Tom, had to stay inside. Tom was sad because he was scared of the dark.\nTom said, \"Why are you scared, little dragon? I want to sleep with you.\" The dragon stopped hiss, and Tom had an idea. He said, \"Don't worry, I will sleep.\" Tom closed his eyes and closed his eyes.\nThe next day, the dragon came to life. The dragon felt warm and happy. Tom went back to sleep in his bed, hoping to find a safe place to sleep. And from that day on, Tom and the dragon were always together again."
+        }
+    ]
+}
