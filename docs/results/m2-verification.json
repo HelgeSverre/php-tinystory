@@ -1,0 +1,299 @@
+{
+    "samples": [
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 0,
+            "identical": true,
+            "sha256": "2c16e2ee88c0f8df19d5407747b2b2fe8a2f9e8d5afe1f1e54099232c6dbb70c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 1,
+            "identical": true,
+            "sha256": "0c0670579ae08a84571d4bf3b8fdbc8ea1b94e0527053e11b6560658ec2818b5"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 2,
+            "identical": true,
+            "sha256": "e8898a155ddfd0ba50bfc360e779bafc4991ac0158550bca4ab5c1a6969c23a8"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 3,
+            "identical": true,
+            "sha256": "aba6835b815dbd4a402e7824fe4c835864506bd1d5de665d49d5a1b5b62f8ca3"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 4,
+            "identical": true,
+            "sha256": "9b26b2705de64cc920f901d397f6738a4906a48b2f93e644e81fed8de172fbe5"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 5,
+            "identical": true,
+            "sha256": "39ddfc09e882e100cc2c67f9de10cd0907c7dd956ae514d9a02fd21b2b6d2841"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 6,
+            "identical": true,
+            "sha256": "897a1e9cb46db8bcca21c644815abc44cbb79467293c3ecec7663ec1ad09a42a"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500.json",
+            "index": 7,
+            "identical": true,
+            "sha256": "69970fe904caab508abe707318c46c280e5244b6f6d9352e945f86782c3f8021"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 0,
+            "identical": true,
+            "sha256": "1d503f3df4926f8774308ad9ec4cebb8bbb31293c78229698fe054197bab4f8c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 1,
+            "identical": true,
+            "sha256": "222039c742d9bc9f9cc4d0adf4294c295e5839dcb8127c08c10298bca2af963b"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 2,
+            "identical": true,
+            "sha256": "507e7ed88f45b4d8cc020b4789e1409f142b5c7ccfbf3b1aa9615ea789c67729"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 3,
+            "identical": true,
+            "sha256": "67a023e0ac1270913830b9cd1ebcf8c15333cc624adcd578cbc127d6ee1d7d9c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 4,
+            "identical": true,
+            "sha256": "a0dd6e382f111f4c89d51de1d4254ab541fc225cca116c902e01e119a337f27a"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 5,
+            "identical": true,
+            "sha256": "aa23063eb32e121b013b97122ad21b8f1e67f069f8b1b08c3f9552d3c223f198"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 6,
+            "identical": true,
+            "sha256": "62a7dd4c0e9067f6e57ccedf3e57f8d3a7715b0ea1ed76bd139b9812d0e4ff33"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free.json",
+            "index": 7,
+            "identical": true,
+            "sha256": "3d411714f06438e239caefd9e5a29a6fa9076a9fc7c23d831b467fef38c1d42c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 0,
+            "identical": true,
+            "sha256": "180a1583c3db973576cc3e3a8b3f5a92ca38b9bb674da19f0114a314b7ad9f5c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 1,
+            "identical": true,
+            "sha256": "e74f7858d5cc6547af38bfcbe2798a83597bbb0aecbaaa565b3e5094732294cd"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 2,
+            "identical": true,
+            "sha256": "50d6dd77b96900ceb270531e0810d55739b805fe3b8eb50b50fef6223d6d2579"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 3,
+            "identical": true,
+            "sha256": "6966f502237b738b035d8528b9d8a21d62c54b52192ecf8e4435ef6ffe73aa9c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 4,
+            "identical": true,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 5,
+            "identical": true,
+            "sha256": "34d2802451139052d5a40dfd98c06cf37172d440c726951510c2483113b9cab2"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 6,
+            "identical": true,
+            "sha256": "1d1a916bbd69ef8206d5f5dcf86072bdacc94009aa88c53e107adf1ec7b529b2"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-5500-free-temperature-05.json",
+            "index": 7,
+            "identical": true,
+            "sha256": "46711fce37948411a918bdb3e5e8ceb4447b1d8d07f38d1764917545c226ac5f"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 0,
+            "identical": true,
+            "sha256": "c1ec007872002843ab54fa9a0328d6ddf72fc164adfdf36a92733c6686e3bc9b"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 1,
+            "identical": true,
+            "sha256": "28e8189da843d9453e924eb971073f853fef21e507afa3cf95900c26ddaf0bb5"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 2,
+            "identical": true,
+            "sha256": "a9d781805542c8b9f9512f0b04b380d00d59164098e06f7e6eb47b84bcf05f15"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 3,
+            "identical": true,
+            "sha256": "47d2a401324b41c6977c71d7af899b6ea257cf8e7507beca330f5f2bab01f4ef"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 4,
+            "identical": true,
+            "sha256": "f544fca812d0a44c0f5371a7fd8739ff93ce1ba374f5e82d3a7e52784d27eff1"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 5,
+            "identical": true,
+            "sha256": "96d7ff8dfbb50f572214ce276c03052476277b7ba3e39fb5f70c6c7f3f98a4cd"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 6,
+            "identical": true,
+            "sha256": "4215b5d308e5b5cb94a8d2438a6b323b48e86c0c847027f5c97824ff23ad217f"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104.json",
+            "index": 7,
+            "identical": true,
+            "sha256": "d3d008429c3317147c31766d84538d271eea410d5e8ecb71d41568f6e28da038"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 0,
+            "identical": true,
+            "sha256": "e820c30498cf80e3cee011dfa5d1189a69194a462bd365fc13b69797e9b2919b"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 1,
+            "identical": true,
+            "sha256": "0022c70b5d1b632c976d8dcfcb8ccae84042217f125e5b58cf7edc6dcee44a85"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 2,
+            "identical": true,
+            "sha256": "9971e1d221f8ae357f8d74ffb27b959f5ee69d1adcc8bb26bf6d304657aa124e"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 3,
+            "identical": true,
+            "sha256": "8c31aa496bb7da3ba431fe88dd22ce1a750dcb96d6fddf968fea7733c7370711"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 4,
+            "identical": true,
+            "sha256": "057d12e025156bafe57e94c4251e634fe00d526333ba9e135a87fc120deb3a9e"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 5,
+            "identical": true,
+            "sha256": "8ec43bb6d99a419f7e4a141744e6f7349ce05fcd140eb40760ed999b5f666b8a"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 6,
+            "identical": true,
+            "sha256": "1bdb6ba35d6edc1db310d03e1a0e39adde9bb3145107f53cf9ea9f9a288b8674"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free.json",
+            "index": 7,
+            "identical": true,
+            "sha256": "9f31c4bf9a3a07b494f9898775ef31e9d4f43f9cbffc2c9a895ea6e2bf0de8dc"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 0,
+            "identical": true,
+            "sha256": "1d0f5b13db527aa9e07869fcfbfe6a6ecad29c002762cdcfcd008d6de468873d"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 1,
+            "identical": true,
+            "sha256": "16325d962214a47a3e26d15849a83768974bd1ac1bd1ab4fc720174811c2e311"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 2,
+            "identical": true,
+            "sha256": "34b0a338ef9cc02596c839937403d18ad94ee77892f955bf1b24e68b8c9f8838"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 3,
+            "identical": true,
+            "sha256": "a2a6f6bc51690cdb02eb3db29c93ffef8554d8e19221b6c94c9e23b27a5c753c"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 4,
+            "identical": true,
+            "sha256": "f6e9357aa699a85e9becb5d6f504799b61c64560b491acbe60431285d4f8dd0f"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 5,
+            "identical": true,
+            "sha256": "52e979d94ad9c88c4569af5b91b0624738d966f6468295815554f1dce609d965"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 6,
+            "identical": true,
+            "sha256": "614a3bf68e5100bc1cdb099a109cf5b4c437da6f87030b06430bdb4fbc2c7e0f"
+        },
+        {
+            "assessment": "docs/results/stories-6m-step-6104-free-temperature-05.json",
+            "index": 7,
+            "identical": true,
+            "sha256": "762319ea3cbcc6a2ea21256754a50cddb02da5045ff37f550b59fc1bb317e2bb"
+        }
+    ],
+    "identical": 48,
+    "total": 48,
+    "held_out_tokens": 65536,
+    "original_loss": 1.6358795931495913,
+    "optimized_loss": 1.6358795923206026,
+    "absolute_loss_difference": 8.289886554990744e-10,
+    "final_weights_sha256": "6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca"
+}

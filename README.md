@@ -28,7 +28,7 @@ Generating additional training data requires Helge's explicit approval.
 training tokens in 5h 57m 53s** on an Apple M2 Max, using CPU/Accelerate kernels.
 That elapsed time includes two short pauses and excludes corpus preparation;
 other workloads shared the machine. The complete pipeline includes both
-drivers, checkpoint recovery, and 38 passing Pest tests / 14,343 assertions.
+drivers, checkpoint recovery, and 44 passing Pest tests / 57,350 assertions.
 
 Final validation loss is **1.59478** on the original fixed windows, down from
 8.36766. A separate 65,536-token evaluation gives **1.63588** (perplexity 5.13397).
@@ -195,7 +195,16 @@ values while the context grows. Once the window slides, generation recomputes
 it because every learned position changes. The assessment script retains full
 forward passes to keep its original comparison protocol.
 
-The cached PHP driver generated the complete cookie-sharing passage in **24.6–26.6
+After profiling on the M2 Max, native top-k selection and ARM NEON/vForce
+kernels increased generation throughput from **765 to 1,216 tokens/s** on the
+same 108-token story (median of 20 generations per version, alternating order).
+Two full-training comparisons showed **1.15× and 1.23× higher throughput**.
+All 48 checked historical samples still match exactly. The
+[performance report](docs/performance.md) includes profiles, raw timings,
+numerical checks, and a Metal feasibility benchmark. Rebuild with `make native`
+after updating; the native ABI is now version 2, while checkpoints are unchanged.
+
+Before those optimizations, the cached PHP driver generated the complete cookie-sharing passage in **24.6–26.6
 seconds**, excluding checkpoint loading, on the M2 Max during training. A timed
 full-forward PHP run took 17 minutes 28 seconds. The native cached driver took
 0.088 seconds for the same passage. All text matched. Machine load varied during

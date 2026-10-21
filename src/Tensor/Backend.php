@@ -7,6 +7,7 @@ namespace TinyStory\Tensor;
 use FFI\CData;
 use InvalidArgumentException;
 use NoDiscard;
+use RuntimeException;
 
 abstract class Backend
 {
@@ -79,6 +80,40 @@ abstract class Backend
         }
 
         return array_values(unpack('g*', $this->bytes($x)));
+    }
+
+    /** Descending values from one matrix row, keyed by column; ties prefer lower columns. */
+    final public function topK(Tensor $x, int $k, int $row = 0, ?int $exclude = null): array
+    {
+        $this->check($x);
+        if (count($x->shape) !== 2 || $row < 0 || $row >= $x->shape[0] || $k < 1
+            || ($exclude !== null && ($exclude < 0 || $exclude >= $x->shape[1]))) {
+            throw new InvalidArgumentException('Top-k requires a valid matrix row, positive k, and optional column exclusion.');
+        }
+        $k = min($k, $x->shape[1] - (int) ($exclude !== null));
+        if ($k === 0) {
+            throw new InvalidArgumentException('Top-k must have at least one eligible column.');
+        }
+
+        return $this->selectTopK($x, $k, $row, $exclude);
+    }
+
+    protected function selectTopK(Tensor $x, int $k, int $row, ?int $exclude): array
+    {
+        $values = [];
+        $width = $x->shape[1];
+        for ($column = 0; $column < $width; $column++) {
+            if ($column !== $exclude) {
+                $value = (float) $x->buffer[$row * $width + $column];
+                if (! is_finite($value)) {
+                    throw new RuntimeException('Top-k requires finite values.');
+                }
+                $values[$column] = $value;
+            }
+        }
+        arsort($values, SORT_NUMERIC);
+
+        return array_slice($values, 0, $k, preserve_keys: true);
     }
 
     abstract public function bytes(Tensor $x): string;

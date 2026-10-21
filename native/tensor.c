@@ -7,9 +7,138 @@
 #endif
 #include <math.h>
 #include <string.h>
+#ifdef __aarch64__
+#include <arm_neon.h>
+#endif
 #include "tensor.h"
 
-int ts_abi_version(void) { return 1; }
+int ts_abi_version(void) { return 2; }
+
+static int better(const float *x, int a, int b)
+{
+    return x[a] > x[b] || (x[a] == x[b] && a < b);
+}
+
+/* A bounded heap keeps the worst selected element at the root. */
+static void topk_down(const float *x, int *ids, int count, int root)
+{
+    while (root * 2 + 1 < count) {
+        int child = root * 2 + 1;
+        if (child + 1 < count && better(x, ids[child], ids[child + 1])) ++child;
+        if (!better(x, ids[root], ids[child])) break;
+        int swap = ids[root]; ids[root] = ids[child]; ids[child] = swap;
+        root = child;
+    }
+}
+
+int ts_topk(const float *x, int *ids, int n, int k, int excluded)
+{
+    int count = 0;
+    for (int i = 0; i < n; ++i) {
+        if (i == excluded) continue;
+        if (!isfinite(x[i])) return -1;
+        if (count < k) {
+            int at = count++;
+            ids[at] = i;
+            while (at > 0) {
+                int parent = (at - 1) / 2;
+                if (!better(x, ids[parent], ids[at])) break;
+                int swap = ids[parent]; ids[parent] = ids[at]; ids[at] = swap;
+                at = parent;
+            }
+        } else if (better(x, i, ids[0])) {
+            ids[0] = i;
+            topk_down(x, ids, k, 0);
+        }
+    }
+    /* Heap sort yields descending scores with the original stable tie order. */
+    for (int end = count - 1; end > 0; --end) {
+        int swap = ids[0]; ids[0] = ids[end]; ids[end] = swap;
+        topk_down(x, ids, end, 0);
+    }
+    return count;
+}
+
+/* Keep double accumulation while removing the scalar reduction dependency chain. */
+static double sum_f32(const float *x, int n)
+{
+    int i = 0;
+    double sum = 0;
+#ifdef __aarch64__
+    float64x2_t low = vdupq_n_f64(0), high = vdupq_n_f64(0);
+    for (; i + 4 <= n; i += 4) {
+        float32x4_t v = vld1q_f32(x + i);
+        low = vaddq_f64(low, vcvt_f64_f32(vget_low_f32(v)));
+        high = vaddq_f64(high, vcvt_f64_f32(vget_high_f32(v)));
+    }
+    sum = vaddvq_f64(vaddq_f64(low, high));
+#endif
+    for (; i < n; ++i) sum += x[i];
+    return sum;
+}
+
+static double variance_f32(const float *x, int n, double mean)
+{
+    int i = 0;
+    double sum = 0;
+#ifdef __aarch64__
+    float64x2_t low = vdupq_n_f64(0), high = vdupq_n_f64(0), mu = vdupq_n_f64(mean);
+    for (; i + 4 <= n; i += 4) {
+        float32x4_t v = vld1q_f32(x + i);
+        float64x2_t a = vsubq_f64(vcvt_f64_f32(vget_low_f32(v)), mu);
+        float64x2_t b = vsubq_f64(vcvt_f64_f32(vget_high_f32(v)), mu);
+        low = vaddq_f64(low, vmulq_f64(a, a));
+        high = vaddq_f64(high, vmulq_f64(b, b));
+    }
+    sum = vaddvq_f64(vaddq_f64(low, high));
+#endif
+    for (; i < n; ++i) { double delta = x[i] - mean; sum += delta * delta; }
+    return sum;
+}
+
+static double dot_f32(const float *a, const float *b, int n)
+{
+    int i = 0;
+    double sum = 0;
+#ifdef __aarch64__
+    float64x2_t low = vdupq_n_f64(0), high = vdupq_n_f64(0);
+    for (; i + 4 <= n; i += 4) {
+        /* Preserve float32 products and double summation, as in the scalar kernel. */
+        float32x4_t v = vmulq_f32(vld1q_f32(a + i), vld1q_f32(b + i));
+        low = vaddq_f64(low, vcvt_f64_f32(vget_low_f32(v)));
+        high = vaddq_f64(high, vcvt_f64_f32(vget_high_f32(v)));
+    }
+    sum = vaddvq_f64(vaddq_f64(low, high));
+#endif
+    for (; i < n; ++i) sum += a[i] * b[i];
+    return sum;
+}
+
+static float max_f32(const float *x, int n)
+{
+    int i = 0;
+    float maximum = -INFINITY;
+#ifdef __aarch64__
+    float32x4_t v = vdupq_n_f32(-INFINITY);
+    for (; i + 4 <= n; i += 4) v = vmaxnmq_f32(v, vld1q_f32(x + i));
+    maximum = vmaxnmvq_f32(v);
+#endif
+    for (; i < n; ++i) maximum = fmaxf(maximum, x[i]);
+    return maximum;
+}
+
+static double exp_shifted(const float *x, float *out, int n, float maximum)
+{
+#ifdef __APPLE__
+    if (n >= 32) {
+        for (int i = 0; i < n; ++i) out[i] = x[i] - maximum;
+        vvexpf(out, out, &n);
+        return sum_f32(out, n);
+    }
+#endif
+    for (int i = 0; i < n; ++i) out[i] = expf(x[i] - maximum);
+    return sum_f32(out, n);
+}
 
 void ts_gemm(const float *a, const float *b, float *out, int batches,
     int m, int n, int k, int ta, int tb, int stride_a, int stride_b,
@@ -64,13 +193,8 @@ void ts_norm(const float *x, const float *gain, const float *bias, float *out,
 {
     for (int r = 0; r < rows; ++r) {
         const float *row = x + r * width;
-        double mu = 0, variance = 0;
-        for (int c = 0; c < width; ++c) mu += row[c];
-        mu /= width;
-        for (int c = 0; c < width; ++c) {
-            double delta = row[c] - mu;
-            variance += delta * delta;
-        }
+        double mu = sum_f32(row, width) / width;
+        double variance = variance_f32(row, width, mu);
         mean[r] = (float)mu;
         rstd[r] = 1.0f / sqrtf((float)(variance / width) + epsilon);
         for (int c = 0; c < width; ++c)
@@ -138,13 +262,8 @@ void ts_softmax(const float *x, float *out, int rows, int cols, int causal_lengt
 {
     for (int r = 0; r < rows; ++r) {
         int limit = causal_length ? r % causal_length + 1 : cols;
-        float max_value = -INFINITY;
-        for (int c = 0; c < limit; ++c) max_value = fmaxf(max_value, x[r * cols + c]);
-        double sum = 0;
-        for (int c = 0; c < limit; ++c) {
-            out[r * cols + c] = expf(x[r * cols + c] - max_value);
-            sum += out[r * cols + c];
-        }
+        float max_value = max_f32(x + r * cols, limit);
+        double sum = exp_shifted(x + r * cols, out + r * cols, limit, max_value);
         for (int c = 0; c < limit; ++c) out[r * cols + c] /= (float)sum;
         for (int c = limit; c < cols; ++c) out[r * cols + c] = 0;
     }
@@ -153,8 +272,7 @@ void ts_softmax(const float *x, float *out, int rows, int cols, int causal_lengt
 void ts_softmax_backward(const float *dy, const float *p, float *dx, int rows, int cols)
 {
     for (int r = 0; r < rows; ++r) {
-        double dot = 0;
-        for (int c = 0; c < cols; ++c) dot += dy[r * cols + c] * p[r * cols + c];
+        double dot = dot_f32(dy + r * cols, p + r * cols, cols);
         for (int c = 0; c < cols; ++c) {
             int i = r * cols + c;
             dx[i] = p[i] * (dy[i] - (float)dot);
@@ -166,13 +284,8 @@ double ts_cross_entropy(const float *logits, const int *targets, float *gradient
 {
     double loss = 0;
     for (int r = 0; r < rows; ++r) {
-        float maximum = -INFINITY;
-        for (int c = 0; c < cols; ++c) maximum = fmaxf(maximum, logits[r * cols + c]);
-        double sum = 0;
-        for (int c = 0; c < cols; ++c) {
-            gradient[r * cols + c] = expf(logits[r * cols + c] - maximum);
-            sum += gradient[r * cols + c];
-        }
+        float maximum = max_f32(logits + r * cols, cols);
+        double sum = exp_shifted(logits + r * cols, gradient + r * cols, cols, maximum);
         loss += log(sum) + maximum - logits[r * cols + targets[r]];
         for (int c = 0; c < cols; ++c)
             gradient[r * cols + c] = (float)((gradient[r * cols + c] / sum
@@ -208,7 +321,5 @@ void ts_adam(float *p, const float *g, float *m, float *v, int n, float lr,
 
 double ts_squared_norm(const float *x, int n)
 {
-    double sum = 0;
-    for (int i = 0; i < n; ++i) sum += (double)x[i] * x[i];
-    return sum;
+    return variance_f32(x, n, 0);
 }

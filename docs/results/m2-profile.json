@@ -1,0 +1,22 @@
+{
+    "baseline_commit": "a014d35409e010814ae628e6cb489a371eb8f2b3",
+    "host": "Apple M2 Max, 32 GiB, PHP 8.5.10, Accelerate CPU kernels",
+    "profiler": "macOS sample, 5 seconds at 1 ms intervals per workload",
+    "generation": {
+        "main_thread_samples": 3656,
+        "arsort_inclusive_samples": 819,
+        "main_gemm_callsite_inclusive_samples": 1001,
+        "raw_profile_sha256": "eaa005f36ff2da5e12e69ca22bf8fbc28c7a2207758be1bdcc8a86bce69e17fc"
+    },
+    "training": {
+        "main_thread_samples": 3956,
+        "zeroing_leaf_samples_all_threads": 766,
+        "scalar_exp_leaf_samples_all_threads": 196,
+        "raw_profile_sha256": "95fabe5eae46c002b6059a3d584eed259710894f80dadc18e7298d358b8962b6"
+    },
+    "notes": [
+        "Profiler runs are separate from final timed comparisons.",
+        "Generation profile shows Accelerate already dispatching GEMM to GEMV.",
+        "Raw profiles and exploratory runs are retained locally under runs/performance-m2."
+    ]
+}

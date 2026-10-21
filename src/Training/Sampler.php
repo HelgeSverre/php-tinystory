@@ -37,16 +37,9 @@ final readonly class Sampler
                 $lastLogits = $inference->next(array_last($tokens));
             }
             $vocabulary = $this->model->config->vocabulary;
-            $offset = $lastLogits->size - $vocabulary;
-            $logits = [];
-            // Only the final vocabulary row crosses back to PHP, never the whole sequence.
-            for ($id = 0; $id < $vocabulary; $id++) {
-                if ($id !== Tokenizer::BOS) {
-                    $logits[$id] = (float) $lastLogits->buffer[$offset + $id];
-                }
-            }
-            arsort($logits, SORT_NUMERIC);
-            $logits = array_slice($logits, 0, $topK, preserve_keys: true);
+            // Native selection returns only the needed candidates. Sampling policy stays here.
+            $logits = $this->model->backend->topK($lastLogits, $temperature === 0.0 ? 1 : $topK,
+                row: intdiv($lastLogits->size, $vocabulary) - 1, exclude: Tokenizer::BOS);
             $maximumLogit = array_first($logits);
             if (! is_finite($maximumLogit)) {
                 throw new RuntimeException('Cannot sample non-finite logits.');

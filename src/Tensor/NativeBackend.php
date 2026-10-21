@@ -29,10 +29,11 @@ final class NativeBackend extends Backend
         if (! is_file($library)) {
             throw new RuntimeException('Native library missing. Run `make native` first.');
         }
-        $this->ffi = FFI::cdef(file_get_contents("$root/native/tensor.h"), $library);
-        if ($this->ffi->ts_abi_version() !== 1) {
+        $abi = FFI::cdef('int ts_abi_version(void);', $library);
+        if ($abi->ts_abi_version() !== 2) {
             throw new RuntimeException('Native ABI mismatch. Rebuild with `make native`.');
         }
+        $this->ffi = FFI::cdef(file_get_contents("$root/native/tensor.h"), $library);
     }
 
     protected function allocate(int $count): CData
@@ -43,6 +44,23 @@ final class NativeBackend extends Backend
     protected function copyBuffer(Tensor $source, Tensor $destination, int $offset): void
     {
         FFI::memcpy(FFI::addr($destination->buffer[$offset]), $source->buffer, $source->size * 4);
+    }
+
+    protected function selectTopK(Tensor $x, int $k, int $row, ?int $exclude): array
+    {
+        $width = $x->shape[1];
+        $offset = $row * $width;
+        $ids = $this->ffi->new("int[$k]");
+        if ($this->ffi->ts_topk(FFI::addr($x->buffer[$offset]), $ids, $width, $k, $exclude ?? -1) < 0) {
+            throw new RuntimeException('Top-k requires finite values.');
+        }
+        $values = [];
+        for ($i = 0; $i < $k; $i++) {
+            $column = $ids[$i];
+            $values[$column] = (float) $x->buffer[$offset + $column];
+        }
+
+        return $values;
     }
 
     protected function kernel(string $name, mixed ...$arguments): mixed

@@ -84,7 +84,7 @@ configuration and training budget.
 
 ## Correctness gates
 
-38 Pest tests pass, with 14,343 assertions. This includes:
+44 Pest tests pass, with 57,350 assertions. This includes:
 
 - Pure-PHP/native forward and every-parameter gradient parity.
 - Finite differences through every parameter family.
@@ -96,6 +96,12 @@ configuration and training budget.
 - Full trainer recovery reproducing uninterrupted final weights and moments.
 - Cached inference matching full-forward logits, including context rollover.
 - Seeded cached/full sampling and independent sessions on both drivers.
+- Stable native/reference top-k selection, ties, exclusions, and invalid scores.
+- SIMD reduction and vector-exponential parity across tails and extreme inputs.
+
+The subsequent [M2 performance pass](performance.md) preserves all 48 checked
+samples from checkpoints 5,500 and 6,104. It improves inference and training
+without changing the model or retraining the saved weights.
 
 ## Small real-corpus pilot
 

@@ -1,4 +1,5 @@
 int ts_abi_version(void);
+int ts_topk(const float *x, int *ids, int n, int k, int excluded);
 void ts_gemm(const float *a, const float *b, float *out, int batches, int m, int n, int k, int ta, int tb, int stride_a, int stride_b, float alpha, float beta);
 void ts_axpy(float *out, const float *x, int n, float alpha);
 void ts_scale(float *out, int n, float factor);

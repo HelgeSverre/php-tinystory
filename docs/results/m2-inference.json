@@ -1,0 +1,352 @@
+{
+    "baseline_commit": "a014d35409e010814ae628e6cb489a371eb8f2b3",
+    "baseline_library_sha256": "0274081b8c787b15cf70d5f59e1e969b44a7f7c24c66a9cd4d180f10076f2ee8",
+    "candidate_library_sha256": "7fe9bb2d829320921f90f81f9836e9e8071961b49d881648b8195bd4177fa8df",
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005500",
+    "prompt": "One day, a little rabbit",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40,
+        "seed": 2000
+    },
+    "scope": "One warmup per variant, then 10 ABBA rounds in one process. Before uses archived Sampler and original numerical kernels (adapted ABI only); after uses current code. Includes prefill and EOS decision; excludes loading, prompt and EOS token counts.",
+    "measurements": [
+        {
+            "mode": "before",
+            "warmup": true,
+            "seconds": 0.256687583,
+            "process_user_seconds": 0.179381,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": true,
+            "seconds": 0.099420292,
+            "process_user_seconds": 0.098403,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.157141125,
+            "process_user_seconds": 0.15545,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.093234625,
+            "process_user_seconds": 0.09239,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.085803125,
+            "process_user_seconds": 0.085754,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.134097041,
+            "process_user_seconds": 0.134034,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.137896625,
+            "process_user_seconds": 0.137076,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.087102,
+            "process_user_seconds": 0.08628,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.088726292,
+            "process_user_seconds": 0.087923,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.151402167,
+            "process_user_seconds": 0.147589,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.144173917,
+            "process_user_seconds": 0.142016,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.099168625,
+            "process_user_seconds": 0.097143,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.087943375,
+            "process_user_seconds": 0.087193,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.138519542,
+            "process_user_seconds": 0.137641,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.140706916,
+            "process_user_seconds": 0.138677,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.088874542,
+            "process_user_seconds": 0.088095,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.088151166,
+            "process_user_seconds": 0.087001,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.14227225,
+            "process_user_seconds": 0.14049,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.138922209,
+            "process_user_seconds": 0.137978,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.098189459,
+            "process_user_seconds": 0.09712,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.092983208,
+            "process_user_seconds": 0.092365,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.152880459,
+            "process_user_seconds": 0.149148,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.150423583,
+            "process_user_seconds": 0.14749299999999999,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.099758042,
+            "process_user_seconds": 0.098326,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.08823825,
+            "process_user_seconds": 0.088091,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.224956042,
+            "process_user_seconds": 0.156337,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.138282042,
+            "process_user_seconds": 0.137156,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.088697375,
+            "process_user_seconds": 0.088216,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.086180709,
+            "process_user_seconds": 0.085514,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.139313,
+            "process_user_seconds": 0.138444,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.13694125,
+            "process_user_seconds": 0.13576299999999997,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.087331375,
+            "process_user_seconds": 0.086511,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.112171292,
+            "process_user_seconds": 0.094905,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.13647,
+            "process_user_seconds": 0.135907,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.141635375,
+            "process_user_seconds": 0.139905,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.094103042,
+            "process_user_seconds": 0.092456,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.090461583,
+            "process_user_seconds": 0.089736,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.163204625,
+            "process_user_seconds": 0.147334,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.139506958,
+            "process_user_seconds": 0.139044,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.085913666,
+            "process_user_seconds": 0.08583300000000005,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "after",
+            "warmup": false,
+            "seconds": 0.090377333,
+            "process_user_seconds": 0.089206,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        },
+        {
+            "mode": "before",
+            "warmup": false,
+            "seconds": 0.149815375,
+            "process_user_seconds": 0.146453,
+            "tokens": 108,
+            "sha256": "0745209fb01837c991b7007e8820d35000ad737eda621b623229ea916ae1af48"
+        }
+    ]
+}

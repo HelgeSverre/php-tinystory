@@ -77,7 +77,7 @@ transposed matrices during backpropagation.
 
 Native tensors own FFI float arrays. Calls pass pointers to those arrays, so
 activations do not repeatedly become PHP arrays. The C ABI contains generic
-GEMM, normalization, GELU, softmax, cross-entropy, gather/scatter, head-layout,
+GEMM, top-k selection, normalization, GELU, softmax, cross-entropy, gather/scatter, head-layout,
 vector, and optimizer primitives. CBLAS supplies GEMM and vector operations;
 the remaining kernels are written here.
 
@@ -88,6 +88,24 @@ replaces per-element `tanhf` calls with an in-place `vvtanhf` call; Linux uses
 the scalar math path. The build publishes a newly linked library by renaming
 a temporary file, so rebuilding does not overwrite a live process's mapped
 library.
+
+The native sampler passes only the top-k row values back to PHP. A bounded
+min-heap in C selects and orders them in O(n log k) time with O(k) scratch space;
+equal scores prefer the lower column index, matching PHP's stable numeric sort.
+The PHP driver retains the full-sort implementation. Exclusion of BOS,
+temperature, random draws, and stopping decisions remain in the PHP sampler.
+Greedy generation requests only the largest eligible score. Both drivers reject
+non-finite eligible scores. The ABI is version 2; older libraries fail with a
+rebuild instruction before resolving new functions.
+
+On ARM64, NEON reductions retain double-precision accumulators for sums,
+variance, softmax backward dot products, and squared gradient norms. They handle
+non-multiple-of-four tails explicitly. macOS softmax and cross-entropy use
+in-place vForce `vvexpf` for rows of at least 32 values. Smaller rows use scalar
+exponentials. No fast-math flags, reduced-precision weights, or model changes
+are involved. Reduction order and vector math may change float32 results
+slightly; mathematical parity uses tolerances, not universal bitwise equality.
+See [profiling and measurements](performance.md).
 
 The PHP driver independently implements the same operations with scalar loops.
 It uses doubles because that is PHP's native floating-point type. Numerical

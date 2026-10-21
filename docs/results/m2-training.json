@@ -1,0 +1,466 @@
+{
+    "runs": [
+        {
+            "labels": {
+                "first": "before",
+                "second": "after"
+            },
+            "result": {
+                "first_library_sha256": "0274081b8c787b15cf70d5f59e1e969b44a7f7c24c66a9cd4d180f10076f2ee8",
+                "second_library_sha256": "7fe9bb2d829320921f90f81f9836e9e8071961b49d881648b8195bd4177fa8df",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "tokens_per_update": 16384,
+                "scope": "Two independent models, identical seeds/windows/schedules. One warmup each, then alternating ABBA updates. Both use the current PHP graph; libraries differ. No checkpoint loading or publication.",
+                "measurements": [
+                    {
+                        "variant": "first",
+                        "warmup": true,
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 7.00627625,
+                        "process_user_seconds": 2.5210179999999998,
+                        "load_average_before": [
+                            19.15087890625,
+                            25.1865234375,
+                            24.0703125
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": true,
+                        "step": 1,
+                        "loss": 8.361508953430304,
+                        "gradient_norm": 5.440678807214549,
+                        "seconds": 7.276031625,
+                        "process_user_seconds": 2.1580120000000003,
+                        "load_average_before": [
+                            24.744140625,
+                            26.24560546875,
+                            24.45068359375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 3.430089542,
+                        "process_user_seconds": 2.248204,
+                        "load_average_before": [
+                            32.197265625,
+                            27.85205078125,
+                            25.044921875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 2,
+                        "loss": 8.342949710403385,
+                        "gradient_norm": 5.344581238363924,
+                        "seconds": 2.275827209,
+                        "process_user_seconds": 1.824419,
+                        "load_average_before": [
+                            32.197265625,
+                            27.85205078125,
+                            25.044921875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 3,
+                        "loss": 8.294045860098855,
+                        "gradient_norm": 5.10439877899527,
+                        "seconds": 6.770868083,
+                        "process_user_seconds": 2.099555,
+                        "load_average_before": [
+                            29.85888671875,
+                            27.439453125,
+                            24.91552734375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 3.511353792,
+                        "process_user_seconds": 2.268463,
+                        "load_average_before": [
+                            35.0751953125,
+                            28.56103515625,
+                            25.326171875
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 2.918728667,
+                        "process_user_seconds": 2.244046,
+                        "load_average_before": [
+                            33.14697265625,
+                            28.26904296875,
+                            25.2421875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 4,
+                        "loss": 8.223253575553462,
+                        "gradient_norm": 4.785106139358899,
+                        "seconds": 2.464152292,
+                        "process_user_seconds": 1.826356,
+                        "load_average_before": [
+                            33.14697265625,
+                            28.26904296875,
+                            25.2421875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 5,
+                        "loss": 8.156168856576866,
+                        "gradient_norm": 4.103469033416324,
+                        "seconds": 4.306015416,
+                        "process_user_seconds": 1.990208,
+                        "load_average_before": [
+                            31.7734375,
+                            28.06494140625,
+                            25.18798828125
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 4.788461291,
+                        "process_user_seconds": 2.317906,
+                        "load_average_before": [
+                            30.27001953125,
+                            27.814453125,
+                            25.1162109375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 6,
+                        "loss": 8.072543270098748,
+                        "gradient_norm": 3.614276449646325,
+                        "seconds": 5.45213525,
+                        "process_user_seconds": 2.391911,
+                        "load_average_before": [
+                            32.08984375,
+                            28.232421875,
+                            25.279296875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 6,
+                        "loss": 8.072543273168973,
+                        "gradient_norm": 3.6142764481086807,
+                        "seconds": 3.1067555,
+                        "process_user_seconds": 1.973344,
+                        "load_average_before": [
+                            30.32080078125,
+                            27.9296875,
+                            25.189453125
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 7,
+                        "loss": 7.9945383336518425,
+                        "gradient_norm": 3.171369610985867,
+                        "seconds": 2.770578042,
+                        "process_user_seconds": 1.909681,
+                        "load_average_before": [
+                            30.32080078125,
+                            27.9296875,
+                            25.189453125
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 7,
+                        "loss": 7.994538330002859,
+                        "gradient_norm": 3.171369607475895,
+                        "seconds": 3.693503708,
+                        "process_user_seconds": 2.301849,
+                        "load_average_before": [
+                            35.740234375,
+                            29.0927734375,
+                            25.61572265625
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "labels": {
+                "first": "after",
+                "second": "before"
+            },
+            "result": {
+                "first_library_sha256": "7fe9bb2d829320921f90f81f9836e9e8071961b49d881648b8195bd4177fa8df",
+                "second_library_sha256": "0274081b8c787b15cf70d5f59e1e969b44a7f7c24c66a9cd4d180f10076f2ee8",
+                "model": {
+                    "vocabulary": 4096,
+                    "context": 256,
+                    "layers": 6,
+                    "width": 256,
+                    "heads": 4,
+                    "hidden": 1024
+                },
+                "training": {
+                    "batch": 8,
+                    "accumulation": 8,
+                    "steps": 6104,
+                    "learningRate": 0.0005,
+                    "warmupSteps": 100,
+                    "weightDecay": 0.1,
+                    "clip": 1,
+                    "seed": 42,
+                    "validateEvery": 100,
+                    "validationBatches": 8,
+                    "checkpointEvery": 500
+                },
+                "tokens_per_update": 16384,
+                "scope": "Two independent models, identical seeds/windows/schedules. One warmup each, then alternating ABBA updates. Both use the current PHP graph; libraries differ. No checkpoint loading or publication.",
+                "measurements": [
+                    {
+                        "variant": "first",
+                        "warmup": true,
+                        "step": 1,
+                        "loss": 8.361508953430304,
+                        "gradient_norm": 5.440678807214549,
+                        "seconds": 2.242173583,
+                        "process_user_seconds": 1.824581,
+                        "load_average_before": [
+                            30.73974609375,
+                            30.01416015625,
+                            26.435546875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": true,
+                        "step": 1,
+                        "loss": 8.361508951420475,
+                        "gradient_norm": 5.440678791127421,
+                        "seconds": 2.511716625,
+                        "process_user_seconds": 2.080947,
+                        "load_average_before": [
+                            30.73974609375,
+                            30.01416015625,
+                            26.435546875
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 2,
+                        "loss": 8.342949710403385,
+                        "gradient_norm": 5.344581238363924,
+                        "seconds": 2.577073417,
+                        "process_user_seconds": 1.872273,
+                        "load_average_before": [
+                            28.43798828125,
+                            29.548828125,
+                            26.2919921875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 2,
+                        "loss": 8.342949709077914,
+                        "gradient_norm": 5.3445812836341515,
+                        "seconds": 3.18254825,
+                        "process_user_seconds": 2.276325,
+                        "load_average_before": [
+                            28.43798828125,
+                            29.548828125,
+                            26.2919921875
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 3,
+                        "loss": 8.294045859438004,
+                        "gradient_norm": 5.10439875210483,
+                        "seconds": 4.455768209,
+                        "process_user_seconds": 2.319846,
+                        "load_average_before": [
+                            26.72119140625,
+                            29.17431640625,
+                            26.1787109375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 3,
+                        "loss": 8.294045860098855,
+                        "gradient_norm": 5.10439877899527,
+                        "seconds": 2.729742625,
+                        "process_user_seconds": 1.904968,
+                        "load_average_before": [
+                            24.9013671875,
+                            28.75634765625,
+                            26.04833984375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 4,
+                        "loss": 8.223253575553462,
+                        "gradient_norm": 4.785106139358899,
+                        "seconds": 2.076882209,
+                        "process_user_seconds": 1.805649,
+                        "load_average_before": [
+                            24.9013671875,
+                            28.75634765625,
+                            26.04833984375
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 4,
+                        "loss": 8.22325357080845,
+                        "gradient_norm": 4.785106173353166,
+                        "seconds": 2.520792041,
+                        "process_user_seconds": 2.146993,
+                        "load_average_before": [
+                            23.4677734375,
+                            28.39501953125,
+                            25.9365234375
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 5,
+                        "loss": 8.156168854765312,
+                        "gradient_norm": 4.103469024909974,
+                        "seconds": 2.7349995,
+                        "process_user_seconds": 2.185124,
+                        "load_average_before": [
+                            23.4677734375,
+                            28.39501953125,
+                            25.9365234375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 5,
+                        "loss": 8.156168856576866,
+                        "gradient_norm": 4.103469033416324,
+                        "seconds": 2.208978458,
+                        "process_user_seconds": 1.788216,
+                        "load_average_before": [
+                            21.82861328125,
+                            27.97314453125,
+                            25.8017578125
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 6,
+                        "loss": 8.072543273168973,
+                        "gradient_norm": 3.6142764481086807,
+                        "seconds": 1.903135166,
+                        "process_user_seconds": 1.7071779999999999,
+                        "load_average_before": [
+                            21.82861328125,
+                            27.97314453125,
+                            25.8017578125
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 6,
+                        "loss": 8.072543270098748,
+                        "gradient_norm": 3.614276449646325,
+                        "seconds": 2.431360709,
+                        "process_user_seconds": 2.061756,
+                        "load_average_before": [
+                            21.82861328125,
+                            27.97314453125,
+                            25.8017578125
+                        ]
+                    },
+                    {
+                        "variant": "second",
+                        "warmup": false,
+                        "step": 7,
+                        "loss": 7.994538330002859,
+                        "gradient_norm": 3.171369607475895,
+                        "seconds": 2.331024583,
+                        "process_user_seconds": 2.051774,
+                        "load_average_before": [
+                            26.00634765625,
+                            28.73681640625,
+                            26.083984375
+                        ]
+                    },
+                    {
+                        "variant": "first",
+                        "warmup": false,
+                        "step": 7,
+                        "loss": 7.9945383336518425,
+                        "gradient_norm": 3.171369610985867,
+                        "seconds": 2.376059792,
+                        "process_user_seconds": 1.822736,
+                        "load_average_before": [
+                            26.00634765625,
+                            28.73681640625,
+                            26.083984375
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}
