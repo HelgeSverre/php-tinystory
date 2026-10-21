@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005000",
+    "weights_sha256": "0638ef2a04ce49f8aaa7c1dea7e0c5df1c397e82bf472481775c29d4736f604c",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Lucy. She loved to play with her toy laser. One day, they were playing with the laser when Lucy's mom went outside.\nAs Lucy was playing, she saw a big dog. The dog wanted the laser too. Lucy asked her mom, \"What is that dog?\" Her mom replied, \"My dog is wearing the laser, and it does not hurt anymore.\"\nLucy and her mom had a fun day playing with the laser. They saw a cat running and the dog. Lucy was happy, she stopped playing with the laser. She knew that sometimes things that didn't go as important."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little boy named Tim. He loved to play outside in the sun. One day, he found a very old pipe in a park. He thought it would be fun to play inside, so he went outside to play.\nTim saw a little girl named Sue. Sue was playing with her old pipe. Tim wanted to play too, but Sue said, \"No, it's mine!\" Tim was sad but he knew it was not his. He said, \"But Sue, I'm sorry. I won't play with the pipe.\"\nSue had an idea. She said, \"Let's take turns playing with the pipe.\" Tim agreed, so they decided to play together. They took turns using the pipe to play and have fun. Tim learned that being kind and caring can make someone else happy."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little boy named Tim. Tim loved to eat spaghetti. He would eat it every day. One day, he saw a big, red spaghetti on the table. It was so big and yummy! Tim wanted to eat it, but he was very hungry.\nTim asked his mom, \"Can I eat the spaghetti, please?\" His mom said, \"Yes, but you must share it with your friend.\" Tim was happy and he shared the spaghetti with his friend. They both enjoyed the spaghetti and had a great time.\nThe day came, and it was very hot. Tim and his friend sat down to eat. Tim ate the spaghetti and it was very yummy. He was happy he shared the spaghetti with his friend. And they played together every day."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little dog named Spot. Spot was a very obedient dog. He always did what his owner, Tom, loved to play with him. One day, Tom and Spot went to the park to play.\nAt the park, they saw a big tree. Spot said, \"Let's climb the tree!\" Spot barked happily. They started to climb the tree. They were having so much fun. They talked about their walk, the trees, and the birds.\nAs the sun went down, they had to go home. Spot and Spot were tired, but they had a lot of fun. They said goodbye to their friends and left the tree. Spot and Spot were happy they had a fun day at the park."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy went to the park. He saw a big tree with a pretty thing hanging from it. Behind the branch, there were many colorful balls hanging from the tree. Remy was very happy and wanted to play with the balls.\nAs Remy played with the balls, he heard a ring sound. It was a tiny red balloon! Bobo was very excited. He wanted to show his friends the bubbles he found. He ran to her friends and they all looked at the ball.\nBut then, something unexpected happened. The ball started to change! It turned into a beautiful fairy! The fairy gave Remy out a big, pretty scarf that could change color. Remy and his friends were very surprised. They decided to share the magical scarf with the fairy. They learned that sharing and playing together can make all their wishes come true. And they all lived happily ever after."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the field. He saw a big, red ball. Remy wanted to play with the ball. He ran to grab the ball and started to kick it. The ball did not move yet. Remy felt sad.\nThen, a kind bird named Ruppy came to help. Ruppy said, \"I will help you.\" Ruppy flew down and looked for the ball. They looked behind the big, red ball. But they could not find the ball.\nJust then, a big wind came and blew the ball far away. Remy was sad. Ruppy and Ruppy looked everywhere. They looked under the big, red ball in the garden, and in the pond. Finally, they found the ball under a bush. Remy and Ruppy were happy again. They learned to share and be good friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy found a big, red ball in the forest. He wanted to play with it, so he picked it up and ran to his friend, a wise old owl named Univer.\n\"Who is there?\" asked Remy. A wise old owl named Remy came by and said, \"Hello, Remy! What is that?\" Remy replied, \"It's a ball! It's a ball and a stick. Let's play with it!\" The wise old owl smiled and said, \"That's a great idea, Remy! Let's play with the ball!\"\nAs they played, Remy was not fearful anymore. He ran and jumped and played. Then, something unexpected happened. A big bird flew down and took Remy's ball in its beak. The bird put the ball in his beak so it could play with them. Remy and Univer and the bird had so much fun playing with the ball. They laughed and splashed in the air. In the end, they became good friends and had lots of fun playing with the ball together."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing near a big tree. He saw a big, green apple on the ground. Remy wanted to eat the apple, but it was too high for him to reach. He asked his friend, a wise old owl named Benny, for help.\n\"Can you help me get the apple?\" Remy asked. Benny said, \"Yes, I can help you.\" They tried to reach the apple, but they could not get it. Remy and Benny felt sad.\nThen, something unexpected happened. A tiny bird flew down and said, \"I can help you.\" The bird flew high and touched the apple. Remy and Benny were surprised. Now, they could eat the apple. Remy and Benny were happy. They learned that helping each other is a good thing."
+        }
+    ]
+}

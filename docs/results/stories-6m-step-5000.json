@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005000",
+    "weights_sha256": "0638ef2a04ce49f8aaa7c1dea7e0c5df1c397e82bf472481775c29d4736f604c",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She looked around and saw a lady with a yellow dress. \n\"What are you doing with that feather?\" asked Mia. \nThe lady said, \"I need an operation to show you.\"\nMia was very excited. She ran to the shop and bought an ancient feather. She held it to the lady as a thank you and said, \"Thank you!\"\nAt home, Mia put the feather in her pocket and she thanked the lady. She was so happy and thanked the lady. \nHer grandmother said, \"You had a great operation to be happy with what you have, Mia! Now"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He needed to pull it out. He saw a big stick and a small boat. He used his hands to pull the big boat out of the water. He had a lot of fun on the boat.\nBut then, he heard a loud noise. It was his mom! She came to the boat and saw the sharp stick. She saw the big fish in the water. She was scared. She said, \"Ben, what did you do? You are so naughty. The boat was not for playing. It was just playing.\"\nBen did not listen. He pushed the boat closer to the shore. He moved it to the"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox was scared of the bird because he could not find any any food to eat.\nThe fox thought and thought about how to make the bird happy, and then decided to give his friend a good way. A kind bird saw that the fox was not feeling sad, but also a kind fox who always shared his lunch with them.\nThe fox and the fox shared their food and played together all day. They became good friends and loved each other very much. At the end of the day, the fox and the fox were very happy. They knew they could always share and be kind to everyone."
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was happy and excited. She called her friend Tom to help her!\n\"Tom,\" said Meff the frog.\nTom was upset and said, \"Let's go get off the hot rock!\"\nSo, Jack and Meff were glad that they had to close the well. After, they went back to the garden and dried off. \nThey were happy to stay in the hot sun and enjoy the warm."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they took it to the park. They were so excited.\nAt the park, they saw a big tree with a hole in it. Sam said, \"Let's use the cookie to open the hole!\" Ella and Bob tried to lift the apple, but it was too hard to lift. They were too small to reach it.\nSuddenly, a man with a big smile came out of his mouth. He said, \"I can help you, little one!\" Sam and Ella were happy. They went to the man and said, \"Thank you for helping us!\" The man thanked them, and they all played together on the"
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot stopped and looked at the door. To his surprise, it opened up and the robot was inside.\nThe robot said \"Hello, little girl. I'm here to help you. I'm a little boy!\" \nThe little girl was so relieved and thanked the robot. Together, they went on many adventures."
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " Dad had a funny-year-looking smile. \nDad said, \"That was a terrible feeling, Sam. We should let him see if we can't find a way to play.\"\nThe next day, Dad said, \"Let's go for a walk!\"\nSam was very excited to see something even more interesting. He found a beautiful spot in the grass. \nDad said, \"Ase are a blanket, Sam. It looks pretty and pretty.\"\nSam said, \"Can I keep it now?\"\nDad said, \"Yes, we can keep it.\"\nThey walked around the garden"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Tom, had to sleep. He did not want to sleep in the dark. Tom said, \"No, I am too dark. I will go out and sleep in the dark.\"\nTom was sad, but he knew he could sleep in the dark. He said, \"I will wake up early! I will sleep in the dark. It is dark and scary.\"\nThe dark dragon woke up and saw a big flash of light. It was so light. Tom's mom said, \"Tom, you can't sleep. It is not a bad style. You are bad.\" They both said, \""
+        }
+    ]
+}

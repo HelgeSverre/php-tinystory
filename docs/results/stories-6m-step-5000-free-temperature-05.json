@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0005000",
+    "weights_sha256": "0638ef2a04ce49f8aaa7c1dea7e0c5df1c397e82bf472481775c29d4736f604c",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.5,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little girl named Sue. Sue had a big, red ball that she loved to play with. One day, she saw a small, red ball in her yard. Sue wanted to play with the ball, but she was scared of the ball.\nSue asked her mom, \"Mom, can I play with the ball?\" Her mom said, \"Yes, but be careful. It might be dangerous.\" Sue was happy and ran to the ball. She played with the ball all day long.\nAfter playing, Sue's mom said, \"Sue, it's time to go home.\" Sue said, \"I promise!\" She took her ball and went home. Sue was happy she listened to her mom. She knew she would always be careful next time."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little boy named Tim. Tim had a toy car that he loved to play with. One day, he went to the store with his mom to buy some money for his toy car.\nAt the store, Tim saw a big, red ball. He wanted to play with it, but his mom said, \"No, Tim. That ball is not for you.\" Tim was sad, but he knew his mom was right.\nTim's mom said, \"If you don't take the ball, it might be bad.\" But Tim did not listen to his mom. He took the ball and ran away. He was sad and his mom was mad. They did not want to play with the ball anymore."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little boy named Tim. Tim loved to play with his toy cars. One day, he found a big red car in his room. He was very happy.\nTim wanted to play with his car all day. He took the car outside and started to drive it around the yard. He made a big pile of toys and put them in the box. He was very happy with his new toy car.\nBut then, something unexpected happened. The car got bigger and bigger! It was not a car at all. It was a big, friendly bear! The bear said, \"Hello, Tim! I am a magic bear. I can make your car go fast and fast. But you must be careful with me.\" Tim was surprised, but he was very happy.\nThe magic bear made Tim's car go fast. Tim and the bear became good friends. They played together every day. Tim's car was not so bad after all. And they lived happily ever after."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little girl named Lily. She had a big, round ball. Lily loved to play with her ball all day. One day, she saw a new boy named Tim. Tim was sad because he had no toys to play with.\nLily asked Tim, \"Why are you sad?\" Tim said, \"I lost my toy and I can't find it.\" Lily wanted to help Tim. They looked around the park. They looked under the trees and behind the bushes. But they could not find the toy.\nThen, something unexpected happened. A big, friendly dog came running with the ball in its mouth. The dog dropped the ball! Tim and Lily were so happy. They thanked the dog and played with the ball together. From that day on, they became best friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy was playing in the garden. He saw a big, red ball in the grass. Remy ran to the ball and started to play with it. The ball was very tall and had a lot of fun.\nBut then, Remy's friend, a bird named Benny, saw him. Benny said, \"Hi, Remy! Can you help me push the ball?\" Remy was happy to help his friend. He pushed the ball and it rolled away. Remy and Benny played together all day.\nAfter a while, Remy and Benny became best friends. They played together every day. Remy learned that it's important to help others and not be jealous of others. And they lived happily ever after."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the park. He saw a big, red ball and wanted to play with it. Remy jumped and tried to resist the ball, but it was too big for him to reach.\nA small bird named Bella saw Remy and said, \"Why are you sad, Remy?\" Remy said, \"I want to play with the ball, but it is too big for me.\" Bella had an idea. She said, \"Let's ask the other animals if they can play with the ball.\"\nThe two animals went to the other animals and asked the other animals if they could play with the ball. The other animals said yes, and they all played with the ball. They had a lot of fun and became good friends. The moral of the story is that it is good to be kind and help others, even if they are different."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy was playing in the garden. He saw a big, round thing in the grass. He was very curious and wanted to see what it was. Remy was very curious and wanted to know what it was.\nRemy started to dig and dig. He found a big, round thing. He thought it was a toy and wanted to play with it. He dug and dug until he found a small, green ball. Remy was very happy and played with the ball all day long.\nBut then, something unexpected happened. The ball started to grow bigger and bigger! It was not a ball at all. It was a big, round ball that could talk! The ball said, \"Hello, Remy! I am a magic ball. I can make wishes come true!\" Remy was so surprised! He wished for a new ball to play with. Now, Remy and the magic ball had a new friend to play with."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing in the garden. He saw a big, round rock and wanted to play with it. But the rock was too big and heavy for him to carry it. He tried to push it, but it was too heavy for him.\nRemy's friend, a wise old owl, saw him and asked, \"Why are you sad, Remy?\" Remy told the owl about the rock and how to carry it together. The owl said, \"I can help you, Remy.\"\nThe wise old owl told Remy that it is important to help others. Remy and the owl became good friends. They played together in the garden every day, and Remy was never scared of the big, round rock again."
+        }
+    ]
+}

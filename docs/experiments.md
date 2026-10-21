@@ -330,6 +330,37 @@ box. These samples support the modest proof-of-concept goal of producing
 some coherent passages, while showing that generation is not reliable.
 Training continues toward the configured 100M tokens.
 
+### Step 5,000 assessment
+
+At 5,000 updates / 81,920,000 tokens, fixed-window validation loss is **1.61727**.
+The [expanded evaluation](results/stories-6m-step-5000-evaluation.json) gives
+**1.66115** over the same 65,536 held-out tokens (perplexity 5.26536), down from
+1.71480 at step 4,000. Complete sample sets are retained:
+
+- [Eight prescribed continuations](results/stories-6m-step-5000.json).
+- [Eight free stories at temperature 0.8](results/stories-6m-step-5000-free.json).
+- [Eight free stories at temperature 0.5](results/stories-6m-step-5000-free-temperature-05.json).
+
+The prescribed continuations remain unreliable. Nora's plant scene changes
+into a scene with Meff the frog and Jack, the robot ignores its one-word
+constraint, and the cookie becomes an unrelated apple. The boat continuation
+starts with a relevant rescue but loses consistency afterward.
+
+At temperature 0.8, “Once upon a time,” with seed 2001 sustains a central
+sharing scene: Tim wants to join Sue, she initially refuses, then they agree
+to take turns. The setup around finding and owning the pipe is awkward, but
+the dialogue keeps their roles. Seed 2002 keeps Tim's spaghetti-sharing scene
+followable, with repetition and weak transitions. Other outputs confuse
+identities or positions, including a second character also named Remy and an
+apple on the ground that is too high to reach.
+
+Lower temperature still does not guarantee coherence. One sample buys money
+at a store and gives contradictory instructions about taking a ball; another
+has an owl offer help with a heavy rock but never perform the action. The
+model continues to produce some understandable passages, alongside substantial
+failures. The remaining configured training continues without changing data,
+model dimensions, or the evaluation protocol.
+
 ## Cached inference
 
 Both drivers now support a per-generation attention key/value cache. Training
