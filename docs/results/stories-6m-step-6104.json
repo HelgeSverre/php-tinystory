@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0006104",
+    "weights_sha256": "6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca",
+    "generation": {
+        "maximum": 128,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Mia put a blue feather in her pocket and went to show her grandmother.",
+            "seed": 1000,
+            "completion": " She told her grandmother, \"Mother, will you like this?\"\nAmother smiled and said \"Sure\".\nMia was excited. Her grandmother showed her grandmother the feather. It was a pretty feather that looked like the red one she had.\nOne day, the new puff saw Mia's grabble. The two puffs were happy and they wanted to hug. They asked Mia if she could hug her grandmother. \nMia smiled and hugged the puffs hand. She then hugged her grandmother and said \"Let's be"
+        },
+        {
+            "prompt": "Ben's toy boat was stuck behind a rock. He had a long stick and some string.",
+            "seed": 1001,
+            "completion": " He pulled the string out of the water and put it on the boat. He was happy to play with his boat.\nBut then, a big duck came up to Ben. The duck said, \"Stop! That is my boat. I can help you.\" Ben was scared. He did not want the duck to leave his boat. He thought the duck would be angry.\nThe duck said, \"You are not welcome. You are not nice. You are a bad boy. You are not a good friend. You made a mess. Go away.\"\nBen did not listen to the duck. He ran to the boat and"
+        },
+        {
+            "prompt": "A small fox wanted to share his lunch with a bird, but the bird was afraid.",
+            "seed": 1002,
+            "completion": " The fox was sad because he had no friends to play with. It did not know how to share his lunch with the bird. The fox was hungry and thought hard.\nThen, something unexpected happened. The bird made a big, delicious salad! The fox ate the salad and was very happy. The bird said, \"Thank you, fox! You are a good friend.\"\nFrom that day on, the fox and the bird became friends. They shared the salad together and had lots of fun. The bird was happy, and the fox was happy too. They learned that sharing and playing together had a great time.\nThe moral"
+        },
+        {
+            "prompt": "Nora forgot to water her little plant. When she saw its dry leaves, she",
+            "seed": 1003,
+            "completion": " was happy and wanted to help. She picked up the bug and they went to her bed. The bug woke her up and wagged its tail again.\nN luckyie said goodbye to her. She felt happy and warm in her comfortable bed. Her mom hugged her and said, \"We did a great job eating your dry leaf.\" They both smiled and went to sleep, dreaming of more sweet days together."
+        },
+        {
+            "prompt": "Sam and Ella found one cookie. They both wanted it, so",
+            "seed": 1004,
+            "completion": " they took it. They both wanted the cookie, but it was too high for them to reach. They were both very sad.\nJust then, a bird flew down and took the cookie from them. Sam and Ella did not want to give it back. They both said, \"Stop it! It is mine!\" The bird and Ella did not want to fight. They both wanted the cookie.\nThen, a big bird saw them. The bird wanted the cookie too. The bird took the cookie from them. The bird flew away. Sam and Ella were sad. They learned that sharing is better than fighting."
+        },
+        {
+            "prompt": "The yellow robot could only say one word: \"Hello!\" One morning,",
+            "seed": 1005,
+            "completion": " the robot opened its eyes and saw a big door. The robot was very curious and asked the door, \"What is that?\"\nThe door opened and the robot opened it. Inside, there was a big, colorful castle. The robot was so happy to see where it could jump. But when the robot tried to jump, it felt sad. It did not know how to jump on the door.\nThen, a little boy came to the robot. He saw the robot and the big, colorful truck and they played together. The robot and the little boy became good friends. They built a new friend and had lots of fun."
+        },
+        {
+            "prompt": "The puppy took Dad's slipper into the garden. When Dad came outside,",
+            "seed": 1006,
+            "completion": " Dad looked up to him. He saw the puppy he was very scared. Dad told him it was a mean puppy, and he was very lonely.\nDad said he shouldn't have been so scared and didn't know what to do. He said that he had been so brave and wanted to explore the park. So the puppy went off into the forest, and he was no longer scared.\nWhen Dad had came to the park, he was so excited about the puppy. He said to Dad \"Come on, now your slippery! We can go to the park together\". Dad laughed and said \"No,"
+        },
+        {
+            "prompt": "At bedtime, a tiny dragon was scared of the dark. His sister",
+            "seed": 1007,
+            "completion": ", Amy, came to visit. She saw the dragon and said, \"Why are you scared, dragon?\"\nThe dragon said, \"I am not scary. I am just scared of the dark. Can you help me?\" Amy smiled and said, \"Yes, I will help you.\" She held the dragon's hand and they went to find help.\nThey found a big cave. The dragon was very pretty. Then, something unexpected happened. The dragon came to talk! \"Thank you, Amy, for helping me,\" said the dragon. \"I was sad because I am a magic dragon. Just be a dragon,"
+        }
+    ]
+}

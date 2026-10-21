@@ -1,0 +1,542 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0006104",
+    "host": "Apple M2 Max, 32 GiB RAM, PHP 8.5.10, native float32 and Accelerate CPU kernels",
+    "model": {
+        "vocabulary": 4096,
+        "context": 256,
+        "layers": 6,
+        "width": 256,
+        "heads": 4,
+        "hidden": 1024
+    },
+    "parameters": 5853184,
+    "training_updates": 6104,
+    "training_tokens": 100007936,
+    "first_trainer_started_at": "2026-10-20T19:20:48+00:00",
+    "completed_at": "2026-10-21T01:18:41+00:00",
+    "elapsed_wall_seconds_including_pauses": 21473,
+    "trainer_active_wall_seconds": 21322,
+    "pause_seconds": 151,
+    "training_update_seconds": 20993.406305042983,
+    "mean_training_tokens_per_second": 4763.778423893808,
+    "peak_php_memory_mb": 522.190848,
+    "timing_scope": "Trainer start events through completion, excluding data preparation and model/checkpoint loading before each start event. Active wall time excludes two pauses. Update time includes token-window reads, forward/backward passes and AdamW, and excludes validation, sampling, checkpoint writes and metric logging. Other host workloads varied substantially.",
+    "initial_fixed_window_loss": 8.367664115161984,
+    "final_fixed_window_loss": 1.5947797826669419,
+    "final_fixed_window_perplexity": 4.927243888126978,
+    "checkpoint_sha256": {
+        "weights.f32": "6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca",
+        "optimizer.f32": "4a3cf573f311cd1d557fa6b824dc00c469d359751e8b6fa7002a482058e5f545",
+        "tokenizer.json": "0e7e678cb18f400aff59e421e61a230f7a3ee7c6589a8baca7c78bd724e26682"
+    },
+    "training_source_sha256": "ed3793c7be34b79d99904b633fea8eaf1a06215fb6f8c699798642f896d6dbdb",
+    "data_manifest_sha256": "c2a3b6cc0e30a57cdd512436a74b2c9d8e47575914b00825705caeba8671765e",
+    "source_revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "raw_source_sha256": {
+        "train": "6418d412de72888f52b5142c761ac21a582f7d1166f0bfbdb5f03ccfdec90443",
+        "validation": "6874bae9a4c1a4e7edcf0e53b86c17817e9cf881fc75ff2368da457b80c0585d"
+    },
+    "prepared_data_sha256": {
+        "train": "720656035fb52b09bff016ac4f3c5838da20608801c822924f6b19f8ec07b8ea",
+        "validation": "3c005753acf31bcfc16e331470c478be406dfd1ad6200ea49b16f5e181a660bb"
+    },
+    "verified": {
+        "complete_optimizer_state": true,
+        "unchanged_model_and_training_config": true,
+        "unchanged_raw_and_prepared_data": true,
+        "contiguous_training_updates": true,
+        "completed_latest_checkpoint": true
+    },
+    "lifecycle": [
+        {
+            "time": "2026-10-20T19:20:48+00:00",
+            "step": 0,
+            "event": "started",
+            "source_sha256": "de1582e83a8307adb70d8085604de42e5e77220ee6d9e1b5511e7b96d62c668e"
+        },
+        {
+            "time": "2026-10-20T19:22:05+00:00",
+            "step": 20,
+            "event": "stopped"
+        },
+        {
+            "time": "2026-10-20T19:23:48+00:00",
+            "step": 20,
+            "event": "started",
+            "source_sha256": "de1582e83a8307adb70d8085604de42e5e77220ee6d9e1b5511e7b96d62c668e"
+        },
+        {
+            "time": "2026-10-20T19:38:55+00:00",
+            "step": 264,
+            "event": "stopped"
+        },
+        {
+            "time": "2026-10-20T19:39:43+00:00",
+            "step": 264,
+            "event": "started",
+            "source_sha256": "ed3793c7be34b79d99904b633fea8eaf1a06215fb6f8c699798642f896d6dbdb"
+        },
+        {
+            "time": "2026-10-21T01:18:41+00:00",
+            "step": 6104,
+            "event": "completed"
+        }
+    ],
+    "validation_history": [
+        {
+            "time": "2026-10-20T19:20:50+00:00",
+            "step": 0,
+            "event": "validation",
+            "loss": 8.367664115161984,
+            "perplexity": 4305.56699851771
+        },
+        {
+            "time": "2026-10-20T19:22:04+00:00",
+            "step": 20,
+            "event": "validation",
+            "loss": 7.444238964476319,
+            "perplexity": 1709.9834386953369
+        },
+        {
+            "time": "2026-10-20T19:28:46+00:00",
+            "step": 100,
+            "event": "validation",
+            "loss": 4.257927960635827,
+            "perplexity": 70.66341428216934
+        },
+        {
+            "time": "2026-10-20T19:34:50+00:00",
+            "step": 200,
+            "event": "validation",
+            "loss": 3.561211928150679,
+            "perplexity": 35.20583824735157
+        },
+        {
+            "time": "2026-10-20T19:38:53+00:00",
+            "step": 264,
+            "event": "validation",
+            "loss": 3.2887335497163517,
+            "perplexity": 26.808890021108176
+        },
+        {
+            "time": "2026-10-20T19:41:18+00:00",
+            "step": 300,
+            "event": "validation",
+            "loss": 3.167664650535337,
+            "perplexity": 23.75195043138248
+        },
+        {
+            "time": "2026-10-20T19:46:48+00:00",
+            "step": 400,
+            "event": "validation",
+            "loss": 2.899889230609162,
+            "perplexity": 18.17213234192446
+        },
+        {
+            "time": "2026-10-20T19:55:13+00:00",
+            "step": 500,
+            "event": "validation",
+            "loss": 2.7278686791575684,
+            "perplexity": 15.300242518537479
+        },
+        {
+            "time": "2026-10-20T20:01:07+00:00",
+            "step": 600,
+            "event": "validation",
+            "loss": 2.5911376696805823,
+            "perplexity": 13.344945109780433
+        },
+        {
+            "time": "2026-10-20T20:06:30+00:00",
+            "step": 700,
+            "event": "validation",
+            "loss": 2.474201670253171,
+            "perplexity": 11.872225378147018
+        },
+        {
+            "time": "2026-10-20T20:10:58+00:00",
+            "step": 800,
+            "event": "validation",
+            "loss": 2.3980653288735256,
+            "perplexity": 11.0018707758906
+        },
+        {
+            "time": "2026-10-20T20:15:34+00:00",
+            "step": 900,
+            "event": "validation",
+            "loss": 2.3199036371481068,
+            "perplexity": 10.174693796320382
+        },
+        {
+            "time": "2026-10-20T20:21:04+00:00",
+            "step": 1000,
+            "event": "validation",
+            "loss": 2.2486253383231323,
+            "perplexity": 9.474702369859935
+        },
+        {
+            "time": "2026-10-20T20:27:23+00:00",
+            "step": 1100,
+            "event": "validation",
+            "loss": 2.182590305647727,
+            "perplexity": 8.869250599382866
+        },
+        {
+            "time": "2026-10-20T20:33:22+00:00",
+            "step": 1200,
+            "event": "validation",
+            "loss": 2.125472261270319,
+            "perplexity": 8.376852617184886
+        },
+        {
+            "time": "2026-10-20T20:38:24+00:00",
+            "step": 1300,
+            "event": "validation",
+            "loss": 2.0883547879946627,
+            "perplexity": 8.071624700627611
+        },
+        {
+            "time": "2026-10-20T20:44:44+00:00",
+            "step": 1400,
+            "event": "validation",
+            "loss": 2.0427534007633916,
+            "perplexity": 7.711813706976201
+        },
+        {
+            "time": "2026-10-20T20:49:46+00:00",
+            "step": 1500,
+            "event": "validation",
+            "loss": 2.0095797472467267,
+            "perplexity": 7.460181526620224
+        },
+        {
+            "time": "2026-10-20T20:54:04+00:00",
+            "step": 1600,
+            "event": "validation",
+            "loss": 1.9885251585592862,
+            "perplexity": 7.304752462264269
+        },
+        {
+            "time": "2026-10-20T20:58:19+00:00",
+            "step": 1700,
+            "event": "validation",
+            "loss": 1.959228070954498,
+            "perplexity": 7.093849003001186
+        },
+        {
+            "time": "2026-10-20T21:02:56+00:00",
+            "step": 1800,
+            "event": "validation",
+            "loss": 1.936476908898213,
+            "perplexity": 6.934277792944116
+        },
+        {
+            "time": "2026-10-20T21:07:51+00:00",
+            "step": 1900,
+            "event": "validation",
+            "loss": 1.9158341139334272,
+            "perplexity": 6.792602238864733
+        },
+        {
+            "time": "2026-10-20T21:13:02+00:00",
+            "step": 2000,
+            "event": "validation",
+            "loss": 1.8914179104179032,
+            "perplexity": 6.628761010022842
+        },
+        {
+            "time": "2026-10-20T21:17:52+00:00",
+            "step": 2100,
+            "event": "validation",
+            "loss": 1.8710245367393659,
+            "perplexity": 6.494947303789908
+        },
+        {
+            "time": "2026-10-20T21:23:23+00:00",
+            "step": 2200,
+            "event": "validation",
+            "loss": 1.8520861397694461,
+            "perplexity": 6.373100843563687
+        },
+        {
+            "time": "2026-10-20T21:29:51+00:00",
+            "step": 2300,
+            "event": "validation",
+            "loss": 1.837853741137349,
+            "perplexity": 6.28303875188252
+        },
+        {
+            "time": "2026-10-20T21:34:25+00:00",
+            "step": 2400,
+            "event": "validation",
+            "loss": 1.8261152418438638,
+            "perplexity": 6.209716494501182
+        },
+        {
+            "time": "2026-10-20T21:38:26+00:00",
+            "step": 2500,
+            "event": "validation",
+            "loss": 1.8082277896670886,
+            "perplexity": 6.099628024117662
+        },
+        {
+            "time": "2026-10-20T21:42:53+00:00",
+            "step": 2600,
+            "event": "validation",
+            "loss": 1.802027767249686,
+            "perplexity": 6.061927187415812
+        },
+        {
+            "time": "2026-10-20T21:47:44+00:00",
+            "step": 2700,
+            "event": "validation",
+            "loss": 1.78175544024091,
+            "perplexity": 5.940275069154903
+        },
+        {
+            "time": "2026-10-20T21:52:30+00:00",
+            "step": 2800,
+            "event": "validation",
+            "loss": 1.7732562631033044,
+            "perplexity": 5.890001563440683
+        },
+        {
+            "time": "2026-10-20T21:57:49+00:00",
+            "step": 2900,
+            "event": "validation",
+            "loss": 1.7642346577280281,
+            "perplexity": 5.837103266236171
+        },
+        {
+            "time": "2026-10-20T22:03:23+00:00",
+            "step": 3000,
+            "event": "validation",
+            "loss": 1.7550767446963993,
+            "perplexity": 5.783891607929834
+        },
+        {
+            "time": "2026-10-20T22:09:24+00:00",
+            "step": 3100,
+            "event": "validation",
+            "loss": 1.7332880484189461,
+            "perplexity": 5.659231176334962
+        },
+        {
+            "time": "2026-10-20T22:14:19+00:00",
+            "step": 3200,
+            "event": "validation",
+            "loss": 1.7353804939664628,
+            "perplexity": 5.6710852070440705
+        },
+        {
+            "time": "2026-10-20T22:19:07+00:00",
+            "step": 3300,
+            "event": "validation",
+            "loss": 1.7265651609865098,
+            "perplexity": 5.621312406810332
+        },
+        {
+            "time": "2026-10-20T22:32:46+00:00",
+            "step": 3400,
+            "event": "validation",
+            "loss": 1.7209029429230067,
+            "perplexity": 5.58957325196612
+        },
+        {
+            "time": "2026-10-20T22:38:38+00:00",
+            "step": 3500,
+            "event": "validation",
+            "loss": 1.7071557322752287,
+            "perplexity": 5.5132579740125305
+        },
+        {
+            "time": "2026-10-20T22:43:53+00:00",
+            "step": 3600,
+            "event": "validation",
+            "loss": 1.6991407443712592,
+            "perplexity": 5.469245891803831
+        },
+        {
+            "time": "2026-10-20T22:50:03+00:00",
+            "step": 3700,
+            "event": "validation",
+            "loss": 1.6873658469717263,
+            "perplexity": 5.4052237493655175
+        },
+        {
+            "time": "2026-10-20T22:55:52+00:00",
+            "step": 3800,
+            "event": "validation",
+            "loss": 1.6776065265797757,
+            "perplexity": 5.352729012136565
+        },
+        {
+            "time": "2026-10-20T23:00:15+00:00",
+            "step": 3900,
+            "event": "validation",
+            "loss": 1.6728731379135946,
+            "perplexity": 5.3274523346602995
+        },
+        {
+            "time": "2026-10-20T23:04:46+00:00",
+            "step": 4000,
+            "event": "validation",
+            "loss": 1.6681177552784887,
+            "perplexity": 5.302178401577954
+        },
+        {
+            "time": "2026-10-20T23:10:15+00:00",
+            "step": 4100,
+            "event": "validation",
+            "loss": 1.6617096360110637,
+            "perplexity": 5.268310042144224
+        },
+        {
+            "time": "2026-10-20T23:16:18+00:00",
+            "step": 4200,
+            "event": "validation",
+            "loss": 1.6542966728171065,
+            "perplexity": 5.229400648836692
+        },
+        {
+            "time": "2026-10-20T23:22:22+00:00",
+            "step": 4300,
+            "event": "validation",
+            "loss": 1.6525689857900314,
+            "perplexity": 5.2203736813090496
+        },
+        {
+            "time": "2026-10-20T23:28:54+00:00",
+            "step": 4400,
+            "event": "validation",
+            "loss": 1.6450055631996254,
+            "perplexity": 5.181038730021053
+        },
+        {
+            "time": "2026-10-20T23:34:03+00:00",
+            "step": 4500,
+            "event": "validation",
+            "loss": 1.6438021760133104,
+            "perplexity": 5.174807684333765
+        },
+        {
+            "time": "2026-10-20T23:40:54+00:00",
+            "step": 4600,
+            "event": "validation",
+            "loss": 1.6368220339766726,
+            "perplexity": 5.138812563360561
+        },
+        {
+            "time": "2026-10-20T23:48:43+00:00",
+            "step": 4700,
+            "event": "validation",
+            "loss": 1.63377623196429,
+            "perplexity": 5.1231845696827385
+        },
+        {
+            "time": "2026-10-20T23:53:08+00:00",
+            "step": 4800,
+            "event": "validation",
+            "loss": 1.6267995884594941,
+            "perplexity": 5.087566329684239
+        },
+        {
+            "time": "2026-10-20T23:58:47+00:00",
+            "step": 4900,
+            "event": "validation",
+            "loss": 1.6256098409194286,
+            "perplexity": 5.081517009454076
+        },
+        {
+            "time": "2026-10-21T00:06:01+00:00",
+            "step": 5000,
+            "event": "validation",
+            "loss": 1.6172656235774423,
+            "perplexity": 5.039292138844316
+        },
+        {
+            "time": "2026-10-21T00:12:46+00:00",
+            "step": 5100,
+            "event": "validation",
+            "loss": 1.6155398191636343,
+            "perplexity": 5.030602806429441
+        },
+        {
+            "time": "2026-10-21T00:18:20+00:00",
+            "step": 5200,
+            "event": "validation",
+            "loss": 1.6147198101847402,
+            "perplexity": 5.0264793578224145
+        },
+        {
+            "time": "2026-10-21T00:23:17+00:00",
+            "step": 5300,
+            "event": "validation",
+            "loss": 1.6103834678672946,
+            "perplexity": 5.004730013058329
+        },
+        {
+            "time": "2026-10-21T00:28:12+00:00",
+            "step": 5400,
+            "event": "validation",
+            "loss": 1.6078960907212774,
+            "perplexity": 4.99229683141818
+        },
+        {
+            "time": "2026-10-21T00:33:53+00:00",
+            "step": 5500,
+            "event": "validation",
+            "loss": 1.603313248158015,
+            "perplexity": 4.969470266239083
+        },
+        {
+            "time": "2026-10-21T00:39:02+00:00",
+            "step": 5600,
+            "event": "validation",
+            "loss": 1.601395135133783,
+            "perplexity": 4.959947396487803
+        },
+        {
+            "time": "2026-10-21T00:44:17+00:00",
+            "step": 5700,
+            "event": "validation",
+            "loss": 1.6016186862858572,
+            "perplexity": 4.961056322388728
+        },
+        {
+            "time": "2026-10-21T00:54:03+00:00",
+            "step": 5800,
+            "event": "validation",
+            "loss": 1.5970390661088771,
+            "perplexity": 4.938388513350901
+        },
+        {
+            "time": "2026-10-21T01:05:13+00:00",
+            "step": 5900,
+            "event": "validation",
+            "loss": 1.5972082550953695,
+            "perplexity": 4.939224104982838
+        },
+        {
+            "time": "2026-10-21T01:12:57+00:00",
+            "step": 6000,
+            "event": "validation",
+            "loss": 1.5966827187266148,
+            "perplexity": 4.9366290450411565
+        },
+        {
+            "time": "2026-10-21T01:18:27+00:00",
+            "step": 6100,
+            "event": "validation",
+            "loss": 1.5943686080888262,
+            "perplexity": 4.925218347154019
+        },
+        {
+            "time": "2026-10-21T01:18:40+00:00",
+            "step": 6104,
+            "event": "validation",
+            "loss": 1.5947797826669419,
+            "perplexity": 4.927243888126978
+        }
+    ]
+}

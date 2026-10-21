@@ -24,16 +24,48 @@ PyTorch, pretrained model, or remote inference service.
 The current experiment uses the existing **TinyStoriesV2-GPT4** corpus.
 Generating additional training data requires Helge's explicit approval.
 
-**Status:** the complete training pipeline works, including both drivers and
-checkpoint recovery. A six-minute, 366K-parameter run reduced validation loss
-from 8.33 to 3.17, but its stories still lose the plot. The 5.85M-parameter
-experiment is training. At 98.3M tokens its validation loss is 1.60. Some
-outputs follow a simple plot, but the complete sample sets still show frequent
-character changes, repetition, and contradictions. More training does not
-improve every seeded output.
-See the [measured results](docs/experiments.md),
-[small-model samples](docs/results/tiny-366k.json), and
-[all eight main-model continuations at step 6,000](docs/results/stories-6m-step-6000.json).
+**Status: built and trained.** The 5.85M-parameter model completed **100,007,936
+training tokens in 5h 57m 53s** on an Apple M2 Max, using CPU/Accelerate kernels.
+That elapsed time includes two short pauses and excludes corpus preparation;
+other workloads shared the machine. The complete pipeline includes both
+drivers, checkpoint recovery, and 38 passing Pest tests / 14,343 assertions.
+
+Final validation loss is **1.59478** on the original fixed windows, down from
+8.36766. A separate 65,536-token evaluation gives **1.63588** (perplexity 5.13397).
+The model can produce coherent simple passages, but character changes,
+repetition, contradictions, and poor prompt following remain common. This is a
+working small-model experiment, not a reliable general-purpose story writer.
+See the [measured results and all 24 final samples](docs/experiments.md#completed-main-run),
+[training audit](docs/results/stories-6m-training.json), and
+[unsuccessful 366K-model pilot](docs/results/tiny-366k.json).
+
+## An actual generated story
+
+This complete example comes from checkpoint **5,500**, temperature **0.5**,
+top-k **40**, seed **2000**, with the prompt “One day, a little rabbit”. Both
+drivers reproduced it byte for byte. It is a selected successful example; the
+[full eight-story set](docs/results/stories-6m-step-5500-free-temperature-05.json)
+also contains failures, and the final checkpoint does not improve every seed.
+
+> One day, a little rabbit named Remy went to the park. He saw a big tree with a long string hanging from it. He wanted to play with the string. Remy ran to his friend, a squirrel named Benny.
+>
+> "Hi, Benny!" said Remy. "Can I play with you?" Benny looked at Remy and said, "Yes, Remy. Let's play together."
+>
+> They played with the string and had fun. Remy and Benny became good friends. They played with the string every day. Remy was very happy to have a new friend.
+
+With the local run artifacts present, reproduce it using either `native` or
+`php`:
+
+```sh
+php85 -d ffi.enable=1 -d memory_limit=2G bin/tinystory sample \
+    runs/stories-6m/checkpoints/step-0005500 "One day, a little rabbit" \
+    --backend=native --tokens=256 --temperature=0.5 --top-k=40 --seed=2000
+```
+
+Checkpoints and corpus files remain in the local `runs/` and `data/` directories;
+they are not committed to Git. The repository contains the implementation,
+configuration, provenance, and recorded results. Train a new run below to
+create your own checkpoint.
 
 ## Setup
 

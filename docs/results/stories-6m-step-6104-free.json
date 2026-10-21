@@ -1,0 +1,51 @@
+{
+    "checkpoint": "runs/stories-6m/checkpoints/step-0006104",
+    "weights_sha256": "6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca",
+    "generation": {
+        "maximum": 256,
+        "temperature": 0.8,
+        "top_k": 40
+    },
+    "samples": [
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2000,
+            "completion": " there was a little boy named Tim. Tim was a very honest boy. He loved to play outside his house. One day, Tim was playing outside when it started to rain. Tim's mom said, \"Tim, it's raining outside!\"\nTim didn't like rain at first, but he knew he should play inside a lot. Tim didn't want to go inside, and he got hurt. He didn't want to play inside the rain. So, he said to his mom, \"I'm glad my hands are not wet.\"\nTim's mom tried to run away, but he really was still still so busy. He went inside the house and put on his shoes. Then, he said, \"I'm sorry, Tim. I will help you go out and play in the rain.\"\nFrom that day on, Tim felt good, even when it rained. He always remembered to be honest and not play in the puddles. And they lived happily ever after."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2001,
+            "completion": " there was a little girl named Mia. She had a toy named Mr. Bunny. They loved to play together. One day, Mia forgot to put Mr. Bunny on a dress. She needed her favorite costume to play with.\nMia went to Mr. Bunny and said, \"Mr. Bunny, do you want to play with me?\" Mr. Bunny looked at Mia and said, \"No, I don't want to play with Mr. Bunny. I do not have any costumes.\"\nMia felt sad for Mr. Bunny and decided to give him a hug. \"I will try to be nice and play with you,\" she said. Mr. Bunny walked up to Mia and said, \"I will play with you, Mia. I have a special costume that can make you feel better.\"\nMia was very happy that Mr. Bunny liked her costume too. They played together all day and had lots of fun. And from that day on, Mia and Mr. Bunny always remembered her love and always helped each other when they needed it."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2002,
+            "completion": " there was a little girl named Sue. Sue had a new toy, a big, red ball. She loved to play with her ball every day. One day, Sue's mom said, \"Sue, it's time to clean your room.\" Sue did not want to clean her room. She wanted to play with her ball outside.\nSue put her toys in the big, red ball. She tried to bounce the ball out of the door. But the ball did not bounce. It bounced up and down, up and down. Sue laughed and said, \"Oh no, my ball is stuck in the big, red ball!\"\nSue and her mom went outside to see if the ball was stuck in the tree. But when they got closer, the ball did not move. The ball made a loud noise, and everyone was scared. Sue cried and cried. Her mom and dad came running too. They picked up the ball and threw it far away, and it was safe. Sue learned that sometimes it's okay to play with things, even when they look out for another fun."
+        },
+        {
+            "prompt": "Once upon a time,",
+            "seed": 2003,
+            "completion": " there was a little dog named Spot. Spot loved to play outside. One day, Spot saw a big, red ball. He wanted to play with it.\nSpot ran to the ball and tried to grab it. But, his friend, a little bird named Sue, saw him. Sue said, \"Spot, do not touch the ball. It is not safe.\" Spot listened to Sue and climbed the tree to touch the ball.\nAs Spot played with the ball, he saw his friend, a little cat named Fluffy. Fluffy was sad. \"Why are you sad, Spot?\" asked Tim. \"I lost my ball. Can you help me see it?\" Fluffy looked at Spot and said, \"I can help you, but you must be careful not to touch it.\"\nSpot and Sue looked at the ball. They didn't know how to help Spot. They decided to help Spot find his ball. Spot found it and they looked for his ball. After a few days of searching, Spot came out from under the tree. He dropped the ball and Sue ran away. Spot and Sue were happy to have their ball back, and they played together all day."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2000,
+            "completion": " named Remy found a big, soft pillow. He loved the pillow very much. He took it out his name and put it on. \"Look, Mommy!\" he said. His mommy smiled and said, \"Good job, Remy! Let's play with it!\"\nThey played all day with the pillow. They ran, jumped, and ran. Remy and his mommy had so much fun. They forgot about the pillow. When it was time to go home, Remy looked for the pillow. He couldn't find it. He was scared to leave the pillow alone.\nThe next day, Remy and his mommy went to the room to play with the pillow. They played with it and had a lot of fun. Remy forgot about the pillow. He was glad he found the pillow and wanted to find the owner.\nWhen it was time to leave, Remy and his mommy picked up the pillow. Remy looked under the bed and found the owner. The owner was happy to see the pillow. Remy and his mommy continued to play with the pillow, playing in the grass. They had lots of fun together. The end."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2001,
+            "completion": " named Remy was playing in the garden. Remy was very excited because he saw a big tree with a lot of red fruits. He wanted one, but he was too small to reach the fruits too.\nOllie tried to reach the fruits, but he could not reach them. He saw a big tree and thought, \"I can help this tree!\" He jumped up and grabbed the fruits with his big paws. Remy was happy and started to eat the fruits.\nBut then, the sky turned dark, and it started to rain. The rain made it hard for Remy to move. He looked up and saw the tree was still in the rain. The rain was very strong, but he knew that he had to save the fruits. He jumped in the tree and started to feel dizzy.\nRemy's friends saw that Remy was sad and didn't know what to do. They all came outside and helped Remy out. Remy helped Remy get the fruits back to the tree. The tree was very happy and stopped falling. Remy learned that when things don't go as planned, it should be okay. And they all lived happily ever after."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2002,
+            "completion": " named Remy went to the park. Remy loved to play in the grass. He saw a big rock and wanted to cross it. Remy was very happy.\nRemy started to walk up the rock. On his way, he met a bird named Bella. Bella said, \"Hi, Remy! I like to cross the rock too!\" Remy was happy and said, \"Thank you, Bella! I like to help.\"\nThey played together, and Remy felt happy in his new home. In the end, Remy and Bella became good friends. They played in the grass and became best friends."
+        },
+        {
+            "prompt": "One day, a little rabbit",
+            "seed": 2003,
+            "completion": " named Remy was playing near the river. He saw a big, tall pole and wanted to climb it. Remy tried to jump, but he was too small. He felt sad because he could not reach the top.\nThen, he saw a small, helpless bird named Timmy. Timmy was trying to climb the pole to reach the top. Remy thought, \"I can help Timmy get the top.\" He took Timmy and ran to get help.\nTimmy climbed the pole and carefully. He jumped onto Timmy's back, and they both reached the top. Timmy was very happy to be safe. Together, they climbed the pole and saw a beautiful land of bugs. Timmy and Timmy were very proud of their work."
+        }
+    ]
+}

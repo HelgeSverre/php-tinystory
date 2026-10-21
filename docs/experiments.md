@@ -3,6 +3,85 @@
 Measured on Helge's Apple M2 Max with 32 GiB memory, PHP 8.5.10, native float32
 kernels, and Accelerate. These are CPU/BLAS measurements, not GPU measurements.
 
+## Completed main run
+
+The configured run finished successfully at step **6,104** on
+2026-10-21 at 01:18:41 UTC. The sections below retain the chronological experiment
+record; statements about training continuing describe their earlier checkpoints.
+No new training data or paid generation APIs were used.
+
+| Measurement | Result |
+| --- | ---: |
+| Parameters | 5,853,184 |
+| Training tokens | 100,007,936 |
+| Elapsed time from first trainer start, including pauses | 5h 57m 53s |
+| Active trainer time, excluding pauses | 5h 55m 22s |
+| Time inside training updates | 5h 49m 53s |
+| Mean update throughput | 4,763.8 tokens/s |
+| Peak PHP-reported memory | 522.2 MB |
+| Initial / final loss on the same 16,384 validation tokens | 8.36766 / 1.59478 |
+| Final loss on 65,536 held-out tokens | 1.63588 |
+| Perplexity on those 65,536 tokens | 5.13397 |
+
+These are observed timings for this run, not isolated machine benchmarks.
+They exclude corpus preparation and model/checkpoint loading before each
+trainer-start event. Active trainer time includes validation, sampling, and
+checkpoint publication; update time excludes those activities. Two pauses
+totaled 151 seconds. Host load varied substantially, including our measurement
+jobs and unrelated workloads.
+
+The [completion audit](results/stories-6m-training.json) records every validation
+result, lifecycle boundaries, timing scope, configuration, and artifact hashes.
+It verified all 6,104 updates are contiguous, the optimizer state is complete,
+the latest checkpoint is the completed checkpoint, and the model/training
+configuration is unchanged. Both complete raw corpus files and both prepared
+token files were rehashed and match the manifest. The final weights hash is
+`6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca`.
+
+### Final quality assessment
+
+All **24** final outputs were read and retained under the same assessment
+protocol as step 6,000:
+
+- [Eight prescribed continuations](results/stories-6m-step-6104.json),
+  temperature 0.8, top-k 40, seeds 1000–1007, up to 128 new tokens.
+- [Eight free stories](results/stories-6m-step-6104-free.json), temperature 0.8,
+  two openings × four seeds, up to 256 new tokens.
+- [The same eight free stories at temperature 0.5](results/stories-6m-step-6104-free-temperature-05.json).
+
+Most prescribed continuations still fail to maintain their premise. Nora's
+plant becomes a bug and a bed; the one-word robot speaks full sentences; the
+puppy story confuses Dad with the puppy. The cookie story retains a conflict
+over a cookie, but it becomes unreachable after being taken, and birds take it
+repeatedly. The fox-sharing and dragon-help stories have recognizable themes
+but unexplained actions and confused dialogue. Mia's feather story invents
+“puffs”, and Ben's boat rescue turns into a hostile conversation with a duck.
+
+Free stories are mixed. At temperature 0.8, rabbit seed 2002 keeps Remy and
+Bella playing together, but introduces a new home without explanation. Other
+outputs change identities, lose and rediscover objects inconsistently, or
+contain impossible actions. At temperature 0.5, “Once upon a time,” seed 2002
+has a followable simple plot: Lily finds a magic ball, wishes for toys, and gets
+them. It repeats the wish at the end. Seed 2003 follows Tim helping a scared
+bird, but reverses who should thank whom. Other samples still have substantial
+errors: Remy and a bird eat an entire tree, Lily introduces herself as Remy,
+and a large object becomes a small friend without an explanation.
+
+The [expanded evaluation](results/stories-6m-step-6104-evaluation.json) is
+essentially unchanged from step 6,000: loss 1.63587959 versus 1.63585123 on the
+same 65,536 tokens. The final checkpoint is not consistently better than earlier
+checkpoints on these seeded samples. Lower temperature sometimes helps maintain
+a simple theme, but does not repair the underlying failures.
+
+The modest proof-of-concept goal is met: a model trained from random weights
+with our PHP implementation can generate coherent short passages. The complete
+Remy-and-Benny story at step 5,500 is a reproducible example, verified through
+both drivers with identical output in the
+[comparison record](results/driver-story-5500.json). This is evidence of
+capability on a selected example, not a claim of reliable generation across
+prompts. The complete retained sets show the practical quality limit of this
+configuration and training budget.
+
 ## Correctness gates
 
 38 Pest tests pass, with 14,343 assertions. This includes:
