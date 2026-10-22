@@ -1,0 +1,86 @@
+{
+    "format": "php-tinystory-data-v2",
+    "source": {
+        "name": "roneneldan\/TinyStoriesInstruct",
+        "revision": "ee050ed1f8720795be342921335e821856a2b42e",
+        "license": "CDLA-Sharing-1.0",
+        "reader": {
+            "format": "tinystories-instruct",
+            "normalization": "Move all metadata sections, including trailing summaries, before Story; preserve their relative order. Deduplicate by story body."
+        },
+        "files": {
+            "train": {
+                "file": "TinyStories-Instruct-train.txt",
+                "sha256": "c2c667bc6b608509c0f02f1d5da1414a4b8810b99487fc525086ca664b6e8aa4",
+                "bytes": 2663428109,
+                "exclude_records": [
+                    2476532
+                ],
+                "note": "The final source record is cut mid-sentence at the train\/validation byte split; indices are zero-based."
+            },
+            "validation": {
+                "file": "TinyStories-Instruct-valid.txt",
+                "sha256": "5c54f64a9134334601336050c3f2250099d0a1a796b5ca46e14c61d2b4aee449",
+                "bytes": 26900027,
+                "note": "The pinned file begins mid-story; its first delimited fragment has no Story: separator.",
+                "exclude_records": [
+                    0
+                ]
+            }
+        }
+    },
+    "tokenizer_sha256": "0e7e678cb18f400aff59e421e61a230f7a3ee7c6589a8baca7c78bd724e26682",
+    "vocabulary": 4096,
+    "sampling": "records",
+    "context": 256,
+    "objective": "completion",
+    "options": {
+        "vocabulary": 4096,
+        "tokenizerRecords": 20000,
+        "records": 50000,
+        "tokenizer": "runs\/stories-6m\/checkpoints\/step-0006104\/tokenizer.json",
+        "context": 256,
+        "completionOnly": true,
+        "testFraction": 0.2,
+        "excludeTrainingData": "data\/stories-4096"
+    },
+    "excluded_training_manifest_sha256": "c2a3b6cc0e30a57cdd512436a74b2c9d8e47575914b00825705caeba8671765e",
+    "excluded_training_index_sha256": "7b5c03bab48c8597a19d5e04f78dd3badc370372232ee89784fb2733854bf2e1",
+    "token_format": "uint16 little endian, BOS and EOS per example",
+    "index_format": "16 bytes: uint64 LE token offset, uint32 LE token count, uint32 LE first supervised token",
+    "splits": {
+        "validation": {
+            "records": 9865,
+            "tokens": 2161523,
+            "supervised_tokens": 1588993,
+            "sha256": "936748f5c7efa0420378e8f94153af74ef18a2066c146071fe5dcc7f566cdcf8",
+            "examples_sha256": "04568d7912679dacda0040536b72df01cb9f5fbb87068a42fde39ff07a304659",
+            "index_sha256": "513d22593d1a9d4c629faf432126d9dd43085ecf23a7fc0d8abcc792912f1748",
+            "duplicates": 0,
+            "over_context": 9347,
+            "pretraining_overlap": 783
+        },
+        "test": {
+            "records": 2470,
+            "tokens": 539619,
+            "supervised_tokens": 395796,
+            "sha256": "bb75e12110ea44716f40245df333419527addbb56f0b67100dcac58d838e86da",
+            "examples_sha256": "0ee0595b7292085c996d6fadfb55d6fd700a7f7c24345d570e0b262efd2257ac",
+            "index_sha256": "29a9ceb63403f7afedbc63c464b3bba1c9800cf7886083d584b9dae485e60509",
+            "duplicates": 0,
+            "over_context": 2363,
+            "pretraining_overlap": 198
+        },
+        "train": {
+            "records": 50000,
+            "tokens": 10993561,
+            "supervised_tokens": 8074867,
+            "sha256": "440faef885290ce59094fd03615a2a3aaf7556a07de6c4a9a3e845254a6c417b",
+            "examples_sha256": "0dfb71ab0efa7d8b7186682fbfb8867f4d9010f3e1d4d298f81fe6367b2efdc8",
+            "index_sha256": "ba90b731583f8c091dae6ae08a4fe2d8ea0c686674156f1123c129c20694e5b4",
+            "duplicates": 0,
+            "over_context": 51864,
+            "pretraining_overlap": 0
+        }
+    }
+}
