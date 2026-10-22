@@ -1,9 +1,24 @@
-/vendor/
+# Dependencies
+node_modules/
+vendor/
+
+# Run artifacts and data (keep directories via .gitkeep)
 /data/*
 !/data/.gitkeep
 /runs/*
 !/runs/.gitkeep
+
+# Native build output
 /native/build/
+
+# Test caches
 /.phpunit.cache/
 /.phpunit.result.cache
+
+# Editors and IDEs
+.idea
+.vscode
+.zed
+
+# OS files
 .DS_Store
