@@ -1,0 +1,174 @@
+{
+    "run": "runs/instruct-6m",
+    "checkpoint": "/Users/helge/code/php-tinystory/runs/instruct-6m/checkpoints/step-0001000",
+    "weights_sha256": "25f82a340dacf0fd8f945a3cc6395e434d70dfc10551a484651a449dc33a7219",
+    "parameters": 5853184,
+    "optimizer_steps": 1000,
+    "initialization": {
+        "checkpoint": "/Users/helge/code/php-tinystory/runs/stories-6m/checkpoints/step-0006104",
+        "checkpoint_sha256": "b5a3113e8e4942958af6d87c50dc7db94c2b3cfc369b47ac1cd273d95ff7c209",
+        "weights_sha256": "6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca",
+        "tokenizer_sha256": "0e7e678cb18f400aff59e421e61a230f7a3ee7c6589a8baca7c78bd724e26682",
+        "parent_data_manifest_sha256": "c2a3b6cc0e30a57cdd512436a74b2c9d8e47575914b00825705caeba8671765e",
+        "optimizer": "fresh"
+    },
+    "settings": {
+        "batch": 8,
+        "accumulation": 4,
+        "steps": 1000,
+        "learningRate": 0.0001,
+        "warmupSteps": 50,
+        "weightDecay": 0.1,
+        "clip": 1,
+        "seed": 43,
+        "validateEvery": 100,
+        "validationBatches": 16,
+        "checkpointEvery": 250,
+        "samplePrompts": [
+            "Words: rabbit, lantern, bridge\nFeatures: Dialogue\nSummary: A rabbit helps a lost mouse cross a bridge at night.\nStory:\n",
+            "Words: boat, apple, blue\nRandom sentence: The little boat was blue.\nStory:\n"
+        ]
+    },
+    "model": {
+        "vocabulary": 4096,
+        "context": 256,
+        "layers": 6,
+        "width": 256,
+        "heads": 4,
+        "hidden": 1024
+    },
+    "dataset_manifest_sha256": "fe80bb1adf0ee39e262988a2d3ccb39954b8e21d89b1a980dc3adad8459ec104",
+    "source": {
+        "source_files": 48,
+        "archive_source_fingerprint": "6834cf6fe9671c88164c4f13fca93292bd95b2551987d53cd03bae962888b744",
+        "archive_sha256": "da99593856cac63a79a9ec74c7ed109123e7707c3df6760898a3f817608cab13",
+        "changed_since_training_started": [
+            "src/Commands/EvaluateInstructionsCommand.php",
+            "src/Data/DatasetDefinition.php",
+            "src/Evaluation/InstructionChecks.php",
+            "src/Evaluation/InstructionEvaluation.php"
+        ],
+        "source_files_added_after_start": [
+            "src/Data/Readers/Csv.php"
+        ],
+        "change_scope": "CSV reader support and evaluation options/robustness were completed after training started. Tensor, model, batching, preparation workflow and training files still match the frozen archive."
+    },
+    "verification": {
+        "parent_checkpoint_unchanged": true,
+        "step_zero_weights_match_parent": true,
+        "step_zero_optimizer_is_fresh": true,
+        "final_checkpoint_loaded_with_optimizer": true
+    },
+    "started_at": "2026-10-22T05:24:28+00:00",
+    "completed_at": "2026-10-22T05:48:37+00:00",
+    "wall_seconds": 1449,
+    "optimizer_update_seconds": 1415.8478123049981,
+    "positions_seen": 8192000,
+    "supervised_tokens_seen": 5161389,
+    "sampled_records": 32000,
+    "update_positions_per_second": 5785.93259021493,
+    "update_supervised_tokens_per_second": 3645.440530502545,
+    "peak_php_memory_mb": 522.190848,
+    "timing_notes": "Wall time includes validation, samples and checkpoints; update time excludes them. Other tasks shared the machine. Processed positions include prompt and padding. PHP memory excludes native FFI/BLAS allocations.",
+    "validation": [
+        {
+            "time": "2026-10-22T05:24:30+00:00",
+            "step": 0,
+            "event": "validation",
+            "loss": 1.7595440906843207,
+            "perplexity": 5.8097880540230475,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:26:54+00:00",
+            "step": 100,
+            "event": "validation",
+            "loss": 1.5939925590328803,
+            "perplexity": 4.923366571645282,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:29:10+00:00",
+            "step": 200,
+            "event": "validation",
+            "loss": 1.5789860827918183,
+            "perplexity": 4.850035782667768,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:31:22+00:00",
+            "step": 300,
+            "event": "validation",
+            "loss": 1.563633658643368,
+            "perplexity": 4.776144631663344,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:33:47+00:00",
+            "step": 400,
+            "event": "validation",
+            "loss": 1.5510742535492,
+            "perplexity": 4.716534215697108,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:35:54+00:00",
+            "step": 500,
+            "event": "validation",
+            "loss": 1.5392628084051356,
+            "perplexity": 4.661152841424632,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:38:17+00:00",
+            "step": 600,
+            "event": "validation",
+            "loss": 1.5265825290117474,
+            "perplexity": 4.602421274389121,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:41:08+00:00",
+            "step": 700,
+            "event": "validation",
+            "loss": 1.5169513086074617,
+            "perplexity": 4.558307118285691,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:43:33+00:00",
+            "step": 800,
+            "event": "validation",
+            "loss": 1.5120025543040112,
+            "perplexity": 4.535804901212986,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:45:58+00:00",
+            "step": 900,
+            "event": "validation",
+            "loss": 1.5051548993503996,
+            "perplexity": 4.504851374798607,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        },
+        {
+            "time": "2026-10-22T05:48:36+00:00",
+            "step": 1000,
+            "event": "validation",
+            "loss": 1.5036706808068556,
+            "perplexity": 4.498170150277393,
+            "supervised_tokens": 21031,
+            "positions": 32768
+        }
+    ]
+}

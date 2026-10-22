@@ -1,0 +1,54 @@
+{
+    "base": {
+        "summary": {
+            "examples": 128,
+            "required_words_found": 48,
+            "required_words_total": 213,
+            "all_words_pass": 1,
+            "all_words_examples": 71,
+            "required_sentence_pass": 0,
+            "required_sentence_examples": 26,
+            "reached_token_limit": 20
+        },
+        "test": {
+            "split": "test",
+            "loss": 1.7890138824853992,
+            "perplexity": 5.983549073601038,
+            "supervised_tokens": 82214,
+            "positions": 131072
+        }
+    },
+    "final": {
+        "summary": {
+            "examples": 128,
+            "required_words_found": 134,
+            "required_words_total": 213,
+            "all_words_pass": 18,
+            "all_words_examples": 71,
+            "required_sentence_pass": 0,
+            "required_sentence_examples": 26,
+            "reached_token_limit": 10
+        },
+        "test": {
+            "split": "test",
+            "loss": 1.5208121923796134,
+            "perplexity": 4.575940230060835,
+            "supervised_tokens": 82214,
+            "positions": 131072
+        }
+    },
+    "relative_test_loss_reduction": 0.14991593566238004,
+    "relative_test_perplexity_reduction": 0.23524647767166573,
+    "generation_timing": {
+        "scope": "Final native assessment only, after training completed; includes prompt prefill and EOS decision, excludes checkpoint loading. Text-token count excludes prompt/EOS. Other machine workloads were uncontrolled. Baseline ran concurrently with training, so this is not a before/after speed comparison.",
+        "new_text_tokens": 20315,
+        "seconds": 43.048672502,
+        "tokens_per_second": 471.9076993386076
+    },
+    "artifact_sha256": {
+        "instruct-6m-base.json": "5adc3fb389d73f0f540f63c858e191bb2539a63b3b4e730e6e1bce0cfaf26969",
+        "instruct-6m-final.json": "806d344493f1988e83da772837342ca29b228cea2a0ca2a018e21309c3eebd46",
+        "instruct-6m-base-loss.json": "c6ecaef1a24d10d5e0b646276b9025c83e5d9750bf347206dafb5f8aea92a7bd",
+        "instruct-6m-final-loss.json": "f9284cbea669d553cdb4f793b3ec04fa424fb21b3efcc091e2dd5fdd9ca9d764"
+    }
+}

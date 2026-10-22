@@ -1,0 +1,7 @@
+{
+    "split": "test",
+    "loss": 1.5208121923796134,
+    "perplexity": 4.575940230060835,
+    "supervised_tokens": 82214,
+    "positions": 131072
+}

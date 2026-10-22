@@ -223,6 +223,13 @@ coherence must also be checked in the saved continuations.
 
 ## Instruction tuning and other datasets
 
+The first instruction round completed **1,000 updates in 24m 9s**, learning from
+5.16M supervised answer/EOS tokens. On 128 held-out briefs, all requested words
+appeared in **18/71** applicable outputs, up from **1/71** before fine-tuning.
+Test loss fell **15.0%**, but exact sentence inclusion stayed at **0/26** and
+plot/role errors remain common. The [instruction experiment report](docs/instruct-experiment.md)
+includes every output, a fixed-order qualitative review, and measured throughput.
+
 `config/instruct.json` starts a 1,000-update fine-tune of the existing 5.85M model.
 Preparation reuses its tokenizer, keeps whole examples fitting the context, and
 masks prompt/padding targets. `--initialize` starts with trained weights and a
