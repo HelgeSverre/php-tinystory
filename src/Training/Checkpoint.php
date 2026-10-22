@@ -14,6 +14,11 @@ use TinyStory\Tensor\Backend;
 /** Versioned JSON metadata + little-endian float32 tensors; never PHP unserialize. */
 final class Checkpoint
 {
+    public static function resolve(string $path): string
+    {
+        return is_file("$path/latest.json") ? Json::read("$path/latest.json")['checkpoint'] : $path;
+    }
+
     public static function save(string $path, Decoder $model, AdamW $optimizer, Tokenizer $tokenizer, array $training): void
     {
         if ($optimizer->model !== $model || $tokenizer->size !== $model->config->vocabulary) {

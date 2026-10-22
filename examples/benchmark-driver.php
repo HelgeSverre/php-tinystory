@@ -2,7 +2,6 @@
 
 declare(strict_types=1);
 
-use TinyStory\Console\Console;
 use TinyStory\Data\TokenDataset;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\Checkpoint;
@@ -22,7 +21,7 @@ if ($kind === null) {
     exit(2);
 }
 
-$path = Console::checkpoint($argv[1]);
+$path = Checkpoint::resolve($argv[1]);
 [$model, $optimizer, , $training] = Checkpoint::load($path, $kind->create());
 $data = new TokenDataset($training['data_directory'].'/train.bin');
 $random = new Random(20261020);

@@ -1,0 +1,13 @@
+{
+    "model": {"vocabulary": 4096, "context": 256, "layers": 6, "width": 256, "heads": 4, "hidden": 1024},
+    "training": {
+        "batch": 8, "accumulation": 4, "steps": 1000,
+        "learning_rate": 0.0001, "warmup_steps": 50, "weight_decay": 0.1,
+        "clip": 1.0, "seed": 43, "validate_every": 100,
+        "validation_batches": 16, "checkpoint_every": 250,
+        "sample_prompts": [
+            "Words: rabbit, lantern, bridge\nFeatures: Dialogue\nSummary: A rabbit helps a lost mouse cross a bridge at night.\nStory:\n",
+            "Words: boat, apple, blue\nRandom sentence: The little boat was blue.\nStory:\n"
+        ]
+    }
+}

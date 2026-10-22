@@ -329,6 +329,19 @@ abstract class Backend
         if (count($logits->shape) !== 2 || count($targets) !== $logits->shape[0]) {
             throw new InvalidArgumentException('Loss targets must match logit rows.');
         }
+        if (! array_is_list($targets)) {
+            throw new InvalidArgumentException('Loss targets must be a list.');
+        }
+        if (in_array(-1, $targets, true)) {
+            $selected = array_filter($targets, static fn ($target): bool => $target !== -1);
+            $this->ids(array_values($selected), $logits->shape[1]);
+            // Reuse generic gather/scatter on both drivers. Mean loss is over supervised rows only.
+            [$loss, $selectedGradient] = $this->crossEntropy($this->gather($logits, array_keys($selected)), array_values($selected));
+            $gradient = $this->zeros($logits->shape);
+            $this->scatterAdd($selectedGradient, array_keys($selected), $gradient);
+
+            return [$loss, $gradient];
+        }
         $this->ids($targets, $logits->shape[1]);
         $gradient = $this->zeros($logits->shape);
         $loss = $this->kernel('cross_entropy', $logits, $targets, $gradient, ...$logits->shape);

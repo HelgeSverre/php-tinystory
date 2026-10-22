@@ -5,7 +5,8 @@ declare(strict_types=1);
 namespace TinyStory\Training;
 
 use RuntimeException;
-use TinyStory\Data\TokenDataset;
+use TinyStory\Data\BatchDataset;
+use TinyStory\Data\PreparedDataset;
 use TinyStory\Data\Tokenizer;
 use TinyStory\Model\Decoder;
 use TinyStory\Support\Json;
@@ -20,9 +21,9 @@ final class Trainer
 
     private int $lastSnapshotStep = -1;
 
-    private readonly TokenDataset $train;
+    private readonly BatchDataset $train;
 
-    private readonly TokenDataset $validation;
+    private readonly BatchDataset $validation;
 
     private readonly string $manifestHash;
 
@@ -39,29 +40,19 @@ final class Trainer
         private readonly ?\Closure $report = null,
         ?string $expectedManifestHash = null,
         ?string $resumeFrom = null,
+        private readonly array $initialization = [],
+        private int $supervisedTokensSeen = 0,
     ) {
         if ($tokenizer->size !== $model->config->vocabulary || $optimizer->model !== $model) {
             throw new RuntimeException('Model, optimizer, and tokenizer do not match.');
         }
-        $manifestPath = "$data/manifest.json";
-        if (! is_file($manifestPath)) {
-            throw new RuntimeException('Prepared dataset missing: run data:prepare first.');
-        }
-        $this->manifestHash = hash_file('sha256', $manifestPath);
+        $prepared = new PreparedDataset($data, $tokenizer);
+        $this->manifestHash = $prepared->hash;
         if ($expectedManifestHash !== null && $this->manifestHash !== $expectedManifestHash) {
             throw new RuntimeException('Resume dataset differs from the checkpoint dataset.');
         }
-        $manifest = Json::read($manifestPath);
-        if (($manifest['format'] ?? '') !== 'php-tinystory-data-v1' || $manifest['tokenizer_sha256'] !== $tokenizer->hash()) {
-            throw new RuntimeException('Dataset tokenizer fingerprint mismatch.');
-        }
-        foreach (['train', 'validation'] as $split) {
-            if (! is_file("$data/$split.bin") || hash_file('sha256', "$data/$split.bin") !== $manifest['splits'][$split]['sha256']) {
-                throw new RuntimeException("Dataset integrity check failed: $split");
-            }
-        }
-        $this->train = new TokenDataset("$data/train.bin");
-        $this->validation = new TokenDataset("$data/validation.bin");
+        $this->train = $prepared->split('train', $model->config->context);
+        $this->validation = $prepared->split('validation', $model->config->context);
         $this->sourceHash = self::sourceHash();
         if (! is_dir($run) && ! mkdir($run, 0755, true)) {
             throw new RuntimeException("Cannot create run directory: $run");
@@ -121,16 +112,34 @@ final class Trainer
         $this->report?->__invoke($event);
     }
 
-    public static function validationLoss(Decoder $model, TokenDataset $dataset, int $batch, int $batches): float
+    public static function validationLoss(Decoder $model, BatchDataset $dataset, int $batch, int $batches): float
     {
+        return self::validationMetrics($model, $dataset, $batch, $batches)['loss'];
+    }
+
+    public static function supervisedCount(array $targets): int
+    {
+        return count($targets) - count(array_filter($targets, static fn (int $target): bool => $target === -1));
+    }
+
+    public static function validationMetrics(Decoder $model, BatchDataset $dataset, int $batch, int $batches): array
+    {
+        if (min($batch, $batches) < 1) {
+            throw new RuntimeException('Validation counts must be positive.');
+        }
         $random = new Random(20261020);
         $sum = 0.0;
+        $tokens = 0;
         for ($i = 0; $i < $batches; $i++) {
             [$x, $y] = $dataset->batch($random, $batch, $model->config->context);
-            $sum += $model->loss($x, $y, $batch, $model->config->context);
+            $count = self::supervisedCount($y);
+            $sum += $model->loss($x, $y, $batch, $model->config->context) * $count;
+            $tokens += $count;
         }
 
-        return $sum / $batches;
+        $loss = $sum / $tokens;
+
+        return ['loss' => $loss, 'perplexity' => exp($loss), 'supervised_tokens' => $tokens, 'positions' => $batch * $batches * $model->config->context];
     }
 
     private function snapshot(): void
@@ -146,6 +155,8 @@ final class Trainer
             'data_manifest_sha256' => $this->manifestHash,
             'source_sha256' => $this->sourceHash,
             'tokens_seen' => $this->optimizer->step * $this->config->batch * $this->config->accumulation * $this->model->config->context,
+            'supervised_tokens_seen' => $this->supervisedTokensSeen,
+            'initialization' => $this->initialization,
         ]);
         Files::replace("$this->run/latest.json", json_encode(['checkpoint' => realpath($path)], JSON_THROW_ON_ERROR)."\n");
         $this->lastSnapshotStep = $this->optimizer->step;
@@ -154,14 +165,10 @@ final class Trainer
 
     private function evaluate(): void
     {
-        $loss = self::validationLoss($this->model, $this->validation, $this->config->batch, $this->config->validationBatches);
-        $this->emit(['event' => 'validation', 'loss' => $loss, 'perplexity' => exp($loss)]);
+        $this->emit(['event' => 'validation'] + self::validationMetrics($this->model, $this->validation, $this->config->batch, $this->config->validationBatches));
         $sampler = new Sampler($this->model, $this->tokenizer);
         $samples = [];
-        foreach ([
-            'Lily found a small red box under the tree. Inside the box',
-            'Tom wanted to help his friend fix the broken toy. First, he',
-        ] as $index => $prompt) {
+        foreach ($this->config->samplePrompts as $index => $prompt) {
             $samples[] = ['prompt' => $prompt, 'seed' => 100 + $index, 'completion' => implode('', iterator_to_array($sampler->generate($prompt, 96, seed: 100 + $index)))];
         }
         Files::replace(sprintf('%s/samples-%07d.json', $this->run, $this->optimizer->step), json_encode($samples, JSON_PRETTY_PRINT | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR)."\n");
@@ -185,18 +192,26 @@ final class Trainer
                 $start = hrtime(true);
                 $this->model->zeroGradients();
                 $loss = 0.0;
+                $batches = [];
+                $supervised = 0;
                 for ($micro = 0; $micro < $this->config->accumulation; $micro++) {
                     [$x, $y] = $this->train->batch($this->random, $this->config->batch, $this->model->config->context);
-                    $loss += $this->model->loss($x, $y, $this->config->batch, $this->model->config->context, backward: true, gradientScale: 1 / $this->config->accumulation);
+                    $count = self::supervisedCount($y);
+                    $batches[] = [$x, $y, $count];
+                    $supervised += $count;
                 }
-                $loss /= $this->config->accumulation;
+                foreach ($batches as [$x, $y, $count]) {
+                    $weight = $count / $supervised;
+                    $loss += $this->model->loss($x, $y, $this->config->batch, $this->model->config->context, backward: true, gradientScale: $weight) * $weight;
+                }
                 if (! is_finite($loss)) {
                     throw new RuntimeException('Non-finite loss; training stopped before update.');
                 }
                 $rate = $this->config->rate($this->optimizer->step + 1);
                 $norm = $this->optimizer->update($rate, $this->config->weightDecay, $this->config->clip);
+                $this->supervisedTokensSeen += $supervised;
                 $seconds = (hrtime(true) - $start) / 1e9;
-                $this->emit(['event' => 'train', 'loss' => $loss, 'learning_rate' => $rate, 'gradient_norm' => $norm, 'seconds' => $seconds, 'tokens_per_second' => $tokensPerStep / $seconds, 'tokens_seen' => $this->optimizer->step * $tokensPerStep, 'memory_mb' => memory_get_peak_usage(true) / 1e6]);
+                $this->emit(['event' => 'train', 'loss' => $loss, 'learning_rate' => $rate, 'gradient_norm' => $norm, 'seconds' => $seconds, 'tokens_per_second' => $tokensPerStep / $seconds, 'tokens_seen' => $this->optimizer->step * $tokensPerStep, 'supervised_tokens' => $supervised, 'supervised_tokens_seen' => $this->supervisedTokensSeen, 'memory_mb' => memory_get_peak_usage(true) / 1e6]);
                 if ($this->optimizer->step % $this->config->validateEvery === 0) {
                     $this->evaluate();
                 }

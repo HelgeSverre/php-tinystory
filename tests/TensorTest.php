@@ -185,3 +185,16 @@ it('preserves double precision in SIMD normalization and squared norms', functio
     $px = $php->fromBytes($native->bytes($nx), [5]);
     expect($native->squaredNorm($nx) / $php->squaredNorm($px))->toEqualWithDelta(1.0, 1e-14);
 });
+
+it('excludes masked rows from both mean loss and every logit gradient', function (string $kind) {
+    $b = BackendKind::from($kind)->create();
+    $logits = $b->fromArray([1, 2, 3, 100, -100, 9, 3, 2, 1], [3, 3]);
+    [$loss, $gradient] = $b->crossEntropy($logits, [2, -1, 0]);
+    [$reference, $expected] = $b->crossEntropy($b->gather($logits, [0, 2]), [2, 0]);
+    expect($loss)->toEqualWithDelta($reference, 1e-7);
+    $values = $b->values($gradient);
+    expect(array_slice($values, 3, 3))->toBe([0.0, 0.0, 0.0]);
+    assertClose([...array_slice($values, 0, 3), ...array_slice($values, 6, 3)], $b->values($expected), 1e-7);
+    expect(fn () => $b->crossEntropy($logits, [-1, -1, -1]))->toThrow(InvalidArgumentException::class);
+    expect(fn () => $b->crossEntropy($logits, [-1, -2, 0]))->toThrow(InvalidArgumentException::class);
+})->with(['php', 'native']);

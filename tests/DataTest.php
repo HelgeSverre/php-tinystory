@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use TinyStory\Data\Corpus;
+use TinyStory\Data\Readers\DelimitedText;
 use TinyStory\Data\TokenDataset;
 use TinyStory\Data\Tokenizer;
 use TinyStory\Training\Random;
@@ -30,8 +30,7 @@ it('reads story boundaries without mixing documents', function () {
     $path = tempnam(sys_get_temp_dir(), 'tinystory-corpus-');
     try {
         file_put_contents($path, "First story.\n<|endoftext|>\nSecond\nstory.<|endoftext|>Third.");
-        expect(iterator_to_array(Corpus::stories($path), preserve_keys: false))->toBe(['First story.', "Second\nstory.", 'Third.']);
-        expect(iterator_to_array(Corpus::stories($path, 1), preserve_keys: false))->toBe(['First story.']);
+        expect(array_map(fn ($e) => $e->text, iterator_to_array((new DelimitedText)->read($path), preserve_keys: false)))->toBe(['First story.', "Second\nstory.", 'Third.']);
     } finally {
         unlink($path);
     }

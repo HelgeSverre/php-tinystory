@@ -8,7 +8,7 @@ use RuntimeException;
 use TinyStory\Training\Random;
 
 /** Random-access uint16 little-endian token stream, kept on disk rather than in PHP arrays. */
-final class TokenDataset
+final class TokenDataset implements BatchDataset
 {
     private mixed $stream;
 

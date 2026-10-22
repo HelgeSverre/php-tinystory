@@ -1,0 +1,29 @@
+{
+    "name": "roneneldan/TinyStoriesInstruct",
+    "revision": "ee050ed1f8720795be342921335e821856a2b42e",
+    "license": "CDLA-Sharing-1.0",
+    "reader": {
+        "format": "tinystories-instruct",
+        "normalization": "Move all metadata sections, including trailing summaries, before Story; preserve their relative order. Deduplicate by story body."
+    },
+    "files": {
+        "train": {
+            "file": "TinyStories-Instruct-train.txt",
+            "sha256": "c2c667bc6b608509c0f02f1d5da1414a4b8810b99487fc525086ca664b6e8aa4",
+            "bytes": 2663428109,
+            "exclude_records": [
+                2476532
+            ],
+            "note": "The final source record is cut mid-sentence at the train/validation byte split; indices are zero-based."
+        },
+        "validation": {
+            "file": "TinyStories-Instruct-valid.txt",
+            "sha256": "5c54f64a9134334601336050c3f2250099d0a1a796b5ca46e14c61d2b4aee449",
+            "bytes": 26900027,
+            "note": "The pinned file begins mid-story; its first delimited fragment has no Story: separator.",
+            "exclude_records": [
+                0
+            ]
+        }
+    }
+}

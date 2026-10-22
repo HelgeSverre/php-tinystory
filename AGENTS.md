@@ -14,7 +14,9 @@
 - Keep the transformer and training orchestration in PHP. Native code may
   implement generic tensor primitives and call BLAS. Both drivers must retain
   the same model behavior and checkpoint format.
-- Use the existing pinned TinyStories corpus. Do not generate new training data,
+- Use pinned, checksummed existing datasets. TinyStories and TinyStoriesInstruct
+  are authorized; keep their dataset-specific parsing out of training/model code.
+  Do not generate new training data,
   call generation APIs, or spend money on data generation without Helge's
   explicit approval.
 - Before changing numerical code, run relevant Pest gradient/parity tests.

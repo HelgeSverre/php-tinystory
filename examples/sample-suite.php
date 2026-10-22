@@ -2,7 +2,6 @@
 
 declare(strict_types=1);
 
-use TinyStory\Console\Console;
 use TinyStory\Support\Json;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\Checkpoint;
@@ -30,7 +29,7 @@ if (! in_array($suite, ['continuations', 'free'], true)) {
     exit(2);
 }
 
-$path = Console::checkpoint($argv[1]);
+$path = Checkpoint::resolve($argv[1]);
 [$model, , $tokenizer] = Checkpoint::load($path, BackendKind::Native->create(), withOptimizer: false);
 // Preserve the original assessment protocol across inference optimizations.
 $sampler = new Sampler($model, $tokenizer, cached: false);

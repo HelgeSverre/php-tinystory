@@ -5,4 +5,4 @@ declare(strict_types=1);
 
 require dirname(__DIR__).'/vendor/autoload.php';
 
-exit(TinyStory\Console\Console::application()->run());
+exit((new TinyStory\Application)->run());

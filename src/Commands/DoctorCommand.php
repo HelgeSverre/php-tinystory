@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace TinyStory\Console;
+namespace TinyStory\Commands;
 
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Output\OutputInterface;

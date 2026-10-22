@@ -2,14 +2,13 @@
 
 declare(strict_types=1);
 
-namespace TinyStory\Console;
+namespace TinyStory\Commands;
 
 use Symfony\Component\Console\Attribute\Argument;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Attribute\Option;
 use Symfony\Component\Console\Output\OutputInterface;
-use TinyStory\Data\TokenDataset;
-use TinyStory\Support\Json;
+use TinyStory\Data\PreparedDataset;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\Checkpoint;
 use TinyStory\Training\Trainer;
@@ -29,18 +28,17 @@ final class EvaluateCommand
         int $batch = 8,
         #[Option(description: 'Number of fixed validation batches.')]
         int $batches = 32,
+        #[Option(description: 'Prepared split to evaluate; test is reserved for final assessment.')]
+        string $split = 'validation',
     ): int {
         if (min($batch, $batches) < 1) {
             throw new \InvalidArgumentException('batch and batches must be positive.');
         }
-        [$model, , $tokenizer, $saved] = Checkpoint::load(Console::checkpoint($checkpoint), $backend->create(), withOptimizer: false);
+        [$model, , $tokenizer, $saved] = Checkpoint::load(Checkpoint::resolve($checkpoint), $backend->create(), withOptimizer: false);
         $data ??= $saved['data_directory'];
-        $manifest = Json::read("$data/manifest.json");
-        if ($manifest['tokenizer_sha256'] !== $tokenizer->hash() || hash_file('sha256', "$data/validation.bin") !== $manifest['splits']['validation']['sha256']) {
-            throw new \RuntimeException('Validation data or tokenizer integrity check failed.');
-        }
-        $loss = Trainer::validationLoss($model, new TokenDataset("$data/validation.bin"), $batch, $batches);
-        $output->writeln(json_encode(['loss' => $loss, 'perplexity' => exp($loss), 'tokens' => $batch * $batches * $model->config->context], JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR));
+        $prepared = new PreparedDataset($data, $tokenizer);
+        $metrics = Trainer::validationMetrics($model, $prepared->split($split, $model->config->context), $batch, $batches);
+        $output->writeln(json_encode(['split' => $split] + $metrics, JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR));
 
         return 0;
     }

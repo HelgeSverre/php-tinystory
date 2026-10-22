@@ -2,7 +2,6 @@
 
 declare(strict_types=1);
 
-use TinyStory\Console\Console;
 use TinyStory\Tensor\BackendKind;
 use TinyStory\Training\Checkpoint;
 use TinyStory\Training\Sampler;
@@ -19,7 +18,7 @@ if ($help || $argc < 4 || $argc > 5 || $driver === null || ! in_array($mode, ['f
     exit($help ? 0 : 2);
 }
 
-$path = Console::checkpoint($argv[1]);
+$path = Checkpoint::resolve($argv[1]);
 [$model, , $tokenizer] = Checkpoint::load($path, $driver->create(), withOptimizer: false);
 $prompt = 'Sam and Ella found one cookie. They both wanted it, so';
 $sampler = new Sampler($model, $tokenizer, cached: $mode === 'cached');
