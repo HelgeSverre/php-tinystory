@@ -1,0 +1,44 @@
+{
+    "experiment": "First TinyStoriesInstruct fine-tune",
+    "training_run": "runs/instruct-6m",
+    "final_checkpoint_rule": "Use step 1000, not the checkpoint with the best test result.",
+    "evaluation_code_commit": "1cd931b",
+    "backend": "native",
+    "base_weights_sha256": "6277909de86f58d944ea7d60b8a7600125bc3d14401f4dffa0a022955bfe0cca",
+    "dataset_manifest_sha256": "fe80bb1adf0ee39e262988a2d3ccb39954b8e21d89b1a980dc3adad8459ec104",
+    "generation": {
+        "split": "test",
+        "examples": 128,
+        "selection": "ascending answer SHA-256",
+        "maximum_tokens": 192,
+        "temperature": 0.5,
+        "top_k": 40,
+        "seed_first": 9000,
+        "seed_last": 9127,
+        "no_resampling": true
+    },
+    "teacher_forced_loss": {
+        "split": "test",
+        "batch": 8,
+        "batches": 64,
+        "rng_seed": 20261020,
+        "supervised_tokens": 82214,
+        "positions": 131072
+    },
+    "literal_metrics": [
+        "required words: Unicode case-insensitive whole words in generated text only",
+        "required sentence: exact case and punctuation with whitespace normalized",
+        "number of outputs reaching the token cap"
+    ],
+    "qualitative_review": "Read the first eight hash-ordered prompt/output pairs; any additional illustrative success/failure is explicitly labeled as selected.",
+    "limitations": [
+        "Literal checks do not measure summary adherence, narrative features or general coherence.",
+        "Short-record subset; only exact answer overlap excluded.",
+        "One training seed and one sampling seed per prompt.",
+        "Baseline generation timings include contention from the active training run; they are not a controlled throughput comparison."
+    ],
+    "baseline_artifacts": {
+        "instruct-6m-base.json": "5adc3fb389d73f0f540f63c858e191bb2539a63b3b4e730e6e1bce0cfaf26969",
+        "instruct-6m-base-loss.json": "c6ecaef1a24d10d5e0b646276b9025c83e5d9750bf347206dafb5f8aea92a7bd"
+    }
+}
