@@ -22,6 +22,7 @@ final class Application extends ConsoleApplication
             new Commands\TrainCommand,
             new Commands\SampleCommand,
             new Commands\EvaluateCommand,
+            new Commands\EvaluateInstructionsCommand,
         ] as $command) {
             $this->addCommand($command);
         }
